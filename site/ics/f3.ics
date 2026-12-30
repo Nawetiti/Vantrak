@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Formule 3
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f3-2026-03-07-04b68c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260309
+SUMMARY:Formule 3 · Albert Park Circuit \, Melbourne
+LOCATION:Albert Park Circuit \, Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-03-07-04b68c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-06-06-e5c1b2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260608
+SUMMARY:Formule 3 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-06-06-e5c1b2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-06-13-1a9873@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260615
+SUMMARY:Formule 3 · Circuit de Barcelona-Catalunya \, Montmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-06-13-1a9873
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-06-27-315dad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
+SUMMARY:Formule 3 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-06-27-315dad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-07-04-1e7df2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
+SUMMARY:Formule 3 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-07-04-1e7df2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-07-18-ba3cab@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+SUMMARY:Formule 3 · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-07-18-ba3cab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-07-25-f1e158@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260727
+SUMMARY:Formule 3 · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-07-25-f1e158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-09-05-281ea0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260907
+SUMMARY:Formule 3 · Monza Circuit \, Monza
+LOCATION:Monza Circuit \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-09-05-281ea0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2026-09-12-f865d5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260914
+SUMMARY:Formule 3 · Madring \, Madrid
+LOCATION:Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2026-09-12-f865d5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-03-13-893611@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Formule 3 · Bahrain International Circuit \, Sakhir
+LOCATION:Bahrain International Circuit \, Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-03-13-893611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-03-20-84c6ef@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Formule 3 · Jeddah Corniche Circuit \, Jeddah
+LOCATION:Jeddah Corniche Circuit \, Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-03-20-84c6ef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-04-03-346b5b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Formule 3 · Albert Park Circuit \, Melbourne
+LOCATION:Albert Park Circuit \, Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-04-03-346b5b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-05-22-808c09@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Formule 3 · Circuit Gilles Villeneuve \, Montreal
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-05-22-808c09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-06-05-f6362d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Formule 3 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-06-05-f6362d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-07-03-b4744a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:Formule 3 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-07-03-b4744a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-07-10-9ae6ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:Formule 3 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-07-10-9ae6ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-09-04-062541@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Formule 3 · Monza Circuit \, Monza
+LOCATION:Monza Circuit \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-09-04-062541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-09-11-e8b267@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Formule 3 · Madring \, Madrid
+LOCATION:Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-09-11-e8b267
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-10-02-b9ba37@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Formule 3 · Istanbul Park \, Istanbul
+LOCATION:Istanbul Park \, Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-10-02-b9ba37
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

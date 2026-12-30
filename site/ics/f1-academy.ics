@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · F1 Academy
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f1-academy-2026-03-14-591b7d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260316
+SUMMARY:F1 Academy · — N/a
+LOCATION:Shanghai International Circuit \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-03-14-591b
+ 7d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-05-23-5e85e3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260525
+SUMMARY:F1 Academy · 23 May
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-05-23-5e85
+ e3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-07-04-f4efee@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
+SUMMARY:F1 Academy · — N/a
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-07-04-f4ef
+ ee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-08-22-f43193@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260824
+SUMMARY:F1 Academy · — N/a
+LOCATION:Circuit Zandvoort \, Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-08-22-f431
+ 93
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-10-24-ccd083@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
+SUMMARY:F1 Academy · 24 October
+LOCATION:Circuit of the Americas \, Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-10-24-ccd0
+ 83
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-11-20-44644a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261122
+SUMMARY:F1 Academy · — N/a
+LOCATION:Las Vegas Strip Circuit \, Paradise\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-11-20-4464
+ 4a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-03-20-c0d93b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:F1 Academy · Jeddah Corniche Circuit \, Jeddah
+LOCATION:Jeddah Corniche Circuit \, Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-03-20-c0d9
+ 3b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-04-17-14269b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:F1 Academy · Shanghai International Circuit \, Shanghai
+LOCATION:Shanghai International Circuit \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-04-17-1426
+ 9b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-05-22-fba43b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:F1 Academy · Circuit Gilles Villeneuve \, Montreal
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-05-22-fba4
+ 3b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-03-6fac4a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:F1 Academy · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-07-03-6fac
+ 4a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-31-6ac0ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:F1 Academy · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-07-31-6ac0
+ ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-10-23-fdbe73@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:F1 Academy · Circuit of the Americas \, Austin
+LOCATION:Circuit of the Americas \, Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-10-23-fdbe
+ 73
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-11-19-b92432@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+SUMMARY:F1 Academy · Las Vegas Strip Circuit \, Paradise
+LOCATION:Las Vegas Strip Circuit \, Paradise\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-11-19-b924
+ 32
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

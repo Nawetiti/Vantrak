@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · F4 France
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f4-france-2026-04-05-223e25@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:F4 France · Circuit Paul Armagnac \, Nogaro
+LOCATION:Circuit Paul Armagnac \, Nogaro\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-04-05-223e2
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-04-06-24fa52@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:F4 France · Circuit Paul Armagnac \, Nogaro
+LOCATION:Circuit Paul Armagnac \, Nogaro\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-04-06-24fa5
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-05-16-f1a0da@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:F4 France · Dijon-Prenois \, Prenois
+LOCATION:Dijon-Prenois \, Prenois\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-05-16-f1a0d
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-05-17-b3a865@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:F4 France · Dijon-Prenois \, Prenois
+LOCATION:Dijon-Prenois \, Prenois\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-05-17-b3a86
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-06-20-136ba4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:F4 France · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-06-20-136ba
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-06-21-6900c8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:F4 France · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-06-21-6900c
+ 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-08-01-251fc1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:F4 France · Circuit de Nevers Magny-Cours \, Magny-Cours
+LOCATION:Circuit de Nevers Magny-Cours \, Magny-Cours\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-08-01-251fc
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-08-02-bd5719@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:F4 France · Circuit de Nevers Magny-Cours \, Magny-Cours
+LOCATION:Circuit de Nevers Magny-Cours \, Magny-Cours\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-08-02-bd571
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-09-19-fc0cf1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:F4 France · Circuit de Lédenon \, Lédenon
+LOCATION:Circuit de Lédenon \, Lédenon\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-09-19-fc0cf
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-09-20-2cc3e6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:F4 France · Circuit de Lédenon \, Lédenon
+LOCATION:Circuit de Lédenon \, Lédenon\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-09-20-2cc3e
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-10-10-22757c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:F4 France · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-10-10-22757
+ c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4-france-2026-10-11-cabea4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:F4 France · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/f4-france-2026-10-11-cabea
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

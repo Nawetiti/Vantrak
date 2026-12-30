@@ -1,0 +1,6444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Toutes les courses
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f1-2026-10-30-0ad3e9-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261030T183000Z
+DTEND:20261030T193000Z
+SUMMARY:Formule 1 · Essais libres 1 · Mexico City Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-10-30-0ad3e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-10-30-0ad3e9-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261030T220000Z
+DTEND:20261030T230000Z
+SUMMARY:Formule 1 · Essais libres 2 · Mexico City Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-10-30-0ad3e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-10-30-0ad3e9-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261031T173000Z
+DTEND:20261031T183000Z
+SUMMARY:Formule 1 · Essais libres 3 · Mexico City Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-10-30-0ad3e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-10-30-0ad3e9-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261031T210000Z
+DTEND:20261031T220000Z
+SUMMARY:Formule 1 · Qualifications · Mexico City Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-10-30-0ad3e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-10-30-0ad3e9-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261101T200000Z
+DTEND:20261101T220000Z
+SUMMARY:Formule 1 · Course · Mexico City Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-10-30-0ad3e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-10-30-3a2e94-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261030T200000Z
+DTEND:20261030T210000Z
+SUMMARY:NASCAR O'Reilly Series · Final Essais · National Debt Relief 250
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-10-30-
+ 3a2e94
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-10-30-3a2e94-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261031T200000Z
+DTEND:20261031T210000Z
+SUMMARY:NASCAR O'Reilly Series · Course · National Debt Relief 250
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-10-30-
+ 3a2e94
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-10-30-3a2e94-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261031T210000Z
+DTEND:20261031T220000Z
+SUMMARY:NASCAR O'Reilly Series · National Debt Relief 250 Kennametal Pole
+  Qualifications · National Debt Relief 250
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-10-30-
+ 3a2e94
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:National Debt Relief 250 Kennametal Pole Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-10-31-950c41@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261102
+SUMMARY:GT World Challenge Asia · Shanghai International Circuit \, Jiadi
+ ng \, Shanghai
+LOCATION:Shanghai International Circuit \, Jiading \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-10-31-950c4
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-10-31-a4cef8-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261031T180000Z
+DTEND:20261031T190000Z
+SUMMARY:NASCAR Cup · Final Essais · Xfinity 500
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-10-31-a4ce
+ f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-10-31-a4cef8-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261101T190000Z
+DTEND:20261101T200000Z
+SUMMARY:NASCAR Cup · Xfinity 500 Busch Pole Qualifications · Xfinity 500
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-10-31-a4ce
+ f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Xfinity 500 Busch Pole Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-10-31-a4cef8-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261101T190000Z
+DTEND:20261101T200000Z
+SUMMARY:NASCAR Cup · Course · Xfinity 500
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-10-31-a4ce
+ f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2026-11-05-9e34d9-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261105T233000Z
+DTEND:20261106T003000Z
+SUMMARY:NASCAR Truck Series · Final Essais · NASCAR CRAFTSMAN Truck Seri
+ es Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2026-11-05-9e
+ 34d9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2026-11-05-9e34d9-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261106T033000Z
+DTEND:20261106T043000Z
+SUMMARY:NASCAR Truck Series · Final Essais · NASCAR CRAFTSMAN Truck Seri
+ es Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2026-11-05-9e
+ 34d9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2026-11-05-9e34d9-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T003000Z
+DTEND:20261107T013000Z
+SUMMARY:NASCAR Truck Series · Championship Course Kennametal Pole Qualifi
+ cations · NASCAR CRAFTSMAN Truck Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2026-11-05-9e
+ 34d9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Championship Course Kennametal Pole Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2026-11-05-9e34d9-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T003000Z
+DTEND:20261107T013000Z
+SUMMARY:NASCAR Truck Series · Course · NASCAR CRAFTSMAN Truck Series Cha
+ mpionship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2026-11-05-9e
+ 34d9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-06-a06b45-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261106T153000Z
+DTEND:20261106T163000Z
+SUMMARY:Formule 1 · Essais libres 1 · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-06-a06b45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-06-a06b45-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261106T190000Z
+DTEND:20261106T200000Z
+SUMMARY:Formule 1 · Essais libres 2 · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-06-a06b45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-06-a06b45-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T143000Z
+DTEND:20261107T153000Z
+SUMMARY:Formule 1 · Essais libres 3 · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-06-a06b45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-06-a06b45-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T180000Z
+DTEND:20261107T190000Z
+SUMMARY:Formule 1 · Qualifications · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-06-a06b45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-06-a06b45-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261108T170000Z
+DTEND:20261108T190000Z
+SUMMARY:Formule 1 · Course · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-06-a06b45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-11-06-5c62ef-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261106T223000Z
+DTEND:20261106T233000Z
+SUMMARY:NASCAR Cup · Final Essais · NASCAR Cup Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-11-06-5c62
+ ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-11-06-5c62ef-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261108T200000Z
+DTEND:20261108T210000Z
+SUMMARY:NASCAR Cup · Championship Course Busch Pole Qualifications · NAS
+ CAR Cup Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-11-06-5c62
+ ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Championship Course Busch Pole Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2026-11-06-5c62ef-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261108T200000Z
+DTEND:20261108T210000Z
+SUMMARY:NASCAR Cup · Course · NASCAR Cup Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2026-11-06-5c62
+ ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-11-06-ce5348-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261106T210000Z
+DTEND:20261106T220000Z
+SUMMARY:NASCAR O'Reilly Series · Final Essais · NASCAR O'Reilly Auto Par
+ ts Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-11-06-
+ ce5348
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final Essais
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-11-06-ce5348-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T220000Z
+DTEND:20261107T230000Z
+SUMMARY:NASCAR O'Reilly Series · Championship Course Kennametal Pole Qual
+ ifications · NASCAR O'Reilly Auto Parts Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-11-06-
+ ce5348
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Championship Course Kennametal Pole Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2026-11-06-ce5348-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261107T220000Z
+DTEND:20261107T230000Z
+SUMMARY:NASCAR O'Reilly Series · Course · NASCAR O'Reilly Auto Parts Ser
+ ies Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2026-11-06-
+ ce5348
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-11-06-ddf610@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:Supercars (Australie) · 33
+LOCATION:Sandown Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-06-ddf61
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2026-11-07-552670@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261109
+SUMMARY:Super GT · Motegi GT 250 km Race
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2026-11-07-552670
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-11-07-d4d28f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:WEC · 8 Hours of Bahrain
+LOCATION:Bahrain International Circuit\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-11-08-253a00@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:WEC · 6 Hours of Monza
+LOCATION:Monza Circuit\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-08-253a00
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2026-11-14-1f875b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Asian Le Mans Series · 4 Hours of Le Castellet by ALMS
+LOCATION:Circuit Paul Ricard\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2026-11-14-1f875b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2026-11-15-5b37aa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Asian Le Mans Series · 4 Hours of Le Castellet by ALMS
+LOCATION:Circuit Paul Ricard\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2026-11-15-5b37aa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2026-11-15-a3a0ee@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Super Taikyu · S-Tai FINAL Big Thanksgiving
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2026-11-15-a3
+ a0ee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-world-2026-11-19-367106@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:TCR World Tour · R19
+LOCATION:Guia Circuit \, Macau Peninsula \, Macau (Grand Prix Circuit)\, M
+ acao
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-11-19-36710
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-20-ab0a04-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261120T003000Z
+DTEND:20261120T013000Z
+SUMMARY:Formule 1 · Essais libres 1 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-20-ab0a04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-20-ab0a04-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261120T040000Z
+DTEND:20261120T050000Z
+SUMMARY:Formule 1 · Essais libres 2 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-20-ab0a04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-20-ab0a04-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261121T003000Z
+DTEND:20261121T013000Z
+SUMMARY:Formule 1 · Essais libres 3 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-20-ab0a04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-20-ab0a04-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261121T040000Z
+DTEND:20261121T050000Z
+SUMMARY:Formule 1 · Qualifications · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-20-ab0a04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-20-ab0a04-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261122T040000Z
+DTEND:20261122T060000Z
+SUMMARY:Formule 1 · Course · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-20-ab0a04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2026-11-20-44644a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261122
+SUMMARY:F1 Academy · — N/a
+LOCATION:Las Vegas Strip Circuit \, Paradise\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2026-11-20-4464
+ 4a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-11-21-ffcc9f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-11-21-f
+ fcc9f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-11-22-97aa0d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-11-22-9
+ 7aa0d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:w2rc-2026-11-22-02845f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261128
+SUMMARY:Rallye-raid (W2RC) · Abu Dhabi Desert Challenge
+LOCATION:Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/w2rc-2026-11-22-02845f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-11-26-76537f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:GT World Challenge Australia · Adelaide Street Circuit
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
+ 76537f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-11-26-ce1ced@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:Supercars (Australie) · 35
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-26-ce1ce
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-27-60b74c-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261127T133000Z
+DTEND:20261127T143000Z
+SUMMARY:Formule 1 · Essais libres 1 · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-27-60b74c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-27-60b74c-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261127T170000Z
+DTEND:20261127T180000Z
+SUMMARY:Formule 1 · Essais libres 2 · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-27-60b74c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-27-60b74c-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261128T143000Z
+DTEND:20261128T153000Z
+SUMMARY:Formule 1 · Essais libres 3 · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-27-60b74c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-27-60b74c-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261128T180000Z
+DTEND:20261128T190000Z
+SUMMARY:Formule 1 · Qualifications · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-27-60b74c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-11-27-60b74c-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261129T160000Z
+DTEND:20261129T180000Z
+SUMMARY:Formule 1 · Course · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-11-27-60b74c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-11-28-6b6b78@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Formule 2 · Lusail International Circuit \, Lusail
+LOCATION:Lusail International Circuit \, Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-11-28-6b6b78
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-12-04-0dd24c-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261204T093000Z
+DTEND:20261204T103000Z
+SUMMARY:Formule 1 · Essais libres 1 · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-12-04-0dd24c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-12-04-0dd24c-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261204T130000Z
+DTEND:20261204T140000Z
+SUMMARY:Formule 1 · Essais libres 2 · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-12-04-0dd24c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-12-04-0dd24c-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261205T103000Z
+DTEND:20261205T113000Z
+SUMMARY:Formule 1 · Essais libres 3 · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-12-04-0dd24c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-12-04-0dd24c-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261205T140000Z
+DTEND:20261205T150000Z
+SUMMARY:Formule 1 · Qualifications · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-12-04-0dd24c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2026-12-04-0dd24c-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20261206T130000Z
+DTEND:20261206T150000Z
+SUMMARY:Formule 1 · Course · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2026-12-04-0dd24c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-12-05-3d1e42@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Formule 2 · Yas Marina Circuit \, Abu Dhabi
+LOCATION:Yas Marina Circuit \, Abu Dhabi\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-12-05-3d1e42
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-01-16-a13296@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Asian Le Mans Series · 4 Hours of Jerez
+LOCATION:Circuito de Jerez\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2027-01-16-a13296
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-01-16-71b10f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Formula E · Mexico City ePrix
+LOCATION:Autódromo Hermanos Rodríguez\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-01-16-71b10
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-01-17-f59319@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Asian Le Mans Series · 4 Hours of Jerez
+LOCATION:Circuito de Jerez\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2027-01-17-f59319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-01-21-c0c165@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:WRC · Rallye Automobile Monte Carlo
+LOCATION:Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-01-21-c0c165
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-01-28-039b67@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:IMSA Michelin Pilot Challenge · BMW M Endurance Challenge at Dayt
+ ona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-01-28-039b
+ 67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-01-30-7c5549@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:IMSA WeatherTech · Rolex 24 at Daytona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-01-30-7c5549
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-02-06-b52eab@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Formula E · Austin ePrix
+LOCATION:Circuit of the Americas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-02-06-b52ea
+ b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-02-11-b98768@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Intercontinental GT Challenge · Meguiar's Bathurst 12 Hour
+LOCATION:Mount Panorama Circuit \, Bathurst\, New South Wales \, Australia
+ \, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/igtc-2027-02-11-b98768
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-02-13-9067fd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:NASCAR Cup · Wheatley Vodka Clash
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-02-13-9067
+ fd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-02-18-792fef@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:NASCAR Cup · Duel 1 at DAYTONA
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-02-18-792f
+ ef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-02-18-83fbdc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:WRC · Rally Sweden
+LOCATION:Suède
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-02-18-83fbdc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-02-19-53d6ec@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at D
+ aytona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-02-19-53
+ d6ec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-02-20-f57282@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Asian Le Mans Series · 4 Hours of Portimão
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2027-02-20-f57282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-02-20-4edfe9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Formula E · Miami ePrix
+LOCATION:Miami International Autodrome\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-02-20-4edfe
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-02-20-69d612@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NASCAR O'Reilly Series · United Rentals 300
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-02-20-
+ 69d612
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-02-21-516598@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Asian Le Mans Series · 4 Hours of Portimão
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/alms-2027-02-21-516598
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-02-21-5aecd5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:NASCAR Cup · DAYTONA 500
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-02-21-5aec
+ d5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-02-26-42ccd2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Supercars (Australie) · 1
+LOCATION:Sydney Motorsport Park\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-02-26-42ccd
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-02-27-5b6eaf@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-02-27-
+ 5b6eaf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-02-27-9f8810@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at A
+ tlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-02-27-9f
+ 8810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-02-28-9ea9c4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-02-28-9ea9
+ c4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-06-119d06@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at COTA
+LOCATION:Circuit of The Americas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-06-
+ 119d06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-03-06-f34d98@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at S
+ t. Petersburg
+LOCATION:Grand Prix of St. Petersburg\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-03-06-f3
+ 4d98
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-03-07-5c7a2a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Indy NXT · Grand Prix of St. Petersburg
+LOCATION:S St. Petersburg Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-03-07-5c7a2a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-03-07-151b14@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:IndyCar · Firestone Grand Prix of St. Petersburg
+LOCATION:S Streets of St. Petersburg\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-03-07-151b14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-03-07-fb3987@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at COTA
+LOCATION:Circuit of The Americas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-03-07-fb39
+ 87
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-03-09-a1660e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ELMS · Prologue
+LOCATION:Circuit de Barcelona-Catalunya\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-03-09-a1660e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-12-3c19a9-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · Bahrain Grand Prix
+LOCATION:Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-12-3c19a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-12-3c19a9-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270312T153000Z
+DTEND:20270312T161400Z
+SUMMARY:Formule 1 · Qualifications sprint · Bahrain Grand Prix
+LOCATION:Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-12-3c19a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-12-3c19a9-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270313T120000Z
+DTEND:20270313T130000Z
+SUMMARY:Formule 1 · Course sprint · Bahrain Grand Prix
+LOCATION:Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-12-3c19a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-12-3c19a9-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:Formule 1 · Qualifications · Bahrain Grand Prix
+LOCATION:Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-12-3c19a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-12-3c19a9-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:Formule 1 · Course · Bahrain Grand Prix
+LOCATION:Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-12-3c19a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-03-12-0f6cbe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Supercars (Australie) · 4
+LOCATION:Symmons Plains Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-03-12-0f6cb
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-03-13-893611@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Formule 3 · Bahrain International Circuit \, Sakhir
+LOCATION:Bahrain International Circuit \, Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-03-13-893611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-03-13-389fde@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Formula E · São Paulo ePrix
+LOCATION:São Paulo Street Circuit\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-03-13-389fd
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-03-13-98116f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:IndyCar · Würth 250
+LOCATION:O Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-03-13-98116f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-13-39dd00@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Phoenix
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-13-
+ 39dd00
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-03-13-839b80@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-03-13-8
+ 39b80
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-03-14-e68175@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ELMS · 4 Hours of Barcelona
+LOCATION:Circuit de Barcelona-Catalunya\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-03-14-e68175
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-03-14-30aa56@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:NASCAR Cup · Straight Talk Wireless 500
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-03-14-30aa
+ 56
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-03-17-197b03@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:IMSA Michelin Pilot Challenge · Sebring International Raceway
+LOCATION:Sebring International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-03-17-197b
+ 03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-03-18-faddd2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:WRC · Safari Rally Kenya
+LOCATION:Kenya
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-03-18-faddd2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-19-49d929-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:Formule 1 · Essais libres 1 · Saudi Arabian Grand Prix
+LOCATION:Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-19-49d929
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-19-49d929-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:Formule 1 · Essais libres 2 · Saudi Arabian Grand Prix
+LOCATION:Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-19-49d929
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-19-49d929-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:Formule 1 · Essais libres 3 · Saudi Arabian Grand Prix
+LOCATION:Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-19-49d929
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-19-49d929-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:Formule 1 · Qualifications · Saudi Arabian Grand Prix
+LOCATION:Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-19-49d929
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-03-19-49d929-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:Formule 1 · Course · Saudi Arabian Grand Prix
+LOCATION:Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-03-19-49d929
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-03-20-c0d93b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:F1 Academy · Jeddah Corniche Circuit \, Jeddah
+LOCATION:Jeddah Corniche Circuit \, Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-03-20-c0d9
+ 3b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-03-20-84c6ef@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Formule 3 · Jeddah Corniche Circuit \, Jeddah
+LOCATION:Jeddah Corniche Circuit \, Jeddah\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-03-20-84c6ef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-03-20-4d732f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:IMSA WeatherTech · Mobil 1 Twelve Hours of Sebring
+LOCATION:Sebring International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-03-20-4d732f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-20-468ac1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Las Vegas
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-20-
+ 468ac1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-03-21-a286c0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Indy NXT · Grand Prix of Arlington
+LOCATION:S Arlington Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-03-21-a286c0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-03-21-04866b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:IndyCar · Java House Grand Prix of Arlington
+LOCATION:S Streets of Arlington\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-03-21-04866b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-03-21-d3763b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:NASCAR Cup · Pennzoil 400
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-03-21-d376
+ 3b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-03-21-74b8fc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270323
+SUMMARY:WEC · Prologue
+LOCATION:Losail International Circuit\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-03-21-74b8fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-03-27-f34cd3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:Super Taikyu · Motegi Super Taikyu Race
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-03-27-f3
+ 4cd3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-03-27-6e973d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:WEC · Qatar 1812 km
+LOCATION:Losail International Circuit\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-03-27-6e973d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-04-01-e4e4b5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Supercars (Australie) · 7
+LOCATION:Albert Park Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-04-01-e4e4b
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-02-e70b84-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270402T023000Z
+DTEND:20270402T033000Z
+SUMMARY:Formule 1 · Essais libres 1 · Australian Grand Prix
+LOCATION:Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-02-e70b84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-02-e70b84-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270402T063000Z
+DTEND:20270402T071400Z
+SUMMARY:Formule 1 · Qualifications sprint · Australian Grand Prix
+LOCATION:Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-02-e70b84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-02-e70b84-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270403T020000Z
+DTEND:20270403T030000Z
+SUMMARY:Formule 1 · Course sprint · Australian Grand Prix
+LOCATION:Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-02-e70b84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-02-e70b84-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270403T060000Z
+DTEND:20270403T070000Z
+SUMMARY:Formule 1 · Qualifications · Australian Grand Prix
+LOCATION:Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-02-e70b84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-02-e70b84-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270404T050000Z
+DTEND:20270404T070000Z
+SUMMARY:Formule 1 · Course · Australian Grand Prix
+LOCATION:Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-02-e70b84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-04-02-840199@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:GT World Challenge America · Sonoma Raceway \, Sonoma\, Californi
+ a
+LOCATION:Sonoma Raceway \, Sonoma\, California\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-04-02-84
+ 0199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-02-cd0f51@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at D
+ arlington
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-02-cd
+ 0f51
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-04-03-346b5b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Formule 3 · Albert Park Circuit \, Melbourne
+LOCATION:Albert Park Circuit \, Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-04-03-346b5b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-04-03-64567e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Formula E · Sanya ePrix
+LOCATION:Sanya Street Circuit\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-04-03-64567
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-04-03-4ecb6f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:GT World Challenge Asia · Petronas Sepang International Circuit \
+ , Sepang District \, Selangor
+LOCATION:Petronas Sepang International Circuit \, Sepang District \, Selan
+ gor\, Malaisie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-04-03-4ecb6
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-04-03-bbe2ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Indy NXT · Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-04-03-bbe2ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-03-2ffdd5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Darlingto
+ n
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-03-
+ 2ffdd5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-04-03-b0fc31@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Super GT · Okayama GT 300 km Race
+LOCATION:Okayama International Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-04-03-b0fc31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-04-04-ade0e5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Indy NXT · Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-04-04-ade0e5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-04-04-64e9d4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:IndyCar · Children's of Alabama Indy Grand Prix
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-04-04-64e9d4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-04-04-286640@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:NASCAR Cup · Goodyear 400
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-04-04-2866
+ 40
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-04-08-d1f3ec@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:WRC · Croatia Rally
+LOCATION:Croatie
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-04-08-d1f3ec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-09-79c0bc-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:Formule 1 · Essais libres 1 · Japanese Grand Prix
+LOCATION:Suzuka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-09-79c0bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-09-79c0bc-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270409T063000Z
+DTEND:20270409T071400Z
+SUMMARY:Formule 1 · Qualifications sprint · Japanese Grand Prix
+LOCATION:Suzuka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-09-79c0bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-09-79c0bc-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270410T020000Z
+DTEND:20270410T030000Z
+SUMMARY:Formule 1 · Course sprint · Japanese Grand Prix
+LOCATION:Suzuka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-09-79c0bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-09-79c0bc-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:Formule 1 · Qualifications · Japanese Grand Prix
+LOCATION:Suzuka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-09-79c0bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-09-79c0bc-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270411T060000Z
+DTEND:20270411T080000Z
+SUMMARY:Formule 1 · Course · Japanese Grand Prix
+LOCATION:Suzuka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-09-79c0bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-04-09-c978ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Formula Regional European · Algarve International Circuit \, Port
+ imão
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-04-09-c978ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-04-09-d8d652@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:International GT Open · Algarve International Circuit \, Portimã
+ o
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-04-09-d8d652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-09-7d5f4b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at B
+ ristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-09-7d
+ 5f4b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-04-10-540333@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:British GT · 60 mins
+LOCATION:Snetterton Circuit \, Norfolk\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-04-10-5403
+ 33
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-04-10-3c98ae@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:BTCC · Donington Park (National Circuit\, Leicestershire )
+LOCATION:Donington Park (National Circuit\, Leicestershire )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-04-10-3c98ae
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-10-fff21b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-10-
+ fff21b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-04-11-3073b1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:NASCAR Cup · Food City 500
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-04-11-3073
+ b1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-04-11-40e2cf@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:WEC · 6 Hours of Imola
+LOCATION:Imola Circuit\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-04-11-40e2cf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-04-15-421762@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:Formule 2 · Bahrain International Circuit \, Sakhir
+LOCATION:Bahrain International Circuit \, Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-04-15-421762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-04-15-5c5f4e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:GT World Challenge Europe · Circuit Paul Ricard
+LOCATION:Circuit Paul Ricard\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-04-15-5c5
+ f4e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-16-89bb27-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270416T053000Z
+DTEND:20270416T063000Z
+SUMMARY:Formule 1 · Essais libres 1 · Chinese Grand Prix
+LOCATION:Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-16-89bb27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-16-89bb27-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270416T090000Z
+DTEND:20270416T100000Z
+SUMMARY:Formule 1 · Essais libres 2 · Chinese Grand Prix
+LOCATION:Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-16-89bb27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-16-89bb27-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270417T043000Z
+DTEND:20270417T053000Z
+SUMMARY:Formule 1 · Essais libres 3 · Chinese Grand Prix
+LOCATION:Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-16-89bb27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-16-89bb27-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270417T080000Z
+DTEND:20270417T090000Z
+SUMMARY:Formule 1 · Qualifications · Chinese Grand Prix
+LOCATION:Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-16-89bb27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-16-89bb27-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:Formule 1 · Course · Chinese Grand Prix
+LOCATION:Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-16-89bb27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-04-16-3b0e65@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Formula E · Jeddah ePrix
+LOCATION:Jeddah Corniche Circuit\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-04-16-3b0e6
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-04-16-6b5549@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:GT4 European Series · Circuit Paul Ricard \, Le Castellet \, Fran
+ ce
+LOCATION:Circuit Paul Ricard \, Le Castellet \, France\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-04-16-6b55
+ 49
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-04-16-87fc39@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:GT World Challenge Australia · Phillip Island Grand Prix Circuit
+LOCATION:Phillip Island Grand Prix Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-04-16-
+ 87fc39
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-04-17-14269b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:F1 Academy · Shanghai International Circuit \, Shanghai
+LOCATION:Shanghai International Circuit \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-04-17-1426
+ 9b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-04-17-4cb19f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Formula E · Jeddah ePrix
+LOCATION:Jeddah Corniche Circuit\, Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-04-17-4cb19
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-04-17-91e3e7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:IMSA WeatherTech · Acura Grand Prix of Long Beach
+LOCATION:Long Beach Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-04-17-91e3e7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-17-75a19a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Martinsvi
+ lle
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-17-
+ 75a19a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-04-17-747f29@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Super Formula · Mobility Resort Motegi
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-04-17-7
+ 47f29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-04-18-35ebc2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:IndyCar · Grand Prix of Long Beach
+LOCATION:S Streets of Long Beach\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-04-18-35ebc2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-04-18-1583d8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Martinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-04-18-1583
+ d8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-04-23-3d13f2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Formula Regional European · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-04-23-3d13f2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-04-24-e0a819@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:ADAC GT Masters · Red Bull Ring
+LOCATION:Red Bull Ring\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-04-24
+ -e0a819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-04-24-9c2be9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:DTM · Red Bull Ring
+LOCATION:Red Bull Ring\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-04-24-9c2be9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-24-d392fb@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-24-
+ d392fb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-04-25-e4710f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:NASCAR Cup · NSCAR Cup Series Race at Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-04-25-e471
+ 0f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-04-25-ec2d77@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:WEC · 6 Hours of Silverstone
+LOCATION:Silverstone Circuit\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-04-25-ec2d77
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-30-b1f5a3-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270430T173000Z
+DTEND:20270430T183000Z
+SUMMARY:Formule 1 · Essais libres 1 · Miami Grand Prix
+LOCATION:Miami\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-30-b1f5a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-30-b1f5a3-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270430T210000Z
+DTEND:20270430T220000Z
+SUMMARY:Formule 1 · Essais libres 2 · Miami Grand Prix
+LOCATION:Miami\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-30-b1f5a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-30-b1f5a3-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270501T163000Z
+DTEND:20270501T173000Z
+SUMMARY:Formule 1 · Essais libres 3 · Miami Grand Prix
+LOCATION:Miami\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-30-b1f5a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-30-b1f5a3-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:Formule 1 · Qualifications · Miami Grand Prix
+LOCATION:Miami\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-30-b1f5a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-04-30-b1f5a3-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270502T200000Z
+DTEND:20270502T220000Z
+SUMMARY:Formule 1 · Course · Miami Grand Prix
+LOCATION:Miami\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-04-30-b1f5a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-04-30-a69503@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:International GT Open · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-04-30-a69503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-30-6b3a9c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at T
+ exas
+LOCATION:Texas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-30-6b
+ 3a9c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-05-01-349064@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:ELMS · 4 Hours of Le Castellet
+LOCATION:Circuit Paul Ricard\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-05-01-349064
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-01-6d36ac@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Formula E · Monaco ePrix
+LOCATION:Circuit de Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-01-6d36a
+ c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-05-01-44614e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:GT World Challenge Asia · Chang International Circuit \, Buriram 
+ \, Thailand
+LOCATION:Chang International Circuit \, Buriram \, Thailand\, Thaïlande
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-05-01-44614
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-05-01-df3287@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:GT World Challenge Europe · Brands Hatch
+LOCATION:Brands Hatch\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-05-01-df3
+ 287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-01-8fcaa6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Texas
+LOCATION:Texas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-01-
+ 8fcaa6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-02-a5cdde@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Formula E · Monaco ePrix
+LOCATION:Circuit de Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-02-a5cdd
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-05-02-c17268@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:IMSA WeatherTech · StubHub Monterey SportsCar Championship
+LOCATION:WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-05-02-c17268
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-05-02-c4161d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Texas
+LOCATION:Texas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-05-02-c416
+ 1d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-05-03-8902b3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:Super GT · Fuji GT 3 Hours Race GW Special
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-05-03-8902b3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-05-06-d7344d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:WRC · Rally Islas Canarias
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-05-06-d7344d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-05-07-3907dc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Intercontinental GT Challenge · Texas 8 Hour Presented by AWS
+LOCATION:Circuit of the Americas \, Austin\, Texas \, United States\, Éta
+ ts-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/igtc-2027-05-07-3907dc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-05-07-5bf64b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Supercars (Australie) · 11
+LOCATION:Euromarque Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-07-5bf64
+ b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-05-08-b799e7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:BTCC · Brands Hatch (Indy Circuit\, Kent )
+LOCATION:Brands Hatch (Indy Circuit\, Kent )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-08-b799e7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-05-08-bd7140@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:DTM · Motorsport Arena Oschersleben
+LOCATION:Motorsport Arena Oschersleben\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-05-08-bd7140
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-08-20ec59@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Formula E · Berlin ePrix
+LOCATION:Tempelhof Airport Street Circuit\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-08-20ec5
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-05-08-ce3dd3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:GT World Challenge America · Circuit of the Americas \, Austin\, 
+ Texas
+LOCATION:Circuit of the Americas \, Austin\, Texas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-05-08-ce
+ 3dd3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-05-08-3ad7ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:IndyCar · TBA
+LOCATION:O Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-05-08-3ad7ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-08-b8f0b8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at K
+ ansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-08-b8
+ f0b8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-09-6aa3fd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Formula E · Berlin ePrix
+LOCATION:Tempelhof Airport Street Circuit\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-09-6aa3f
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-05-09-023202@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Kansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-05-09-0232
+ 02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-13-8058ee@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Formule 2 · Circuit de Barcelona-Catalunya \, Montmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-05-13-8058ee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-05-14-4fa610@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Formula Regional European · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-05-14-4fa610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-05-14-5b832f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:International GT Open · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-05-14-5b832f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-05-14-ea3e90@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Supercars (Australie) · 14
+LOCATION:Taupō International Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-14-ea3e9
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-05-15-bc4bfc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Indy NXT · Grand Prix of Indianapolis
+LOCATION:R Indianapolis Motor Speedway Road Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-05-15-bc4bfc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-05-15-c180e2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:IndyCar · Sonsio Grand Prix
+LOCATION:R Indianapolis Motor Speedway Road Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-05-15-c180e2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-15-902f80@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Dover
+LOCATION:Dover Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-15-
+ 902f80
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-05-15-0c0599@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Super Formula · Autopolis
+LOCATION:Autopolis\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-05-15-0
+ c0599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-05-15-c7f8c5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:WEC · 6 Hours of Spa-Francorchamps
+LOCATION:Circuit de Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-05-15-c7f8c5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-05-16-5f4148@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:NASCAR Cup · ECOSAVE 400
+LOCATION:Dover Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-05-16-5f41
+ 48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-05-21-1b5bde-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:Formule 1 · Essais libres 1 · Canadian Grand Prix
+LOCATION:Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-05-21-1b5bde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-05-21-1b5bde-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270521T203000Z
+DTEND:20270521T211400Z
+SUMMARY:Formule 1 · Qualifications sprint · Canadian Grand Prix
+LOCATION:Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-05-21-1b5bde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-05-21-1b5bde-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270522T160000Z
+DTEND:20270522T170000Z
+SUMMARY:Formule 1 · Course sprint · Canadian Grand Prix
+LOCATION:Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-05-21-1b5bde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-05-21-1b5bde-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:Formule 1 · Qualifications · Canadian Grand Prix
+LOCATION:Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-05-21-1b5bde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-05-21-1b5bde-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270523T190000Z
+DTEND:20270523T210000Z
+SUMMARY:Formule 1 · Course · Canadian Grand Prix
+LOCATION:Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-05-21-1b5bde
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-05-21-b7f6fa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:GT4 European Series · Imola Circuit \, Imola \, Italy
+LOCATION:Imola Circuit \, Imola \, Italy\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-05-21-b7f6
+ fa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-05-21-e14ead@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:GT World Challenge America · Watkins Glen International \, Watkin
+ s Glen\, New York
+LOCATION:Watkins Glen International \, Watkins Glen\, New York\, États-Un
+ is
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-05-21-e1
+ 4ead
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-05-21-36b079@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:GT World Challenge Europe · Imola Circuit
+LOCATION:Imola Circuit\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-05-21-36b
+ 079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-21-c7cef3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at N
+ orth Wilkesboro
+LOCATION:North Wilkesboro Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-21-c7
+ cef3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-05-22-fba43b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:F1 Academy · Circuit Gilles Villeneuve \, Montreal
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-05-22-fba4
+ 3b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-05-22-808c09@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Formule 3 · Circuit Gilles Villeneuve \, Montreal
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-05-22-808c09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-22-fcac35@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at North Wil
+ kesboro
+LOCATION:North Wilkesboro Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-22-
+ fcac35
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-05-23-80d537@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:NASCAR Cup · NASCAR Cup Series All-Star Race
+LOCATION:North Wilkesboro Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-05-23-80d5
+ 37
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-26-ab1628@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Formule 2 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-05-26-ab1628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-05-27-5069b6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Intercontinental GT Challenge · ADAC Ravenol Nürburgring 24 Hour
+ s
+LOCATION:Nürburgring Nordschleife \, Nürburg \, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/igtc-2027-05-27-5069b6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-05-28-38b32c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:GT World Challenge Australia · The Bend Motorsport Park
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-05-28-
+ 38b32c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-28-4b4c63@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at C
+ harlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-28-4b
+ 4c63
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-05-29-853d2e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:British GT · 60 mins
+LOCATION:Oulton Park \, Cheshire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-05-29-853d
+ 2e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-05-29-a5c77c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:BTCC · Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )
+LOCATION:Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )\, Royaum
+ e-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-29-a5c77c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-29-369756@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Formula E · British ePrix
+LOCATION:Brands Hatch\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-29-36975
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-29-f691db@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-29-
+ f691db
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-05-30-8b86ff@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Formula E · British ePrix
+LOCATION:Brands Hatch\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-05-30-8b86f
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-05-30-2d2283@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:IndyCar · 111th Running of the Indianapolis 500
+LOCATION:O Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-05-30-2d2283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-05-30-fbbe21@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:NASCAR Cup · Coca-Cola 600
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-05-30-fbbe
+ 21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-06-03-e0c4eb@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:WRC · Rally Japan
+LOCATION:Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-06-03-e0c4eb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-04-cacfc1-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270604T103000Z
+DTEND:20270604T113000Z
+SUMMARY:Formule 1 · Essais libres 1 · Monaco Grand Prix
+LOCATION:Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-04-cacfc1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-04-cacfc1-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270604T143000Z
+DTEND:20270604T151400Z
+SUMMARY:Formule 1 · Qualifications sprint · Monaco Grand Prix
+LOCATION:Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-04-cacfc1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-04-cacfc1-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270605T100000Z
+DTEND:20270605T110000Z
+SUMMARY:Formule 1 · Course sprint · Monaco Grand Prix
+LOCATION:Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-04-cacfc1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-04-cacfc1-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:Formule 1 · Qualifications · Monaco Grand Prix
+LOCATION:Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-04-cacfc1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-04-cacfc1-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:Formule 1 · Course · Monaco Grand Prix
+LOCATION:Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-04-cacfc1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-06-04-2f8a35@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:International GT Open · Misano World Circuit Marco Simoncelli \, 
+ Misano Adriatico
+LOCATION:Misano World Circuit Marco Simoncelli \, Misano Adriatico\, Itali
+ e
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-06-04-2f8a35
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-04-e33172@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at N
+ ashville
+LOCATION:Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-04-e3
+ 3172
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-06-04-68db8c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:Super Taikyu · NAPAC Fuji 24 Hours Race
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-06-04-68
+ db8c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-06-05-f6362d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Formule 3 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-06-05-f6362d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-06-05-b7b993@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:IMSA WeatherTech · Chevrolet Detroit Sports Car Classic
+LOCATION:Detroit Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-06-05-b7b993
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-05-189423@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Nashville
+LOCATION:Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-05-
+ 189423
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-06-672e95@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Indy NXT · Detroit Grand Prix
+LOCATION:S Detroit Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-06-672e95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-06-06-1e5122@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:IndyCar · Chevrolet Detroit Grand Prix
+LOCATION:S Streets of Detroit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-06-06-1e5122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-06-06-e1b7b9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:NASCAR Cup · Cracker Barrel 400
+LOCATION:Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-06-06-e1b7
+ b9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-06-06-af5313@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Porsche Supercup · Circuit de Monaco \, Monte Carlo
+LOCATION:Circuit de Monaco \, Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-06-0
+ 6-af5313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-06-11-a4edcd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:IMSA Michelin Pilot Challenge · O’Reilly Auto Parts Four Hours 
+ of Mid-Ohio
+LOCATION:Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-06-11-a4ed
+ cd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-11-929e50@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at P
+ ocono
+LOCATION:Pocono Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-11-92
+ 9e50
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-06-12-2440eb@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:BTCC · Oulton Park (Island Circuit\, Cheshire )
+LOCATION:Oulton Park (Island Circuit\, Cheshire )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-06-12-2440eb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-06-12-3dd00a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:GT World Challenge Asia · Suzuka International Racing Course \, S
+ uzuka \, Mie
+LOCATION:Suzuka International Racing Course \, Suzuka \, Mie\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-06-12-3dd00
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-12-456628@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Pocono
+LOCATION:Pocono Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-12-
+ 456628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-06-12-0457a6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:WEC · 24 Hours of Le Mans
+LOCATION:Circuit de la Sarthe\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-06-12-0457a6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-13-f8ee56@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Indy NXT · World Wide Technology Raceway
+LOCATION:O World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-13-f8ee56
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-06-13-96abc1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:IndyCar · Bommarito Automotive Group 500
+LOCATION:O World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-06-13-96abc1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-06-13-d9a8a1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Pocono
+LOCATION:Pocono Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-06-13-d9a8
+ a1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-18-7b5a57-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270618T123000Z
+DTEND:20270618T133000Z
+SUMMARY:Formule 1 · Essais libres 1 · Portuguese Grand Prix
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-18-7b5a57
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-18-7b5a57-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270618T160000Z
+DTEND:20270618T170000Z
+SUMMARY:Formule 1 · Essais libres 2 · Portuguese Grand Prix
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-18-7b5a57
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-18-7b5a57-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:Formule 1 · Essais libres 3 · Portuguese Grand Prix
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-18-7b5a57
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-18-7b5a57-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:Formule 1 · Qualifications · Portuguese Grand Prix
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-18-7b5a57
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-06-18-7b5a57-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:Formule 1 · Course · Portuguese Grand Prix
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-06-18-7b5a57
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-06-18-2a3a16@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Formula E · Dutch ePrix
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-06-18-2a3a1
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-06-18-6c6a4b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Formula Regional European · Circuit de Spa-Francorchamps \, Stave
+ lot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-06-18-6c6a4b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-06-18-2c597a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:GT World Challenge America · Road Atlanta \, Braselton\, Georgia
+LOCATION:Road Atlanta \, Braselton\, Georgia\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-06-18-2c
+ 597a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-06-18-860e71@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:Super GT · Sepang GT 300 km Race
+LOCATION:Sepang International Circuit\, Malaisie
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-06-18-860e71
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-06-18-45d2f6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Supercars (Australie) · 17
+LOCATION:Hidden Valley Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-06-18-45d2f
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-06-19-14ef7d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:ADAC GT Masters · Lausitzring
+LOCATION:Lausitzring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-06-19
+ -14ef7d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-06-19-235cf3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:British GT · 120 mins
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot \, Belgium\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-06-19-235c
+ f3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-06-19-6168d6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:DTM · Lausitzring
+LOCATION:Lausitzring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-06-19-6168d6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-06-19-591e1d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Formula E · Dutch ePrix
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-06-19-591e1
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-19-90d8d3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at M
+ ichigan
+LOCATION:Michigan International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-19-90
+ d8d3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-06-20-9bdc12@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:NASCAR Cup · Firekeepers Casino 400
+LOCATION:Michigan International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-06-20-9bdc
+ 12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-06-20-5e96ff@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Porsche Supercup · Algarve International Circuit \, Portimão
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-06-2
+ 0-5e96ff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-06-24-dc72d7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270626
+SUMMARY:Formule 2 · Baku City Circuit \, Baku
+LOCATION:Baku City Circuit \, Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-06-24-dc72d7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-06-24-812c15@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:GT4 European Series · Circuit de Spa-Francorchamps \, Stavelot \,
+  Belgium
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot \, Belgium\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-06-24-812c
+ 15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-06-24-e4ca59@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:GT World Challenge Europe · Circuit de Spa-Francorchamps
+LOCATION:Circuit de Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-06-24-e4c
+ a59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-06-24-d4a817@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:Intercontinental GT Challenge · CrowdStrike 24 Hours of Spa
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot \, Belgium\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/igtc-2027-06-24-d4a817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-06-24-39eae5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:IMSA Michelin Pilot Challenge · Watkins Glen International
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-06-24-39ea
+ e5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-06-24-146c08@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:WRC · Acropolis Rally Greece
+LOCATION:Grèce
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-06-24-146c08
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-06-26-2be75d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Formula E · Madrid ePrix
+LOCATION:Circuito del Jarama\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-06-26-2be75
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-26-016d8f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Indy NXT · Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-26-016d8f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-26-a21aaf@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Chicago
+LOCATION:Chicagoland Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-26-
+ a21aaf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-06-26-8fa633@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:Super Formula · Sportsland SUGO
+LOCATION:Sportsland SUGO\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-06-26-8
+ fa633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-06-27-ba8ae0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Formula E · Madrid ePrix
+LOCATION:Circuito del Jarama\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-06-27-ba8ae
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-06-27-ec29fe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IMSA WeatherTech · Sahlen's Six Hours of The Glen
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-06-27-ec29fe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-27-eee43b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Indy NXT · Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-27-eee43b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-06-27-31b669@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IndyCar · XPEL Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-06-27-31b669
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-06-27-35718b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:NASCAR Cup · eero 400
+LOCATION:Chicagoland Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-06-27-3571
+ 8b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-02-9f748e-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · British Grand Prix
+LOCATION:Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-02-9f748e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-02-9f748e-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270702T153000Z
+DTEND:20270702T161400Z
+SUMMARY:Formule 1 · Qualifications sprint · British Grand Prix
+LOCATION:Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-02-9f748e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-02-9f748e-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270703T110000Z
+DTEND:20270703T120000Z
+SUMMARY:Formule 1 · Course sprint · British Grand Prix
+LOCATION:Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-02-9f748e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-02-9f748e-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:Formule 1 · Qualifications · British Grand Prix
+LOCATION:Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-02-9f748e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-02-9f748e-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:Formule 1 · Course · British Grand Prix
+LOCATION:Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-02-9f748e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-07-02-06dbe1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:International GT Open · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-07-02-06dbe1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-07-03-922b1b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:DTM · Norisring
+LOCATION:Norisring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-07-03-922b1b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-03-6fac4a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:F1 Academy · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-07-03-6fac
+ 4a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-07-03-b4744a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:Formule 3 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-07-03-b4744a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-03-b24e8b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Indy NXT · Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-03-b24e8b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-03-b493fa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Iowa
+LOCATION:Iowa Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-03-
+ b493fa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-07-04-02c326@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:ELMS · 4 Hours of Imola
+LOCATION:Imola Circuit\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-07-04-02c326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-04-ff0478@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Indy NXT · Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-04-ff0478
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-07-04-7160ce@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:IndyCar · Honda Indy 200 at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-07-04-7160ce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-07-04-efff2e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:NASCAR Cup · Iowa Corn 350 Powered by Ethanol
+LOCATION:Iowa Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-07-04-efff
+ 2e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-08-bd68a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270710
+SUMMARY:Formule 2 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-08-bd68a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-07-08-95872a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:WRC · Rally d'Italia
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-07-08-95872a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-09-b75fce-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · Austrian Grand Prix
+LOCATION:Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-09-b75fce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-09-b75fce-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:Formule 1 · Essais libres 2 · Austrian Grand Prix
+LOCATION:Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-09-b75fce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-09-b75fce-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:Formule 1 · Essais libres 3 · Austrian Grand Prix
+LOCATION:Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-09-b75fce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-09-b75fce-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:Formule 1 · Qualifications · Austrian Grand Prix
+LOCATION:Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-09-b75fce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-09-b75fce-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:Formule 1 · Course · Austrian Grand Prix
+LOCATION:Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-09-b75fce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-07-09-445630@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:IMSA Michelin Pilot Challenge · Canadian Tire Motorsport Park
+LOCATION:Canadian Tire Motorsport Park\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-07-09-4456
+ 30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-07-09-6d19ac@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Supercars (Australie) · 20
+LOCATION:Reid Park Street Circuit
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-07-09-6d19a
+ c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-07-10-c6866c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:ADAC GT Masters · Nürburgring
+LOCATION:Nürburgring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-07-10
+ -c6866c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-07-10-9ae6ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:Formule 3 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-07-10-9ae6ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-07-10-bea0bd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Formula E · Shanghai ePrix
+LOCATION:Shanghai International Circuit\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-07-10-bea0b
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-07-10-740065@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:GT World Challenge Asia · Fuji Speedway \, Oyama \, Shizuoka
+LOCATION:Fuji Speedway \, Oyama \, Shizuoka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-07-10-74006
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-10-e425ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Sonoma
+LOCATION:Sonoma Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-10-
+ e425ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-10-0f5e72@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at L
+ ime Rock
+LOCATION:Lime Rock Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-10-0f
+ 5e72
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-07-11-e3e3e2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Formula E · Shanghai ePrix
+LOCATION:Shanghai International Circuit\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-07-11-e3e3e
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-07-11-6682c0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:IMSA WeatherTech · Chevrolet Grand Prix
+LOCATION:Canadian Tire Motorsport Park\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-07-11-6682c0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-07-11-ccf216@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:NASCAR Cup · Toyota / Save Mart 350
+LOCATION:Sonoma Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-07-11-ccf2
+ 16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-07-11-b70ae0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Porsche Supercup · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-07-1
+ 1-b70ae0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-07-11-34b8c9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:WEC · 6 Hours of São Paulo
+LOCATION:Interlagos Circuit\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-07-11-34b8c9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-15-cc7608@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270717
+SUMMARY:Formule 2 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-15-cc7608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-07-16-ff61ae@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Formula Regional European · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-07-16-ff61ae
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-07-16-d4ac26@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:International GT Open · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-07-16-d4ac26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-07-16-f84367@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:GT4 European Series · Misano World Circuit \, Misano \, Italy
+LOCATION:Misano World Circuit \, Misano \, Italy\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-07-16-f843
+ 67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-07-16-dc25b4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:GT World Challenge Europe · Misano World Circuit
+LOCATION:Misano World Circuit\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-07-16-dc2
+ 5b4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-17-3f01a1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at A
+ tlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-17-3f
+ 01a1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-07-17-3bc14e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-07-17-3
+ bc14e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-07-18-4d3054@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:IndyCar · IndyCar Grand Prix of Barcelona
+LOCATION:R Circuit de Barcelona-Catalunya\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-07-18-4d3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-07-18-697083@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-07-18-6970
+ 83
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-07-22-5d5937@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:WRC · Rally Estonia
+LOCATION:Estonie
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-07-22-5d5937
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-23-aa2117-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · Belgian Grand Prix
+LOCATION:Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-23-aa2117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-23-aa2117-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:Formule 1 · Essais libres 2 · Belgian Grand Prix
+LOCATION:Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-23-aa2117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-23-aa2117-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:Formule 1 · Essais libres 3 · Belgian Grand Prix
+LOCATION:Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-23-aa2117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-23-aa2117-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:Formule 1 · Qualifications · Belgian Grand Prix
+LOCATION:Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-23-aa2117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-23-aa2117-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:Formule 1 · Course · Belgian Grand Prix
+LOCATION:Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-23-aa2117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-07-23-845789@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:GT World Challenge Australia · Sydney Motorsport Park
+LOCATION:Sydney Motorsport Park\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-07-23-
+ 845789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-23-d91337@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at L
+ OIRP
+LOCATION:Lucas Oil Indianapolis Raceway Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-23-d9
+ 1337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-07-24-f42f55@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:BTCC · Thruxton Circuit ( Hampshire )
+LOCATION:Thruxton Circuit ( Hampshire )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-07-24-f42f55
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-07-24-077b95@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Formula E · Tokyo ePrix
+LOCATION:Tokyo Street Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-07-24-077b9
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-24-135bc1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Indianapo
+ lis
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-24-
+ 135bc1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-07-24-f3a3d1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:Super Taikyu · Super Taikyu Race in Autopolis
+LOCATION:Autopolis\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-07-24-f3
+ a3d1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-e-2027-07-25-11ba85@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Formula E · Tokyo ePrix
+LOCATION:Tokyo Street Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/formula-e-2027-07-25-11ba8
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-07-25-ecb3ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Indianapolis
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-07-25-ecb3
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-07-25-b4fbad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Porsche Supercup · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-07-2
+ 5-b4fbad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-29-89c5de@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270731
+SUMMARY:Formule 2 · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-29-89c5de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-07-29-5d3799@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:IMSA Michelin Pilot Challenge · Road America
+LOCATION:Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-07-29-5d37
+ 99
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-07-29-a9aa51@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:WRC · Rally Finland
+LOCATION:Finlande
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-07-29-a9aa51
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-30-277977-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · Hungarian Grand Prix
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-30-277977
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-30-277977-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:Formule 1 · Essais libres 2 · Hungarian Grand Prix
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-30-277977
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-30-277977-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:Formule 1 · Essais libres 3 · Hungarian Grand Prix
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-30-277977
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-30-277977-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:Formule 1 · Qualifications · Hungarian Grand Prix
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-30-277977
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-07-30-277977-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:Formule 1 · Course · Hungarian Grand Prix
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-07-30-277977
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-07-30-14130d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:Formula Regional European · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-07-30-14130d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-07-30-7579a0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:GT World Challenge Europe · Circuit de Nevers Magny-Cours
+LOCATION:Circuit de Nevers Magny-Cours\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-07-30-757
+ 9a0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-07-31-6ac0ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:F1 Academy · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-07-31-6ac0
+ ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-31-29de14@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Indy NXT · Grand Prix of Portland
+LOCATION:R Portland International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-31-29de14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-31-cfb499@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at San Diego
+LOCATION:San Diego Street Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-31-
+ cfb499
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-07-31-739550@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:Super GT · Suzuka GT 300 km Race
+LOCATION:Suzuka Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-07-31-739550
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-01-49d23d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:IndyCar · OnlyBulls Grand Prix of Portland
+LOCATION:R Portland International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-08-01-49d23d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-08-01-4d59a4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:NASCAR Cup · Anduril 250 Race the Base
+LOCATION:San Diego Street Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-08-01-4d59
+ a4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-08-01-9e577c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Porsche Supercup · Hungaroring \, Budapest
+LOCATION:Hungaroring \, Budapest\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-08-0
+ 1-9e577c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-08-06-e34316@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:Formula Regional European · Circuit Zandvoort \, Zandvoort
+LOCATION:Circuit Zandvoort \, Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-08-06-e34316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-08-06-5b5451@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:Supercars (Australie) · 23
+LOCATION:Wanneroo Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-06-5b545
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-08-07-e84b04@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:ADAC GT Masters · Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-08-07
+ -e84b04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-08-07-81774f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:British GT · 180 mins
+LOCATION:Silverstone Circuit \, Northamptonshire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-08-07-8177
+ 4f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-08-07-14dbe9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:BTCC · Knockhill Racing Circuit ( Fife )
+LOCATION:Knockhill Racing Circuit ( Fife )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-07-14dbe9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-08-07-90687a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:DTM · Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-08-07-90687a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-08-08-6d5169@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:IMSA WeatherTech · Motul SportsCar Endurance Grand Prix
+LOCATION:Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-08-08-6d5169
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-08-12-bb1517@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at B
+ ristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-08-12-bb
+ 1517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-13-eb4c6b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-13-
+ eb4c6b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-08-14-65b556@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+SUMMARY:BTCC · Croft Circuit ( North Yorkshire )
+LOCATION:Croft Circuit ( North Yorkshire )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-14-65b556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-08-14-041ec5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:NASCAR Cup · Bristol Night Race
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-08-14-041e
+ c5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-15-b379a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:IndyCar · Ontario Honda Dealers Indy at Markham
+LOCATION:S Streets of Markham\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-08-15-b379a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-08-20-a8e822@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:IMSA Michelin Pilot Challenge · Virginia International Raceway
+LOCATION:Virginia International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-08-20-a8e8
+ 22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-08-20-66d901@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at B
+ owman Gray
+LOCATION:Bowman Gray Stadium\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-08-20-66
+ d901
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-08-21-68e1e5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:DTM · Nürburgring
+LOCATION:Nürburgring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-08-21-68e1e5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-21-6841e9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at WWTR
+LOCATION:World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-21-
+ 6841e9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-08-22-a753f0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:ELMS · 4 Hours of Spa-Francorchamps
+LOCATION:Circuit de Spa-Francorchamps\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-08-22-a753f0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-08-22-ab4b44@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:IMSA WeatherTech · Michelin GT Challenge at VIR
+LOCATION:Virginia International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-08-22-ab4b44
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-08-22-aa6359@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at WWTR
+LOCATION:World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-08-22-aa63
+ 59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-08-26-5fbfbe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+SUMMARY:Formule 2 · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-08-26-5fbfbe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-08-26-32dacc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:WRC · Rally US
+LOCATION:États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-08-26-32dacc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-08-27-3c60a1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:GT World Challenge America · Road America \, Elkhart Lake\, Wisco
+ nsin
+LOCATION:Road America \, Elkhart Lake\, Wisconsin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-08-27-3c
+ 60a1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-08-27-ed8493@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:GT World Challenge Europe · Nürburgring
+LOCATION:Nürburgring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-08-27-ed8
+ 493
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-27-3ead37@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Daytona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-27-
+ 3ead37
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-08-27-190017@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Supercars (Australie) · 26
+LOCATION:Sandown Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-27-19001
+ 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-08-28-c0dbe2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Indy NXT · Milwaukee Mile
+LOCATION:O Milwaukee Mile\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-08-28-c0dbe2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-28-f87e89@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:IndyCar · Snap-on Milwaukee Mile double-header
+LOCATION:O Milwaukee Mile\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-08-28-f87e89
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-08-28-349b04@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:NASCAR Cup · Coke Zero Sugar 400
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-08-28-349b
+ 04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-08-28-ad9ec4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:Super Taikyu · SUGO Super Taikyu Race
+LOCATION:Sportsland SUGO\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-08-28-ad
+ 9ec4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-08-29-b2de13@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:IndyCar · Snap-on Milwaukee Mile double-header
+LOCATION:O Milwaukee Mile\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-08-29-b2de13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-09-02-d60483@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270904
+SUMMARY:Formule 2 · Autodromo Nazionale Monza \, Monza
+LOCATION:Autodromo Nazionale Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-09-02-d60483
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-03-8c6c4c-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:Formule 1 · Essais libres 1 · Italian Grand Prix
+LOCATION:Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-03-8c6c4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-03-8c6c4c-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270903T143000Z
+DTEND:20270903T151400Z
+SUMMARY:Formule 1 · Qualifications sprint · Italian Grand Prix
+LOCATION:Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-03-8c6c4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-03-8c6c4c-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270904T100000Z
+DTEND:20270904T110000Z
+SUMMARY:Formule 1 · Course sprint · Italian Grand Prix
+LOCATION:Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-03-8c6c4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-03-8c6c4c-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:Formule 1 · Qualifications · Italian Grand Prix
+LOCATION:Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-03-8c6c4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-03-8c6c4c-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:Formule 1 · Course · Italian Grand Prix
+LOCATION:Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-03-8c6c4c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-09-04-062541@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Formule 3 · Monza Circuit \, Monza
+LOCATION:Monza Circuit \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-09-04-062541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-09-04-3b1aa0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Intercontinental GT Challenge · Suzuka 1000 km
+LOCATION:Suzuka International Racing Course \, Suzuka\, Mie Prefecture \, 
+ Japan\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/igtc-2027-09-04-3b1aa0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-09-04-689436@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Indy NXT · Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-09-04-689436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-04-875caa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Darlingto
+ n
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-04-
+ 875caa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-09-04-039bae@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Super GT · Suzuka 1000 km
+LOCATION:Suzuka Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-09-04-039bae
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-09-05-4fb417@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:ELMS · Goodyear 4 Hours of Silverstone
+LOCATION:Silverstone Circuit\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-09-05-4fb417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-09-05-43f34a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Indy NXT · Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-09-05-43f34a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2027-09-05-2ca92a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:IndyCar · IndyCar Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indycar-2027-09-05-2ca92a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-09-05-a33a45@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NASCAR Cup · Cook Out Southern 500
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-09-05-a33a
+ 45
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-09-05-92abcc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at C
+ TMP
+LOCATION:Canadian Tire Motorsport Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-09-05-92
+ abcc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-09-05-40b0a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Porsche Supercup · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-09-0
+ 5-40b0a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-10-55ef2a-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:Formule 1 · Essais libres 1 · Spanish Grand Prix
+LOCATION:Madring\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-10-55ef2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-10-55ef2a-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:Formule 1 · Essais libres 2 · Spanish Grand Prix
+LOCATION:Madring\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-10-55ef2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-10-55ef2a-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:Formule 1 · Essais libres 3 · Spanish Grand Prix
+LOCATION:Madring\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-10-55ef2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-10-55ef2a-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:Formule 1 · Qualifications · Spanish Grand Prix
+LOCATION:Madring\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-10-55ef2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-10-55ef2a-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:Formule 1 · Course · Spanish Grand Prix
+LOCATION:Madring\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-10-55ef2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-09-10-1c8a93@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Formula Regional European · Imola Circuit \, Imola
+LOCATION:Imola Circuit \, Imola\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-09-10-1c8a93
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-09-10-c2c570@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:GT World Challenge America · Barber Motorsports Park \, Birmingha
+ m\, Alabama
+LOCATION:Barber Motorsports Park \, Birmingham\, Alabama\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-09-10-c2
+ c570
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-10-ffb627@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Richmond
+LOCATION:Richmond Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-10-
+ ffb627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-09-11-f877a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:British GT · 120 mins
+LOCATION:Brands Hatch \, Kent\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-09-11-f877
+ a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-09-11-7d0b7c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:BTCC · Donington Park (Grand Prix Circuit\, Leicestershire )
+LOCATION:Donington Park (Grand Prix Circuit\, Leicestershire )\, Royaume-U
+ ni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-11-7d0b7c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-09-11-e8b267@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Formule 3 · Madring \, Madrid
+LOCATION:Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-09-11-e8b267
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-09-11-c1b89b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:NASCAR Cup · Cook Out 400
+LOCATION:Richmond Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-09-11-c1b8
+ 9b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-09-12-85f899@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Porsche Supercup · Circuito de Madring \, Madrid
+LOCATION:Circuito de Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-09-1
+ 2-85f899
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-09-12-dccb2a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:WEC · Lone Star Le Mans
+LOCATION:Circuit of the Americas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-09-12-dccb2a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-09-17-d74ae8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:International GT Open · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-09-17-d74ae8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-09-17-3c731f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:GT4 European Series · Circuit Zandvoort \, Zandvoort \, Netherlan
+ ds
+LOCATION:Circuit Zandvoort \, Zandvoort \, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-09-17-3c73
+ 1f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-09-17-bcc057@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:GT World Challenge Europe · Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-09-17-bcc
+ 057
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-09-17-b84a77@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:IMSA Michelin Pilot Challenge · Indianapolis Motor Speedway
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-09-17-b84a
+ 77
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-09-17-90301e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Supercars (Australie) · 27
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-09-17-90301
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-18-a99214@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Watkins G
+ len
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-18-
+ a99214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-09-18-4dd258@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:Super GT · Sugo GT 300 km Race
+LOCATION:Sportsland Sugo\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-09-18-4dd258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-09-19-99ec4f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:IMSA WeatherTech · Tirerack.com Battle on the Bricks
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-09-19-99ec4f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-09-19-dd4df6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:NASCAR Cup · Busch Light at The Glen
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-09-19-dd4d
+ f6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-09-23-7cc07a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:IMSA Michelin Pilot Challenge · FCP Euro Northeast Grand Prix
+LOCATION:Lime Rock Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-09-23-7cc0
+ 7a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-24-8ebd08-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:Formule 1 · Essais libres 1 · Azerbaijan Grand Prix
+LOCATION:Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-24-8ebd08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-24-8ebd08-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:Formule 1 · Essais libres 2 · Azerbaijan Grand Prix
+LOCATION:Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-24-8ebd08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-24-8ebd08-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:Formule 1 · Essais libres 3 · Azerbaijan Grand Prix
+LOCATION:Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-24-8ebd08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-24-8ebd08-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:Formule 1 · Qualifications · Azerbaijan Grand Prix
+LOCATION:Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-24-8ebd08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-09-24-8ebd08-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:Formule 1 · Course · Azerbaijan Grand Prix
+LOCATION:Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-09-24-8ebd08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-09-24-6c40e8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:Formula Regional European · Monza Circuit \, Monza
+LOCATION:Monza Circuit \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-09-24-6c40e8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-09-24-d46bbd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:GT World Challenge Australia · Queensland Raceway
+LOCATION:Queensland Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-09-24-
+ d46bbd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-09-25-9a21bd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:ADAC GT Masters · Sachsenring
+LOCATION:Sachsenring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-09-25
+ -9a21bd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-09-25-d353a3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:BTCC · Silverstone Circuit (National Circuit\, Northamptonshire )
+LOCATION:Silverstone Circuit (National Circuit\, Northamptonshire )\, Roya
+ ume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-25-d353a3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-09-25-856d93@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:DTM · Sachsenring
+LOCATION:Sachsenring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-09-25-856d93
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-09-25-0eae0f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at N
+ ew Hampshire
+LOCATION:New Hampshire Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-09-25-0e
+ ae0f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-09-26-a536f5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at New Hampshire
+LOCATION:New Hampshire Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-09-26-a536
+ f5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-09-26-8ad6e8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:WEC · 6 Hours of Fuji
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-09-26-8ad6e8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-09-30-269bd6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:WRC · Rally Scotland
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-09-30-269bd6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-01-8231fc-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271001T103000Z
+DTEND:20271001T113000Z
+SUMMARY:Formule 1 · Essais libres 1 · Turkish Grand Prix
+LOCATION:Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-01-8231fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-01-8231fc-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271001T140000Z
+DTEND:20271001T150000Z
+SUMMARY:Formule 1 · Essais libres 2 · Turkish Grand Prix
+LOCATION:Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-01-8231fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-01-8231fc-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271002T093000Z
+DTEND:20271002T103000Z
+SUMMARY:Formule 1 · Essais libres 3 · Turkish Grand Prix
+LOCATION:Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-01-8231fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-01-8231fc-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271002T130000Z
+DTEND:20271002T140000Z
+SUMMARY:Formule 1 · Qualifications · Turkish Grand Prix
+LOCATION:Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-01-8231fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-01-8231fc-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:Formule 1 · Course · Turkish Grand Prix
+LOCATION:Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-01-8231fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-2027-10-01-ca2b0b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:GT World Challenge America · Indianapolis Motor Speedway \, India
+ napolis\, Indiana
+LOCATION:Indianapolis Motor Speedway \, Indianapolis\, Indiana\, États-Un
+ is
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-america-2027-10-01-ca
+ 2b0b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-10-01-16ceef@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:GT World Challenge Europe · Hungaroring
+LOCATION:Hungaroring\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-10-01-16c
+ eef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-01-20bddf@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at K
+ ansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-01-20
+ bddf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3-2027-10-02-b9ba37@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Formule 3 · Istanbul Park \, Istanbul
+LOCATION:Istanbul Park \, Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/f3-2027-10-02-b9ba37
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-10-02-479c72@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:GT World Challenge Asia · Beijing Street Circuit \, Beijing \, Ch
+ ina
+LOCATION:Beijing Street Circuit \, Beijing \, China\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-10-02-479c7
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-02-a4e13d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Kansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-02-
+ a4e13d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-10-02-864ddc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Super Taikyu · SUZUKA Race
+LOCATION:Suzuka Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-10-02-86
+ 4ddc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-10-03-95dac0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:NASCAR Cup · Hollywood Casino 400
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-10-03-95da
+ c0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-10-03-c61eb0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Porsche Supercup · Istanbul Park \, Istanbul
+LOCATION:Istanbul Park \, Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-10-0
+ 3-c61eb0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-10-06-0111dd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271010
+SUMMARY:IMSA Michelin Pilot Challenge · Fox Factory 120
+LOCATION:Michelin Raceway Road Atlanta\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-10-06-0111
+ dd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-10-07-fb7163@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271009
+SUMMARY:Formule 2 · Circuito de Jerez \, Jerez de la Frontera
+LOCATION:Circuito de Jerez \, Jerez de la Frontera\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-10-07-fb7163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-10-07-d1db01@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Supercars (Australie) · 28
+LOCATION:Mount Panorama Circuit\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-07-d1db0
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-08-94065c-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271008T093000Z
+DTEND:20271008T103000Z
+SUMMARY:Formule 1 · Essais libres 1 · Singapore Grand Prix
+LOCATION:Singapore\, Singapour
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-08-94065c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-08-94065c-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:Formule 1 · Essais libres 2 · Singapore Grand Prix
+LOCATION:Singapore\, Singapour
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-08-94065c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-08-94065c-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271009T093000Z
+DTEND:20271009T103000Z
+SUMMARY:Formule 1 · Essais libres 3 · Singapore Grand Prix
+LOCATION:Singapore\, Singapour
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-08-94065c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-08-94065c-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:Formule 1 · Qualifications · Singapore Grand Prix
+LOCATION:Singapore\, Singapour
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-08-94065c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-08-94065c-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:Formule 1 · Course · Singapore Grand Prix
+LOCATION:Singapore\, Singapour
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-08-94065c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freca-2027-10-08-3261a3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Formula Regional European · Circuit de Barcelona-Catalunya \, Mon
+ tmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/freca-2027-10-08-3261a3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-10-08-a3ccfa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:International GT Open · Circuit de Barcelona-Catalunya \, Montmel
+ ó
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-10-08-a3ccfa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-10-09-b8a942@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:ADAC GT Masters · Hockenheimring
+LOCATION:Hockenheimring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-10-09
+ -b8a942
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-10-09-608b65@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:BTCC · Brands Hatch (Grand Prix Circuit\, Kent )
+LOCATION:Brands Hatch (Grand Prix Circuit\, Kent )\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-10-09-608b65
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-10-09-f2f698@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:DTM · Hockenheimring
+LOCATION:Hockenheimring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2027-10-09-f2f698
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-10-09-a2a648@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:IMSA WeatherTech · Motul Petit Le Mans
+LOCATION:Michelin Raceway Road Atlanta\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-2027-10-09-a2a648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-09-813ebc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Las Vegas
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-09-
+ 813ebc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-10-09-deb282@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-10-09-d
+ eb282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-10-10-15a7e6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:NASCAR Cup · South Point 400
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-10-10-15a7
+ e6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-15-aa6081@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at C
+ harlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-15-aa
+ 6081
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-10-16-df227f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:British GT · 120 mins
+LOCATION:Donington Park \, Leicestershire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-10-16-df22
+ 7f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-10-16-731f23@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:ELMS · 4 Hours of Portimão
+LOCATION:Algarve International Circuit\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2027-10-16-731f23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-16-28c54e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-16-
+ 28c54e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-10-16-4afef8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:Super GT · Autopolis GT 3 Hours Race
+LOCATION:Autopolis\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-10-16-4afef8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-10-17-4f7b2a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:NASCAR Cup · Bank of America 400
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-10-17-4f7b
+ 2a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-10-21-6ea5f2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:WRC · Rally del Paraguay
+LOCATION:Paraguay
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-10-21-6ea5f2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-22-afc2f3-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:Formule 1 · Essais libres 1 · United States Grand Prix
+LOCATION:Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-22-afc2f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-22-afc2f3-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:Formule 1 · Essais libres 2 · United States Grand Prix
+LOCATION:Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-22-afc2f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-22-afc2f3-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:Formule 1 · Essais libres 3 · United States Grand Prix
+LOCATION:Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-22-afc2f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-22-afc2f3-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:Formule 1 · Qualifications · United States Grand Prix
+LOCATION:Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-22-afc2f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-22-afc2f3-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271024T200000Z
+DTEND:20271024T220000Z
+SUMMARY:Formule 1 · Course · United States Grand Prix
+LOCATION:Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-22-afc2f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gt4-europe-2027-10-22-cb9cc8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:GT4 European Series · Circuit de Barcelona-Catalunya \, Montmeló
+  \, Spain
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló \, Spain\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gt4-europe-2027-10-22-cb9c
+ c8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-2027-10-22-71878b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:GT World Challenge Europe · Circuit de Barcelona-Catalunya
+LOCATION:Circuit de Barcelona-Catalunya\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-europe-2027-10-22-718
+ 78b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-22-41362b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at P
+ hoenix
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-22-41
+ 362b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-10-22-db0d96@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Supercars (Australie) · 29
+LOCATION:Surfers Paradise Street Circuit
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-22-db0d9
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-10-23-fdbe73@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:F1 Academy · Circuit of the Americas \, Austin
+LOCATION:Circuit of the Americas \, Austin\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-10-23-fdbe
+ 73
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-10-23-ebc6d2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:GT World Challenge Asia · Shanghai International Circuit \, Jiadi
+ ng \, Shanghai
+LOCATION:Shanghai International Circuit \, Jiading \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-10-23-ebc6d
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-23-274311@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:NASCAR O'Reilly Series · NFPA 200
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-23-
+ 274311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-10-24-ee0189@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Phoenix
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-10-24-ee01
+ 89
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-29-811817-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271029T173000Z
+DTEND:20271029T183000Z
+SUMMARY:Formule 1 · Essais libres 1 · Mexican Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-29-811817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-29-811817-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271029T210000Z
+DTEND:20271029T210000Z
+SUMMARY:Formule 1 · Essais libres 2 · Mexican Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-29-811817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-29-811817-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:Formule 1 · Essais libres 3 · Mexican Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-29-811817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-29-811817-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:Formule 1 · Qualifications · Mexican Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-29-811817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-10-29-811817-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:Formule 1 · Course · Mexican Grand Prix
+LOCATION:Mexico City\, Mexique
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-10-29-811817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-10-29-7ad9ec@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:GT World Challenge Australia · Mount Panorama Circuit
+LOCATION:Mount Panorama Circuit\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-10-29-
+ 7ad9ec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-29-b48429@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at T
+ alladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-29-b4
+ 8429
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-30-88fe8b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-30-
+ 88fe8b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-10-30-f39dc1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271101
+SUMMARY:Super Taikyu · Super Taikyu Race in Okayama
+LOCATION:Okayama International Circuit\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-10-30-f3
+ 9dc1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-10-31-b748c5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-10-31-b748
+ c5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-11-04-62cc9f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:WRC · Rally Chile
+LOCATION:Chili
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-11-04-62cc9f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-05-6986a6-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271105T143000Z
+DTEND:20271105T153000Z
+SUMMARY:Formule 1 · Essais libres 1 · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-05-6986a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-05-6986a6-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271105T183000Z
+DTEND:20271105T191400Z
+SUMMARY:Formule 1 · Qualifications sprint · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-05-6986a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-05-6986a6-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271106T140000Z
+DTEND:20271106T150000Z
+SUMMARY:Formule 1 · Course sprint · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-05-6986a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-05-6986a6-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:Formule 1 · Qualifications · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-05-6986a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-05-6986a6-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:Formule 1 · Course · São Paulo Grand Prix
+LOCATION:Interlagos\, Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-05-6986a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-11-05-d4cb02@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Race at M
+ artinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-11-05-d4
+ cb02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-11-05-b92d2f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Supercars (Australie) · 31
+LOCATION:Phillip Island Grand Prix Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-05-b92d2
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-11-06-43df9d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Race at Martinsvi
+ lle
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-11-06-
+ 43df9d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-11-06-664768@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271108
+SUMMARY:Super GT · Fuji GT 300 km Race
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-11-06-664768
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-11-06-986449@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:WEC · 8 Hours of Bahrain
+LOCATION:Bahrain International Circuit\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2027-11-06-986449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-11-07-dc7eb3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:NASCAR Cup · NASCAR Cup Series Race at Martinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-11-07-dc7e
+ b3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-11-12-568cbe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Champions
+ hip Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-11-12-56
+ 8cbe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-11-13-200c47@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-11-13-
+ 200c47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-2027-11-14-8ac031@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:NASCAR Cup · NASCAR Cup Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-cup-2027-11-14-8ac0
+ 31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-19-a4ec12-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271119T003000Z
+DTEND:20271119T013000Z
+SUMMARY:Formule 1 · Essais libres 1 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-19-a4ec12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-19-a4ec12-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271119T040000Z
+DTEND:20271119T050000Z
+SUMMARY:Formule 1 · Essais libres 2 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-19-a4ec12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-19-a4ec12-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271120T003000Z
+DTEND:20271120T013000Z
+SUMMARY:Formule 1 · Essais libres 3 · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-19-a4ec12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-19-a4ec12-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271120T040000Z
+DTEND:20271120T050000Z
+SUMMARY:Formule 1 · Qualifications · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-19-a4ec12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-11-19-a4ec12-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271121T040000Z
+DTEND:20271121T060000Z
+SUMMARY:Formule 1 · Course · Las Vegas Grand Prix
+LOCATION:Las Vegas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-11-19-a4ec12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-academy-2027-11-19-b92432@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+SUMMARY:F1 Academy · Las Vegas Strip Circuit \, Paradise
+LOCATION:Las Vegas Strip Circuit \, Paradise\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-academy-2027-11-19-b924
+ 32
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-gt-2027-11-20-ffc015@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:Super GT · Motegi GT 300 km Race
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-gt-2027-11-20-ffc015
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-11-25-1fbe1c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271127
+SUMMARY:Formule 2 · Yas Marina Circuit \, Abu Dhabi
+LOCATION:Yas Marina Circuit \, Abu Dhabi\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-11-25-1fbe1c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-11-25-c0b390@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:GT World Challenge Australia · Adelaide Street Circuit
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-11-25-
+ c0b390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-11-25-97292a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:Supercars (Australie) · 33
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-25-97292
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-11-25-0b8522@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:WRC · Rally Saudi Arabia
+LOCATION:Arabie saoudite
+URL:https://nawetiti.github.io/Vantrak/#/course/wrc-2027-11-25-0b8522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-11-27-d2fc63@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-11-27-d
+ 2fc63
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-03-260669-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:Formule 1 · Essais libres 1 · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-03-260669
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-03-260669-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271203T173000Z
+DTEND:20271203T181400Z
+SUMMARY:Formule 1 · Qualifications sprint · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-03-260669
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-03-260669-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271204T140000Z
+DTEND:20271204T150000Z
+SUMMARY:Formule 1 · Course sprint · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-03-260669
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-03-260669-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:Formule 1 · Qualifications · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-03-260669
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-03-260669-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:Formule 1 · Course · Qatar Grand Prix
+LOCATION:Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-03-260669
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:super-taikyu-2027-12-04-61a33d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271206
+SUMMARY:Super Taikyu · S-Tai FINAL Big Thanksgiving
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-taikyu-2027-12-04-61
+ a33d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-10-4004b9-0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:Formule 1 · Essais libres 1 · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-10-4004b9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Essais libres 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-10-4004b9-1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271210T133000Z
+DTEND:20271210T141400Z
+SUMMARY:Formule 1 · Qualifications sprint · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-10-4004b9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-10-4004b9-2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271211T100000Z
+DTEND:20271211T110000Z
+SUMMARY:Formule 1 · Course sprint · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-10-4004b9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course sprint
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-10-4004b9-3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:Formule 1 · Qualifications · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-10-4004b9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qualifications
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-12-10-4004b9-4@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:Formule 1 · Course · Abu Dhabi Grand Prix
+LOCATION:Yas Marina Circuit\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f1-2027-12-10-4004b9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Course
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

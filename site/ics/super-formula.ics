@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Super Formula
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:super-formula-2026-04-04-12a7f6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Super Formula · Mobility Resort Motegi
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-04-04-1
+ 2a7f6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-04-05-183b68@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Super Formula · Mobility Resort Motegi
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-04-05-1
+ 83b68
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-04-25-a9460f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:Super Formula · Autopolis
+LOCATION:Autopolis\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-04-25-a
+ 9460f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-05-23-66b597@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-05-23-6
+ 6b597
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-05-24-1560e7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-05-24-1
+ 560e7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-07-18-8f838c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-07-18-8
+ f838c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-07-19-e64d2c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-07-19-e
+ 64d2c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-08-09-ad04ab@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Super Formula · Sportsland SUGO
+LOCATION:Sportsland SUGO\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-08-09-a
+ d04ab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-10-10-398696@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-10-10-3
+ 98696
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-10-11-29ac9f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-10-11-2
+ 9ac9f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-11-21-ffcc9f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-11-21-f
+ fcc9f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2026-11-22-97aa0d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2026-11-22-9
+ 7aa0d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-03-13-839b80@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-03-13-8
+ 39b80
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-04-17-747f29@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Super Formula · Mobility Resort Motegi
+LOCATION:Mobility Resort Motegi\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-04-17-7
+ 47f29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-05-15-0c0599@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Super Formula · Autopolis
+LOCATION:Autopolis\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-05-15-0
+ c0599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-06-26-8fa633@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:Super Formula · Sportsland SUGO
+LOCATION:Sportsland SUGO\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-06-26-8
+ fa633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-07-17-3bc14e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-07-17-3
+ bc14e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-10-09-deb282@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:Super Formula · Fuji Speedway
+LOCATION:Fuji Speedway\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-10-09-d
+ eb282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:super-formula-2027-11-27-d2fc63@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:Super Formula · Suzuka International Racing Course
+LOCATION:Suzuka International Racing Course\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/super-formula-2027-11-27-d
+ 2fc63
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

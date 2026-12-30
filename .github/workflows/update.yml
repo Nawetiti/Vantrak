@@ -10,8 +10,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: vantrak
@@ -31,7 +29,7 @@ jobs:
       - name: Récupérer les données
         run: python -m pipeline.main
         env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          SITE_URL: https://nawetiti.github.io/Vantrak/
       - name: Enregistrer les nouvelles données
         run: |
           git config user.name "vantrak-bot"
@@ -41,12 +39,13 @@ jobs:
             git commit -m "Données du $(date -u +'%Y-%m-%d %H:%M') UTC"
             git pull --rebase --autostash origin main && git push
           fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - id: deployment
-        uses: actions/deploy-pages@v4
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      - name: Mettre en ligne (branche gh-pages, servie par GitHub Pages)
+        run: |
+          cd site
+          touch .nojekyll
+          git init -q -b gh-pages
+          git config user.name "vantrak-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Site du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages

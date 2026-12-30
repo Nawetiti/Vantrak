@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Formule 2
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f2-2026-03-07-abdf21@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260309
+SUMMARY:Formule 2 · Albert Park Circuit \, Melbourne
+LOCATION:Albert Park Circuit \, Melbourne\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-03-07-abdf21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-05-02-def037@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260504
+SUMMARY:Formule 2 · Miami International Autodrome \, Miami Gardens\, Flor
+ ida
+LOCATION:Miami International Autodrome \, Miami Gardens\, Florida\, États
+ -Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-05-02-def037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-05-23-3c5ab1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260525
+SUMMARY:Formule 2 · Circuit Gilles Villeneuve \, Montreal
+LOCATION:Circuit Gilles Villeneuve \, Montreal\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-05-23-3c5ab1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-06-06-a98047@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260608
+SUMMARY:Formule 2 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-06-06-a98047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-06-13-94305a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260615
+SUMMARY:Formule 2 · Circuit de Barcelona-Catalunya \, Montmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-06-13-94305a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-06-27-68e620@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
+SUMMARY:Formule 2 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-06-27-68e620
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-07-04-732398@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
+SUMMARY:Formule 2 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-07-04-732398
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-07-18-01b19c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+SUMMARY:Formule 2 · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-07-18-01b19c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-07-25-176fe6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260727
+SUMMARY:Formule 2 · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-07-25-176fe6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-09-05-1446a6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260907
+SUMMARY:Formule 2 · Monza Circuit \, Monza
+LOCATION:Monza Circuit \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-09-05-1446a6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-09-12-9d6197@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260914
+SUMMARY:Formule 2 · Madring \, Madrid
+LOCATION:Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-09-12-9d6197
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-09-25-cae6ac@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260927
+SUMMARY:Formule 2 · Baku City Circuit \, Baku
+LOCATION:Baku City Circuit \, Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-09-25-cae6ac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-11-28-6b6b78@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Formule 2 · Lusail International Circuit \, Lusail
+LOCATION:Lusail International Circuit \, Lusail\, Qatar
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-11-28-6b6b78
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2026-12-05-3d1e42@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Formule 2 · Yas Marina Circuit \, Abu Dhabi
+LOCATION:Yas Marina Circuit \, Abu Dhabi\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2026-12-05-3d1e42
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-04-15-421762@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:Formule 2 · Bahrain International Circuit \, Sakhir
+LOCATION:Bahrain International Circuit \, Sakhir\, Bahreïn
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-04-15-421762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-13-8058ee@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Formule 2 · Circuit de Barcelona-Catalunya \, Montmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-05-13-8058ee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-05-26-ab1628@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Formule 2 · Circuit de Monaco \, Monaco
+LOCATION:Circuit de Monaco \, Monaco\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-05-26-ab1628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-06-24-dc72d7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270626
+SUMMARY:Formule 2 · Baku City Circuit \, Baku
+LOCATION:Baku City Circuit \, Baku\, Azerbaïdjan
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-06-24-dc72d7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-08-bd68a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270710
+SUMMARY:Formule 2 · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-08-bd68a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-15-cc7608@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270717
+SUMMARY:Formule 2 · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-15-cc7608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-07-29-89c5de@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270731
+SUMMARY:Formule 2 · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-07-29-89c5de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-08-26-5fbfbe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+SUMMARY:Formule 2 · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-08-26-5fbfbe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-09-02-d60483@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270904
+SUMMARY:Formule 2 · Autodromo Nazionale Monza \, Monza
+LOCATION:Autodromo Nazionale Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-09-02-d60483
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-10-07-fb7163@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271009
+SUMMARY:Formule 2 · Circuito de Jerez \, Jerez de la Frontera
+LOCATION:Circuito de Jerez \, Jerez de la Frontera\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-10-07-fb7163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2-2027-11-25-1fbe1c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271127
+SUMMARY:Formule 2 · Yas Marina Circuit \, Abu Dhabi
+LOCATION:Yas Marina Circuit \, Abu Dhabi\, Émirats arabes unis
+URL:https://nawetiti.github.io/Vantrak/#/course/f2-2027-11-25-1fbe1c
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

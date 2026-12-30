@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · GT World Challenge Australia
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:gtwc-australia-2026-03-27-ff769f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260330
+SUMMARY:GT World Challenge Australia · Phillip Island Grand Prix Circuit
+LOCATION:Phillip Island Grand Prix Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
+ ff769f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-05-08-44aca9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260511
+SUMMARY:GT World Challenge Australia · The Bend Motorsport Park
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
+ 44aca9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-06-12-ac063f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+SUMMARY:GT World Challenge Australia · Queensland Raceway
+LOCATION:Queensland Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
+ ac063f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-07-24-1a6458@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260727
+SUMMARY:GT World Challenge Australia · Hidden Valley Raceway
+LOCATION:Hidden Valley Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-07-24-
+ 1a6458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-09-18-9f766d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+SUMMARY:GT World Challenge Australia · Sydney Motorsport Park
+LOCATION:Sydney Motorsport Park\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
+ 9f766d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2026-11-26-76537f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:GT World Challenge Australia · Adelaide Street Circuit
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
+ 76537f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-04-16-87fc39@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:GT World Challenge Australia · Phillip Island Grand Prix Circuit
+LOCATION:Phillip Island Grand Prix Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-04-16-
+ 87fc39
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-05-28-38b32c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:GT World Challenge Australia · The Bend Motorsport Park
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-05-28-
+ 38b32c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-07-23-845789@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:GT World Challenge Australia · Sydney Motorsport Park
+LOCATION:Sydney Motorsport Park\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-07-23-
+ 845789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-09-24-d46bbd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:GT World Challenge Australia · Queensland Raceway
+LOCATION:Queensland Raceway
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-09-24-
+ d46bbd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-10-29-7ad9ec@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:GT World Challenge Australia · Mount Panorama Circuit
+LOCATION:Mount Panorama Circuit\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-10-29-
+ 7ad9ec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-2027-11-25-c0b390@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+SUMMARY:GT World Challenge Australia · Adelaide Street Circuit
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2027-11-25-
+ c0b390
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

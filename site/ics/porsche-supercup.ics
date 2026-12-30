@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Porsche Supercup
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:porsche-supercup-2026-06-07-bab55a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:Porsche Supercup · Circuit de Monaco \, Monte Carlo
+LOCATION:Circuit de Monaco \, Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-06-0
+ 7-bab55a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-06-14-c22a9b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Porsche Supercup · Circuit de Barcelona-Catalunya \, Montmeló
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-06-1
+ 4-c22a9b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-06-28-4e7399@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:Porsche Supercup · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-06-2
+ 8-4e7399
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-07-19-741713@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Porsche Supercup · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-07-1
+ 9-741713
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-07-26-7a98ba@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Porsche Supercup · Hungaroring \, Budapest
+LOCATION:Hungaroring \, Budapest\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-07-2
+ 6-7a98ba
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-08-22-3fc5a7@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Porsche Supercup · Circuit Zandvoort \, Zandvoort
+LOCATION:Circuit Zandvoort \, Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-08-2
+ 2-3fc5a7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-08-23-2298f8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:Porsche Supercup · Circuit Zandvoort \, Zandvoort
+LOCATION:Circuit Zandvoort \, Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-08-2
+ 3-2298f8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2026-09-06-c41747@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Porsche Supercup · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2026-09-0
+ 6-c41747
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-06-06-af5313@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Porsche Supercup · Circuit de Monaco \, Monte Carlo
+LOCATION:Circuit de Monaco \, Monte Carlo\, Monaco
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-06-0
+ 6-af5313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-06-20-5e96ff@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Porsche Supercup · Algarve International Circuit \, Portimão
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-06-2
+ 0-5e96ff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-07-11-b70ae0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Porsche Supercup · Red Bull Ring \, Spielberg
+LOCATION:Red Bull Ring \, Spielberg\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-07-1
+ 1-b70ae0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-07-25-b4fbad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Porsche Supercup · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-07-2
+ 5-b4fbad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-08-01-9e577c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Porsche Supercup · Hungaroring \, Budapest
+LOCATION:Hungaroring \, Budapest\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-08-0
+ 1-9e577c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-09-05-40b0a8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Porsche Supercup · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-09-0
+ 5-40b0a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-09-12-85f899@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Porsche Supercup · Circuito de Madring \, Madrid
+LOCATION:Circuito de Madring \, Madrid\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-09-1
+ 2-85f899
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-supercup-2027-10-03-c61eb0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Porsche Supercup · Istanbul Park \, Istanbul
+LOCATION:Istanbul Park \, Istanbul\, Turquie
+URL:https://nawetiti.github.io/Vantrak/#/course/porsche-supercup-2027-10-0
+ 3-c61eb0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

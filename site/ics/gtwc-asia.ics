@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · GT World Challenge Asia
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:gtwc-asia-2026-04-04-fb4623@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260406
+SUMMARY:GT World Challenge Asia · Sepang International Circuit \, Sepang 
+ District \, Selangor
+LOCATION:Sepang International Circuit \, Sepang District \, Selangor\, Mal
+ aisie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-04-04-fb462
+ 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-05-02-6937fa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260504
+SUMMARY:GT World Challenge Asia · Mandalika International Street Circuit 
+ \, Central Lombok \, West Nusa Tenggara
+LOCATION:Mandalika International Street Circuit \, Central Lombok \, West 
+ Nusa Tenggara\, Indonésie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-05-02-6937f
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-07-11-126ea0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260713
+SUMMARY:GT World Challenge Asia · Fuji Speedway \, Oyama \, Shizuoka
+LOCATION:Fuji Speedway \, Oyama \, Shizuoka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-07-11-126ea
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-08-29-5e3130@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260831
+SUMMARY:GT World Challenge Asia · Okayama International Circuit \, Mimasa
+ ka \, Okayama
+LOCATION:Okayama International Circuit \, Mimasaka \, Okayama\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-08-29-5e313
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-10-03-587179@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261005
+SUMMARY:GT World Challenge Asia · Beijing Street Circuit \, Beijing \, Ch
+ ina
+LOCATION:Beijing Street Circuit \, Beijing \, China\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-10-03-58717
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2026-10-31-950c41@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261102
+SUMMARY:GT World Challenge Asia · Shanghai International Circuit \, Jiadi
+ ng \, Shanghai
+LOCATION:Shanghai International Circuit \, Jiading \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2026-10-31-950c4
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-04-03-4ecb6f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:GT World Challenge Asia · Petronas Sepang International Circuit \
+ , Sepang District \, Selangor
+LOCATION:Petronas Sepang International Circuit \, Sepang District \, Selan
+ gor\, Malaisie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-04-03-4ecb6
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-05-01-44614e@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:GT World Challenge Asia · Chang International Circuit \, Buriram 
+ \, Thailand
+LOCATION:Chang International Circuit \, Buriram \, Thailand\, Thaïlande
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-05-01-44614
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-06-12-3dd00a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:GT World Challenge Asia · Suzuka International Racing Course \, S
+ uzuka \, Mie
+LOCATION:Suzuka International Racing Course \, Suzuka \, Mie\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-06-12-3dd00
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-07-10-740065@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:GT World Challenge Asia · Fuji Speedway \, Oyama \, Shizuoka
+LOCATION:Fuji Speedway \, Oyama \, Shizuoka\, Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-07-10-74006
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-10-02-479c72@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:GT World Challenge Asia · Beijing Street Circuit \, Beijing \, Ch
+ ina
+LOCATION:Beijing Street Circuit \, Beijing \, China\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-10-02-479c7
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-2027-10-23-ebc6d2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:GT World Challenge Asia · Shanghai International Circuit \, Jiadi
+ ng \, Shanghai
+LOCATION:Shanghai International Circuit \, Jiading \, Shanghai\, Chine
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-asia-2027-10-23-ebc6d
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

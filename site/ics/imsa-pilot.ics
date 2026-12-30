@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · IMSA Michelin Pilot Challenge
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:imsa-pilot-2026-01-21-02168f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260126
+SUMMARY:IMSA Michelin Pilot Challenge · BMW M Endurance Challenge at Dayt
+ ona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-01-21-0216
+ 8f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-03-18-2cb6dd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260322
+SUMMARY:IMSA Michelin Pilot Challenge · Alan Jay Automotive Network 120
+LOCATION:Sebring International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-03-18-2cb6
+ dd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-05-01-cf512d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+SUMMARY:IMSA Michelin Pilot Challenge · WeatherTech Raceway Laguna Seca 1
+ 20
+LOCATION:WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-05-01-cf51
+ 2d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-06-05-94deb9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+SUMMARY:IMSA Michelin Pilot Challenge · O'Reilly Auto Parts 4 Hours of Mi
+ d-Ohio
+LOCATION:Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-06-05-94de
+ b9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-06-25-16f6ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260629
+SUMMARY:IMSA Michelin Pilot Challenge · LP Building Solutions 120 At The 
+ Glen
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-06-25-16f6
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-07-10-1f022f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+SUMMARY:IMSA Michelin Pilot Challenge · Canadian Tire Motorsport Park 120
+LOCATION:Canadian Tire Motorsport Park\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-07-10-1f02
+ 2f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-07-30-56bc72@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260803
+SUMMARY:IMSA Michelin Pilot Challenge · Road America 120
+LOCATION:Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-07-30-56bc
+ 72
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-08-20-488106@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260824
+SUMMARY:IMSA Michelin Pilot Challenge · Virginia Is For Racing Lovers Gra
+ nd Prix
+LOCATION:Virginia International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-08-20-4881
+ 06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-09-18-f5c9fe@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+SUMMARY:IMSA Michelin Pilot Challenge · Indianapolis Motor Speedway 120
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-09-18-f5c9
+ fe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2026-09-30-6b50f0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261003
+SUMMARY:IMSA Michelin Pilot Challenge · Fox Factory 120
+LOCATION:Michelin Raceway Road Atlanta\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2026-09-30-6b50
+ f0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-01-28-039b67@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:IMSA Michelin Pilot Challenge · BMW M Endurance Challenge at Dayt
+ ona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-01-28-039b
+ 67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-03-17-197b03@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:IMSA Michelin Pilot Challenge · Sebring International Raceway
+LOCATION:Sebring International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-03-17-197b
+ 03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-06-11-a4edcd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:IMSA Michelin Pilot Challenge · O’Reilly Auto Parts Four Hours 
+ of Mid-Ohio
+LOCATION:Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-06-11-a4ed
+ cd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-06-24-39eae5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:IMSA Michelin Pilot Challenge · Watkins Glen International
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-06-24-39ea
+ e5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-07-09-445630@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:IMSA Michelin Pilot Challenge · Canadian Tire Motorsport Park
+LOCATION:Canadian Tire Motorsport Park\, Canada
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-07-09-4456
+ 30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-07-29-5d3799@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:IMSA Michelin Pilot Challenge · Road America
+LOCATION:Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-07-29-5d37
+ 99
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-08-20-a8e822@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:IMSA Michelin Pilot Challenge · Virginia International Raceway
+LOCATION:Virginia International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-08-20-a8e8
+ 22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-09-17-b84a77@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:IMSA Michelin Pilot Challenge · Indianapolis Motor Speedway
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-09-17-b84a
+ 77
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-09-23-7cc07a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+SUMMARY:IMSA Michelin Pilot Challenge · FCP Euro Northeast Grand Prix
+LOCATION:Lime Rock Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-09-23-7cc0
+ 7a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-pilot-2027-10-06-0111dd@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271010
+SUMMARY:IMSA Michelin Pilot Challenge · Fox Factory 120
+LOCATION:Michelin Raceway Road Atlanta\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/imsa-pilot-2027-10-06-0111
+ dd
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

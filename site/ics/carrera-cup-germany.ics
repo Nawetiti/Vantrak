@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Porsche Carrera Cup Deutschland
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-04-17-b5e07c@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260420
+SUMMARY:Porsche Carrera Cup Deutschland · Imola Circuit \, Imola \, Italy
+LOCATION:Imola Circuit \, Imola \, Italy\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 4-17-b5e07c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-04-24-abed2a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260427
+SUMMARY:Porsche Carrera Cup Deutschland · Red Bull Ring \, Spielberg \, A
+ ustria
+LOCATION:Red Bull Ring \, Spielberg \, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 4-24-abed2a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-05-15-a753ae@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260518
+SUMMARY:Porsche Carrera Cup Deutschland · Circuit de Spa-Francorchamps \,
+  Stavelot \, Belgium
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot \, Belgium\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 5-15-a753ae
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-05-22-a66ab6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260525
+SUMMARY:Porsche Carrera Cup Deutschland · Circuit Zandvoort \, Zandvoort 
+ \, Netherlands
+LOCATION:Circuit Zandvoort \, Zandvoort \, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 5-22-a66ab6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-06-19-f469cc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+SUMMARY:Porsche Carrera Cup Deutschland · Lausitzring \, Klettwitz \, Ger
+ many
+LOCATION:Lausitzring \, Klettwitz \, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 6-19-f469cc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-07-03-f99122@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260706
+SUMMARY:Porsche Carrera Cup Deutschland · Norisring \, Nuremberg \, Germa
+ ny
+LOCATION:Norisring \, Nuremberg \, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 7-03-f99122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-08-14-28f3d3@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260817
+SUMMARY:Porsche Carrera Cup Deutschland · Nürburgring \, Nürburg \, Ger
+ many
+LOCATION:Nürburgring \, Nürburg \, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-0
+ 8-14-28f3d3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrera-cup-germany-2026-10-09-1d3396@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261012
+SUMMARY:Porsche Carrera Cup Deutschland · Hockenheimring \, Hockenheim \,
+  Germany
+LOCATION:Hockenheimring \, Hockenheim \, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/carrera-cup-germany-2026-1
+ 0-09-1d3396
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

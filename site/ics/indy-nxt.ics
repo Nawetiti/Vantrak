@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · Indy NXT
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:indy-nxt-2026-03-01-cd36f8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of St. Petersburg
+LOCATION:S St. Petersburg Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-03-01-cd36f8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-03-15-581788@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Arlington
+LOCATION:S Arlington Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-03-15-581788
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-03-28-0f3d55@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-03-28-0f3d55
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-03-29-fc5d65@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-03-29-fc5d65
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-05-08-c6b1f8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Indianapolis
+LOCATION:R Indianapolis Motor Speedway Road Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-05-08-c6b1f8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-05-09-e17c47@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Indianapolis
+LOCATION:R Indianapolis Motor Speedway Road Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-05-09-e17c47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-05-31-029f90@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:Indy NXT · Indy NXT by Firestone Detroit Grand Prix
+LOCATION:S Detroit Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-05-31-029f90
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-06-07-66a35b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:Indy NXT · Indy NXT by Firestone at World Wide Technology Raceway
+LOCATION:O World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-06-07-66a35b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-06-20-47c4d2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-06-20-47c4d2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-06-21-4c9b18@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-06-21-4c9b18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-07-04-2d2b85@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-07-04-2d2b85
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-07-05-410e1d@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-07-05-410e1d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-07-19-a75721@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Indy NXT · Indy NXT by Firestone Music City Grand Prix
+LOCATION:O Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-07-19-a75721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-08-09-47f0d9@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Portland
+LOCATION:R Portland International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-08-09-47f0d9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-08-30-d7a912@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Indy NXT · Indy NXT by Firestone at the Milwaukee Mile
+LOCATION:O Milwaukee Mile\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-08-30-d7a912
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-09-05-563313@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-09-05-563313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2026-09-06-15951b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Indy NXT · Indy NXT by Firestone Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2026-09-06-15951b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-03-07-5c7a2a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Indy NXT · Grand Prix of St. Petersburg
+LOCATION:S St. Petersburg Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-03-07-5c7a2a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-03-21-a286c0@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Indy NXT · Grand Prix of Arlington
+LOCATION:S Arlington Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-03-21-a286c0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-04-03-bbe2ad@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Indy NXT · Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-04-03-bbe2ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-04-04-ade0e5@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Indy NXT · Grand Prix of Alabama
+LOCATION:R Barber Motorsports Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-04-04-ade0e5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-05-15-bc4bfc@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Indy NXT · Grand Prix of Indianapolis
+LOCATION:R Indianapolis Motor Speedway Road Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-05-15-bc4bfc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-06-672e95@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Indy NXT · Detroit Grand Prix
+LOCATION:S Detroit Street Circuit\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-06-672e95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-13-f8ee56@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Indy NXT · World Wide Technology Raceway
+LOCATION:O World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-13-f8ee56
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-26-016d8f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Indy NXT · Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-26-016d8f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-06-27-eee43b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Indy NXT · Grand Prix at Road America
+LOCATION:R Road America\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-06-27-eee43b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-03-b24e8b@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Indy NXT · Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-03-b24e8b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-04-ff0478@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Indy NXT · Grand Prix at Mid-Ohio
+LOCATION:R Mid-Ohio Sports Car Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-04-ff0478
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-07-31-29de14@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Indy NXT · Grand Prix of Portland
+LOCATION:R Portland International Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-07-31-29de14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-08-28-c0dbe2@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Indy NXT · Milwaukee Mile
+LOCATION:O Milwaukee Mile\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-08-28-c0dbe2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-09-04-689436@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Indy NXT · Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-09-04-689436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-nxt-2027-09-05-43f34a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Indy NXT · Grand Prix of Monterey
+LOCATION:R WeatherTech Raceway Laguna Seca\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/indy-nxt-2027-09-05-43f34a
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

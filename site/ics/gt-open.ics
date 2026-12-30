@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · International GT Open
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:gt-open-2026-04-17-9b9055@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260420
+SUMMARY:International GT Open · Algarve International Circuit \, Portimã
+ o
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-04-17-9b9055
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-05-15-50eaf6@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260518
+SUMMARY:International GT Open · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-05-15-50eaf6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-06-05-15ce20@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+SUMMARY:International GT Open · Misano World Circuit Marco Simoncelli \, 
+ Misano Adriatico
+LOCATION:Misano World Circuit Marco Simoncelli \, Misano Adriatico\, Itali
+ e
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-06-05-15ce20
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-07-03-ad55c8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260706
+SUMMARY:International GT Open · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-07-03-ad55c8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-07-17-b7c622@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+SUMMARY:International GT Open · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-07-17-b7c622
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-09-11-863560@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+SUMMARY:International GT Open · Hockenheimring \, Hockenheim
+LOCATION:Hockenheimring \, Hockenheim\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-09-11-863560
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-09-25-03ff9a@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+SUMMARY:International GT Open · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-09-25-03ff9a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2026-10-23-c958ca@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261026
+SUMMARY:International GT Open · Circuit de Barcelona-Catalunya \, Montmel
+ ó
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2026-10-23-c958ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-04-09-d8d652@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:International GT Open · Algarve International Circuit \, Portimã
+ o
+LOCATION:Algarve International Circuit \, Portimão\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-04-09-d8d652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-04-30-a69503@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:International GT Open · Circuit de Spa-Francorchamps \, Stavelot
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-04-30-a69503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-05-14-5b832f@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:International GT Open · Silverstone Circuit \, Silverstone
+LOCATION:Silverstone Circuit \, Silverstone\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-05-14-5b832f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-06-04-2f8a35@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:International GT Open · Misano World Circuit Marco Simoncelli \, 
+ Misano Adriatico
+LOCATION:Misano World Circuit Marco Simoncelli \, Misano Adriatico\, Itali
+ e
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-06-04-2f8a35
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-07-02-06dbe1@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:International GT Open · Hungaroring \, Mogyoród
+LOCATION:Hungaroring \, Mogyoród\, Hongrie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-07-02-06dbe1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-07-16-d4ac26@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:International GT Open · Circuit Paul Ricard \, Le Castellet
+LOCATION:Circuit Paul Ricard \, Le Castellet\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-07-16-d4ac26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-09-17-d74ae8@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:International GT Open · Autodromo Nazionale di Monza \, Monza
+LOCATION:Autodromo Nazionale di Monza \, Monza\, Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-09-17-d74ae8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gt-open-2027-10-08-a3ccfa@vantrak
+DTSTAMP:20261230T211927Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:International GT Open · Circuit de Barcelona-Catalunya \, Montmel
+ ó
+LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/gt-open-2027-10-08-a3ccfa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
