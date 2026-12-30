@@ -49,6 +49,7 @@ series:
     keywords: ["F1 Academy"]
     color: "#a14fd6"
   - id: freca
+    short: "FRECA"
     name: Formula Regional European
     category: Monoplace
     zone: Europe
@@ -125,6 +126,7 @@ series:
     keywords: ["ELMS", "European Le Mans"]
     color: "#00a0e0"
   - id: alms
+    short: "Asian LMS"
     name: Asian Le Mans Series
     category: Endurance
     zone: Asie
@@ -140,6 +142,7 @@ series:
     keywords: ["Le Mans Cup"]
     color: "#3a87c8"
   - id: imsa
+    short: "IMSA"
     name: IMSA WeatherTech
     category: Endurance
     zone: Amérique du Nord
@@ -150,6 +153,7 @@ series:
     keywords: ["IMSA", "Daytona", "Sebring", "Petit Le Mans", "GTP"]
     color: "#e4002b"
   - id: imsa-pilot
+    short: "IMSA Pilot"
     name: IMSA Michelin Pilot Challenge
     category: GT
     zone: Amérique du Nord
@@ -157,6 +161,7 @@ series:
     keywords: ["Pilot Challenge"]
     color: "#f15a24"
   - id: igtc
+    short: "IGTC"
     name: Intercontinental GT Challenge
     category: Endurance
     zone: Monde
@@ -171,6 +176,7 @@ series:
     keywords: ["24H Series", "Creventic", "24H Dubai"]
     color: "#e85d04"
   - id: nls
+    short: "NLS"
     name: NLS (Nürburgring)
     category: Endurance
     zone: Europe
@@ -187,6 +193,7 @@ series:
 
   # ---------------- GT ----------------
   - id: gtwc-europe
+    short: "GTWC Europe"
     name: GT World Challenge Europe
     category: GT
     zone: Europe
@@ -195,6 +202,7 @@ series:
     keywords: ["GT World Challenge Europe", "24 Hours of Spa", "24 Heures de Spa", "GTWC Europe"]
     color: "#f7a600"
   - id: gtwc-america
+    short: "GTWC America"
     name: GT World Challenge America
     category: GT
     zone: Amérique du Nord
@@ -202,6 +210,7 @@ series:
     keywords: ["GT World Challenge America", "GTWC America"]
     color: "#d98e04"
   - id: gtwc-asia
+    short: "GTWC Asia"
     name: GT World Challenge Asia
     category: GT
     zone: Asie
@@ -209,6 +218,7 @@ series:
     keywords: ["GT World Challenge Asia", "GTWC Asia"]
     color: "#b07a00"
   - id: gtwc-australia
+    short: "GTWC Australia"
     name: GT World Challenge Australia
     category: GT
     zone: Océanie
@@ -241,6 +251,7 @@ series:
     keywords: ["British GT"]
     color: "#012169"
   - id: gt4-europe
+    short: "GT4 Europe"
     name: GT4 European Series
     category: GT
     zone: Europe
@@ -248,6 +259,7 @@ series:
     keywords: ["GT4 European"]
     color: "#9c6644"
   - id: gt-open
+    short: "GT Open"
     name: International GT Open
     category: GT
     zone: Europe
@@ -255,6 +267,7 @@ series:
     keywords: ["GT Open"]
     color: "#7f5539"
   - id: ffsa-gt
+    short: "GT4 France"
     name: GT4 France (FFSA)
     category: GT
     zone: Europe
@@ -278,6 +291,7 @@ series:
     keywords: ["Supercup"]
     color: "#9b2226"
   - id: carrera-cup-france
+    short: "Carrera Cup FR"
     name: Porsche Carrera Cup France
     category: Monotype
     zone: Europe
@@ -285,6 +299,7 @@ series:
     keywords: ["Carrera Cup France"]
     color: "#ae2012"
   - id: carrera-cup-germany
+    short: "Carrera Cup DE"
     name: Porsche Carrera Cup Deutschland
     category: Monotype
     zone: Europe
@@ -292,6 +307,7 @@ series:
     keywords: ["Carrera Cup Deutschland", "Carrera Cup Germany"]
     color: "#bb3e03"
   - id: carrera-cup-na
+    short: "Carrera Cup NA"
     name: Porsche Carrera Cup North America
     category: Monotype
     zone: Amérique du Nord
@@ -306,6 +322,7 @@ series:
     keywords: ["MX-5 Cup", "MX5 Cup"]
     color: "#a4161a"
   - id: lambo-st-europe
+    short: "Super Trofeo"
     name: Lamborghini Super Trofeo Europe
     category: Monotype
     zone: Europe
@@ -337,6 +354,7 @@ series:
     keywords: ["TCR Europe"]
     color: "#f1707b"
   - id: supercars
+    short: "Supercars"
     name: Supercars (Australie)
     category: Tourisme
     zone: Océanie
@@ -347,6 +365,7 @@ series:
 
   # ---------------- Stock-car ----------------
   - id: nascar-cup
+    short: "NASCAR Cup"
     name: NASCAR Cup
     category: Stock-car
     zone: Amérique du Nord
@@ -357,6 +376,7 @@ series:
     keywords: ["NASCAR Cup", "Daytona 500"]
     color: "#ffd659"
   - id: nascar-oreilly
+    short: "NASCAR O'Reilly"
     name: NASCAR O'Reilly Series
     category: Stock-car
     zone: Amérique du Nord
@@ -366,6 +386,7 @@ series:
     keywords: ["O'Reilly Auto Parts Series", "Xfinity"]
     color: "#f4a261"
   - id: nascar-truck
+    short: "NASCAR Truck"
     name: NASCAR Truck Series
     category: Stock-car
     zone: Amérique du Nord
@@ -375,6 +396,7 @@ series:
     keywords: ["Truck Series"]
     color: "#e76f51"
   - id: euro-nascar
+    short: "Euro NASCAR"
     name: NASCAR Euro Series
     category: Stock-car
     zone: Europe
@@ -401,6 +423,7 @@ series:
     keywords: ["ERC", "European Rally"]
     color: "#ff9e00"
   - id: w2rc
+    short: "W2RC"
     name: Rallye-raid (W2RC)
     category: Rallye
     zone: Monde

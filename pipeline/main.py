@@ -143,17 +143,17 @@ def lite(e: dict) -> dict:
             "w": e["winners"][0]["value"][:80] if e["winners"] else ""}
 
 
-def next_items(events: list[dict], series: dict, now: str, limit=400) -> list[dict]:
+def next_items(events: list[dict], series: dict, now: str, limit=400, days=21) -> list[dict]:
     """Ce qui arrive, pour le widget : les séances à venir (ou les épreuves sans horaire)."""
     items = []
-    horizon = (dt.datetime.fromisoformat(now) + dt.timedelta(days=21)).isoformat()
+    horizon = (dt.datetime.fromisoformat(now) + dt.timedelta(days=days)).isoformat()
     for e in events:
         if e["end"] < now[:10]:
             continue
         s = series[e["series"]]
         timed = [x for x in e["sessions"] if x.get("start", "")[:4].isdigit() and not x.get("cancelled")]
-        base = {"series": s["name"], "sid": s["id"], "color": s["color"], "title": e["title"],
-                "url": f"{SITE_URL}#/course/{e['id']}", "country": e["country"]}
+        base = {"series": s["name"], "short": s.get("short") or s["name"], "sid": s["id"], "color": s["color"], "title": e["title"],
+                "url": f"{SITE_URL}#/course/{e['id']}", "country": e["country"], "zone": e["zone"]}
         if timed:
             for x in timed:
                 end = x.get("end") or (dt.datetime.fromisoformat(x["start"].rstrip("Z")) + dt.timedelta(hours=1)).isoformat()[:19] + "Z"
@@ -221,8 +221,8 @@ def main() -> None:
     write_json(DATA / "next.json", {"generated": now + "Z", "site": SITE_URL, "items": upcoming_items})
     # version courte pour le widget iPhone : les 30 prochains rendez-vous
     write_json(DATA / "widget.json", {"generated": now + "Z", "site": SITE_URL, "items": [
-        {k: v for k, v in it.items() if k in ("series", "sid", "color", "title", "session", "kind", "start", "end", "allDay", "url")}
-        for it in upcoming_items[:30]]})
+        {k: v for k, v in it.items() if k in ("series", "short", "sid", "color", "title", "session", "kind", "start", "end", "allDay", "url", "zone")}
+        for it in next_items(all_events, by_id, now, limit=80, days=150)]})  # même en trêve, il y a toujours un prochain rendez-vous
     latest = sorted((a for lst in arts.values() for a in lst), key=lambda a: -a["ts"])
     seen, top = set(), []
     for a in latest:
