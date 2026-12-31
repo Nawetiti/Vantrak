@@ -14,7 +14,7 @@ import time
 
 import yaml
 
-from . import articles, f1, ics, nascar, wikipedia
+from . import articles, f1, ics, nascar, outlap, wikipedia
 from .common import FR_ZONE, event_id, log
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -80,7 +80,7 @@ def finalize(s: dict, raw: dict) -> dict:
     return ev
 
 
-def build_series(s: dict, years: list[int], seeds: dict, cache: dict, now: str, today: str):
+def build_series(s: dict, years: list[int], seeds: dict, cache: dict, now: str, today: str, plans: dict):
     events: list[dict] = []
     standings: list[dict] = []
     covered_years: set[int] = set()
@@ -133,6 +133,9 @@ def build_series(s: dict, years: list[int], seeds: dict, cache: dict, now: str, 
             continue
         seen.add(key)
         uniq.append(finalize(s, raw))
+    # horaires des séances publiés par les championnats
+    uniq, extra = outlap.attach(uniq, plans.get(s["id"], []), today)
+    uniq = sorted(uniq + [finalize(s, e) for e in extra], key=lambda e: e["start"])
     return uniq, standings
 
 
@@ -168,6 +171,23 @@ def next_items(events: list[dict], series: dict, now: str, limit=400, days=21) -
     return items[:limit]
 
 
+def for_widget(items: list[dict], limit=80) -> list[dict]:
+    """Version courte : les qualifications par catégorie d'une même épreuve tiennent en une ligne."""
+    keep = ("series", "short", "sid", "color", "title", "session", "kind", "start", "end", "allDay", "url", "zone")
+    out: list[dict] = []
+    for it in items:
+        it = {k: v for k, v in it.items() if k in keep}
+        it["session"] = re.sub(r"\s*\(.*?\)", "", it["session"])
+        base = re.sub(r"\s*\d+$", "", it["session"]) if it["kind"] == "qualifying" else it["session"]
+        same = next((o for o in out if it["kind"] == "qualifying" and o["kind"] == "qualifying" and o["url"] == it["url"]
+                     and o["start"][:10] == it["start"][:10]), None)
+        if same:
+            same["end"], same["session"] = max(same["end"], it["end"]), base
+            continue
+        out.append(it)
+    return out[:limit]
+
+
 def write_json(path: pathlib.Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -186,11 +206,12 @@ def main() -> None:
     cache = load_cache()
     seeds = seed_events(cfg["series"])
 
+    plans = outlap.load(cache)
     all_events, series_out, details = [], [], {}
     for s in registry:
         log(f"• {s['name']}")
         try:
-            events, standings = build_series(s, years, seeds, cache, now, today)
+            events, standings = build_series(s, years, seeds, cache, now, today, plans)
         except Exception as exc:  # noqa: BLE001 - une série en panne n'arrête pas les autres
             log(f"  ! {s['id']} : {exc}")
             events, standings = [finalize(s, r) for r in seeds.get(s["id"], [])], []
@@ -222,9 +243,8 @@ def main() -> None:
     upcoming_items = next_items(all_events, by_id, now)
     write_json(DATA / "next.json", {"generated": now + "Z", "site": SITE_URL, "items": upcoming_items})
     # version courte pour le widget iPhone : les 30 prochains rendez-vous
-    write_json(DATA / "widget.json", {"generated": now + "Z", "site": SITE_URL, "items": [
-        {k: v for k, v in it.items() if k in ("series", "short", "sid", "color", "title", "session", "kind", "start", "end", "allDay", "url", "zone")}
-        for it in next_items(all_events, by_id, now, limit=80, days=150)]})  # même en trêve, il y a toujours un prochain rendez-vous
+    write_json(DATA / "widget.json", {"generated": now + "Z", "site": SITE_URL, "items":
+        for_widget(next_items(all_events, by_id, now, limit=300, days=150))})  # même en trêve, il y a toujours un prochain rendez-vous
     latest = sorted((a for lst in arts.values() for a in lst), key=lambda a: -a["ts"])
     seen, top = set(), []
     for a in latest:

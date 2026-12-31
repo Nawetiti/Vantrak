@@ -167,7 +167,7 @@ setInterval(() => tick(false), 1000);
 function sessionRow(it, i = 0) {
   const s = ts(it.start), e = ts(it.end), n = now();
   const state = n >= s && n < e ? "now" : e < n ? "past" : "";
-  const t = it.allDay ? "Toute la journée" : F.time.format(new Date(s));
+  const t = it.allDay ? "Horaire à venir" : F.time.format(new Date(s));
   const link = it.url ? "#/course/" + it.url.split("#/course/")[1] : "#/";
   return `<a class="row in ${state}" style="--c:${esc(it.color)};--i:${i}" href="${esc(link)}">
     <div class="row-time">${it.allDay ? "—" : esc(t)}<small>${state === "now" ? '<span class="tag live-t">En piste</span>' : esc(kindLabel(it.kind, it.session || ""))}</small></div>
@@ -372,7 +372,7 @@ async function course(id) {
         <label class="switch"><input type="checkbox" data-spoilers ${prefs.spoilers ? "checked" : ""} onchange="location.reload()"> Sans spoiler</label></div>
     </section>
     <section class="section"><div class="section-head"><h2 class="h-l">Programme</h2>${sessions.length ? "" : '<span class="faint">horaires pas encore publiés</span>'}</div>
-      ${sessions.length ? `<div class="sessions">${sesHtml}</div>` : `<div class="card empty">Les horaires des séances de cette série ne sont pas disponibles gratuitement.<br>Les dates et les vainqueurs s'affichent dès qu'ils sont connus.</div>`}</section>
+      ${sessions.length ? `<div class="sessions">${sesHtml}</div>` : `<div class="card empty">Le championnat n'a pas encore publié les horaires de cette épreuve, ou aucune source gratuite ne les donne. Ils s'ajoutent ici tout seuls dès qu'ils sont disponibles.<br>Les dates et les vainqueurs s'affichent dès qu'ils sont connus.</div>`}</section>
     ${winners}
     ${d.articles?.length ? `<section class="section"><div class="section-head"><h2 class="h-l">Articles ${esc(s.name)}</h2></div><div class="grid grid-2">${d.articles.slice(0, 6).map(articleCard).join("")}</div></section>` : ""}`;
 }
