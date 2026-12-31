@@ -8,69 +8,69 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:tcr-europe-2026-03-20-a1b99c@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-03-20-28fbd1@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260323
-SUMMARY:TCR Europe · Mugello Circuit \, Scarperia e San Piero
+SUMMARY:TCR Europe · Mugello Circuit
 LOCATION:Mugello Circuit \, Scarperia e San Piero\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-03-20-a1b9
- 9c
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-03-20-28fb
+ d1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-europe-2026-05-15-5e9e30@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-05-15-112bf1@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260518
-SUMMARY:TCR Europe · Circuit de Spa-Francorchamps \, Stavelot
+SUMMARY:TCR Europe · Circuit de Spa-Francorchamps
 LOCATION:Circuit de Spa-Francorchamps \, Stavelot\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-05-15-5e9e
- 30
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-05-15-112b
+ f1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-europe-2026-06-05-5962ac@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-06-05-d639af@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260608
-SUMMARY:TCR Europe · Circuit Paul Ricard \, Le Castellet
+SUMMARY:TCR Europe · Circuit Paul Ricard
 LOCATION:Circuit Paul Ricard \, Le Castellet\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-06-05-5962
- ac
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-06-05-d639
+ af
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-europe-2026-07-03-d5ece3@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-07-03-af2b37@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260706
-SUMMARY:TCR Europe · Hungaroring \, Budapest
+SUMMARY:TCR Europe · Hungaroring
 LOCATION:Hungaroring \, Budapest\, Hongrie
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-07-03-d5ec
- e3
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-07-03-af2b
+ 37
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-europe-2026-09-25-0ebbc0@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-09-25-de3dfa@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260928
-SUMMARY:TCR Europe · Autodromo Nazionale Monza \, Monza
+SUMMARY:TCR Europe · Autodromo Nazionale Monza
 LOCATION:Autodromo Nazionale Monza \, Monza\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-09-25-0ebb
- c0
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-09-25-de3d
+ fa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-europe-2026-10-23-f4d905@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-europe-2026-10-23-085683@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261026
-SUMMARY:TCR Europe · Circuit de Barcelona-Catalunya \, Montmeló
+SUMMARY:TCR Europe · Circuit de Barcelona-Catalunya
 LOCATION:Circuit de Barcelona-Catalunya \, Montmeló\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-10-23-f4d9
- 05
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-europe-2026-10-23-0856
+ 83
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -8,209 +8,209 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:btcc-2026-04-18-009baf@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-04-18-0b08f2@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260420
-SUMMARY:BTCC · Donington Park (National Circuit\, Leicestershire )
+SUMMARY:BTCC · Donington Park
 LOCATION:Donington Park (National Circuit\, Leicestershire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-04-18-009baf
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-04-18-0b08f2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-05-09-c4f530@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-05-09-3de7b1@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260511
-SUMMARY:BTCC · Brands Hatch (Indy Circuit\, Kent )
+SUMMARY:BTCC · Brands Hatch
 LOCATION:Brands Hatch (Indy Circuit\, Kent )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-05-09-c4f530
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-05-09-3de7b1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-05-23-3e4451@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-05-23-85e717@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260525
-SUMMARY:BTCC · Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )
+SUMMARY:BTCC · Snetterton Motor Racing Circuit
 LOCATION:Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )\, Royaum
  e-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-05-23-3e4451
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-05-23-85e717
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-06-06-a97839@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-06-06-68490d@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260608
-SUMMARY:BTCC · Oulton Park (Island Circuit\, Cheshire )
+SUMMARY:BTCC · Oulton Park
 LOCATION:Oulton Park (Island Circuit\, Cheshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-06-06-a97839
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-06-06-68490d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-07-25-ea8ec0@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-07-25-747c9b@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260727
-SUMMARY:BTCC · Thruxton Circuit ( Hampshire )
+SUMMARY:BTCC · Thruxton Circuit
 LOCATION:Thruxton Circuit ( Hampshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-07-25-ea8ec0
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-07-25-747c9b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-08-08-4a318f@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-08-08-8fe8e5@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260810
-SUMMARY:BTCC · Knockhill Racing Circuit ( Fife )
+SUMMARY:BTCC · Knockhill Racing Circuit
 LOCATION:Knockhill Racing Circuit ( Fife )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-08-08-4a318f
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-08-08-8fe8e5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-08-22-718d3a@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-08-22-89de95@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260824
-SUMMARY:BTCC · Donington Park (Grand Prix Circuit\, Leicestershire )
+SUMMARY:BTCC · Donington Park
 LOCATION:Donington Park (Grand Prix Circuit\, Leicestershire )\, Royaume-U
  ni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-08-22-718d3a
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-08-22-89de95
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-09-05-68ef2c@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-09-05-baac81@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260907
-SUMMARY:BTCC · Croft Circuit ( North Yorkshire )
+SUMMARY:BTCC · Croft Circuit
 LOCATION:Croft Circuit ( North Yorkshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-09-05-68ef2c
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-09-05-baac81
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-09-26-6d90c8@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-09-26-b17111@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260928
-SUMMARY:BTCC · Silverstone Circuit (National Circuit\, Northamptonshire )
+SUMMARY:BTCC · Silverstone Circuit
 LOCATION:Silverstone Circuit (National Circuit\, Northamptonshire )\, Roya
  ume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-09-26-6d90c8
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-09-26-b17111
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2026-10-10-53e111@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2026-10-10-449a02@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261012
-SUMMARY:BTCC · Brands Hatch (Grand Prix Circuit\, Kent )
+SUMMARY:BTCC · Brands Hatch
 LOCATION:Brands Hatch (Grand Prix Circuit\, Kent )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-10-10-53e111
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2026-10-10-449a02
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-04-10-3c98ae@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-04-10-d4085d@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
-SUMMARY:BTCC · Donington Park (National Circuit\, Leicestershire )
+SUMMARY:BTCC · Donington Park
 LOCATION:Donington Park (National Circuit\, Leicestershire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-04-10-3c98ae
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-04-10-d4085d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-05-08-b799e7@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-05-08-f178dd@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
-SUMMARY:BTCC · Brands Hatch (Indy Circuit\, Kent )
+SUMMARY:BTCC · Brands Hatch
 LOCATION:Brands Hatch (Indy Circuit\, Kent )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-08-b799e7
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-08-f178dd
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-05-29-a5c77c@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-05-29-ec05cc@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270531
-SUMMARY:BTCC · Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )
+SUMMARY:BTCC · Snetterton Motor Racing Circuit
 LOCATION:Snetterton Motor Racing Circuit (300 Circuit\, Norfolk )\, Royaum
  e-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-29-a5c77c
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-05-29-ec05cc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-06-12-2440eb@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-06-12-223124@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
-SUMMARY:BTCC · Oulton Park (Island Circuit\, Cheshire )
+SUMMARY:BTCC · Oulton Park
 LOCATION:Oulton Park (Island Circuit\, Cheshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-06-12-2440eb
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-06-12-223124
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-07-24-f42f55@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-07-24-325ea9@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270726
-SUMMARY:BTCC · Thruxton Circuit ( Hampshire )
+SUMMARY:BTCC · Thruxton Circuit
 LOCATION:Thruxton Circuit ( Hampshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-07-24-f42f55
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-07-24-325ea9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-08-07-14dbe9@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-08-07-d3476a@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
-SUMMARY:BTCC · Knockhill Racing Circuit ( Fife )
+SUMMARY:BTCC · Knockhill Racing Circuit
 LOCATION:Knockhill Racing Circuit ( Fife )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-07-14dbe9
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-07-d3476a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-08-14-65b556@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-08-14-5430f7@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270816
-SUMMARY:BTCC · Croft Circuit ( North Yorkshire )
+SUMMARY:BTCC · Croft Circuit
 LOCATION:Croft Circuit ( North Yorkshire )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-14-65b556
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-08-14-5430f7
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-09-11-7d0b7c@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-09-11-ad78e2@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
-SUMMARY:BTCC · Donington Park (Grand Prix Circuit\, Leicestershire )
+SUMMARY:BTCC · Donington Park
 LOCATION:Donington Park (Grand Prix Circuit\, Leicestershire )\, Royaume-U
  ni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-11-7d0b7c
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-11-ad78e2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-09-25-d353a3@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-09-25-0f609a@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
-SUMMARY:BTCC · Silverstone Circuit (National Circuit\, Northamptonshire )
+SUMMARY:BTCC · Silverstone Circuit
 LOCATION:Silverstone Circuit (National Circuit\, Northamptonshire )\, Roya
  ume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-25-d353a3
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-09-25-0f609a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:btcc-2027-10-09-608b65@vantrak
-DTSTAMP:20261231T000747Z
+UID:btcc-2027-10-09-bab2ee@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
-SUMMARY:BTCC · Brands Hatch (Grand Prix Circuit\, Kent )
+SUMMARY:BTCC · Brands Hatch
 LOCATION:Brands Hatch (Grand Prix Circuit\, Kent )\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-10-09-608b65
+URL:https://nawetiti.github.io/Vantrak/#/course/btcc-2027-10-09-bab2ee
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

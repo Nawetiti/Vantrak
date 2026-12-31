@@ -8,107 +8,99 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:tcr-world-2026-05-08-507aa4@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-05-08-d8b769@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260511
-SUMMARY:TCR World Tour · Misano World Circuit \, Emilia-Romagna \, Italy 
- (Grand Prix Circuit)
+SUMMARY:TCR World Tour · Misano World Circuit
 LOCATION:Misano World Circuit \, Emilia-Romagna \, Italy (Grand Prix Circu
  it)\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-05-08-507aa
- 4
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-05-08-d8b76
+ 9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-world-2026-06-12-1dee75@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-06-12-4269bf@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260615
-SUMMARY:TCR World Tour · Circuit Ricardo Tormo \, Cheste \, Spain (Extern
- al Circuit)
+SUMMARY:TCR World Tour · Circuit Ricardo Tormo
 LOCATION:Circuit Ricardo Tormo \, Cheste \, Spain (External Circuit)\, Esp
  agne
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-06-12-1dee7
- 5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcr-world-2026-07-04-19ed6d@vantrak
-DTSTAMP:20261231T000747Z
-DTSTART;VALUE=DATE:20260704
-DTEND;VALUE=DATE:20260706
-SUMMARY:TCR World Tour · Circuit Paul Ricard \, Le Castellet \, France (S
- hort Circuit with Mistral Chicane)
-LOCATION:Circuit Paul Ricard \, Le Castellet \, France (Short Circuit with
-  Mistral Chicane)\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-07-04-19ed6
- d
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tcr-world-2026-07-11-50d1cf@vantrak
-DTSTAMP:20261231T000747Z
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260713
-SUMMARY:TCR World Tour · Circuito Internacional de Vila Real \, Vila Real
- \, Portugal (Full Circuit)
-LOCATION:Circuito Internacional de Vila Real \, Vila Real\, Portugal (Full
-  Circuit)\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-07-11-50d1c
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-06-12-4269b
  f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-world-2026-10-02-df13e8@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-07-04-6d39d0@vantrak
+DTSTAMP:20261231T001427Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
+SUMMARY:TCR World Tour · Circuit Paul Ricard
+LOCATION:Circuit Paul Ricard \, Le Castellet \, France (Short Circuit with
+  Mistral Chicane)\, France
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-07-04-6d39d
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-world-2026-07-11-30b76b@vantrak
+DTSTAMP:20261231T001427Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260713
+SUMMARY:TCR World Tour · Circuito Internacional de Vila Real
+LOCATION:Circuito Internacional de Vila Real \, Vila Real\, Portugal (Full
+  Circuit)\, Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-07-11-30b76
+ b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-world-2026-10-02-951a43@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261005
-SUMMARY:TCR World Tour · Inje Speedium \, Inje \, South Korea (Full Circu
- it)
+SUMMARY:TCR World Tour · Inje Speedium
 LOCATION:Inje Speedium \, Inje \, South Korea (Full Circuit)\, Corée du S
  ud
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-02-df13e
- 8
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-02-951a4
+ 3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-world-2026-10-16-2a0a7e@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-10-16-f04b37@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261019
-SUMMARY:TCR World Tour · Chengdu Tianfu International Circuit \, Jianyang
-  \, China (Full Circuit)
+SUMMARY:TCR World Tour · Chengdu Tianfu International Circuit
 LOCATION:Chengdu Tianfu International Circuit \, Jianyang \, China (Full C
  ircuit)\, Chine
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-16-2a0a7
- e
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-16-f04b3
+ 7
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-world-2026-10-23-e9e082@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-10-23-6ce315@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261026
-SUMMARY:TCR World Tour · Zhejiang International Circuit \, Zhejiang \, Sh
- aoxing \, China (Full Circuit)
+SUMMARY:TCR World Tour · Zhejiang International Circuit
 LOCATION:Zhejiang International Circuit \, Zhejiang \, Shaoxing \, China (
  Full Circuit)\, Chine
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-23-e9e08
- 2
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-10-23-6ce31
+ 5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tcr-world-2026-11-19-8f7fed@vantrak
-DTSTAMP:20261231T000747Z
+UID:tcr-world-2026-11-19-a180f6@vantrak
+DTSTAMP:20261231T001427Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261123
-SUMMARY:TCR World Tour · Guia Circuit \, Macau Peninsula \, Macau (Grand 
- Prix Circuit)
+SUMMARY:TCR World Tour · Guia Circuit
 LOCATION:Guia Circuit \, Macau Peninsula \, Macau (Grand Prix Circuit)\, M
  acao
-URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-11-19-8f7fe
- d
+URL:https://nawetiti.github.io/Vantrak/#/course/tcr-world-2026-11-19-a180f
+ 6
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
