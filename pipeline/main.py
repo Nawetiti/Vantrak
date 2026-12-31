@@ -7,6 +7,7 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import json
+import re
 import os
 import pathlib
 import time
@@ -64,7 +65,8 @@ def wiki_seasons(s: dict, years: list[int]) -> list[tuple[int, dict]]:
 
 
 def finalize(s: dict, raw: dict) -> dict:
-    title = raw.get("name") or raw.get("circuit") or s["name"]
+    # sans nom d'épreuve, le circuit seul, sans la ville et la région qui suivent la virgule
+    title = raw.get("name") or re.split(r"\s*[(,]", raw.get("circuit") or "")[0] or s["name"]
     ev = {
         "id": event_id(s["id"], raw["start"], title),
         "series": s["id"], "series_name": s["name"], "title": title,
