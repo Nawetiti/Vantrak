@@ -122,6 +122,7 @@ def _parse_calendar(soup: BeautifulSoup, year: int, strict: bool) -> list[dict]:
         i_circ = _find(headers, "circuit", "track", "venue", "course")
         i_loc = _find(headers, "location", "city", "country", "place")
         i_name = _find(headers, "race", "event", "grand prix", "rally", "name", "e-prix", exclude=("date", "no."))
+        i_name = _named(headers, grid, i_name)
         i_round = _round_col(headers)
         date_cols = [i_date] if i_date is not None else _date_columns(grid, year)
         if not date_cols or (i_circ is None and i_loc is None and i_name is None):
@@ -165,6 +166,19 @@ def _parse_calendar(soup: BeautifulSoup, year: int, strict: bool) -> list[dict]:
         if len(events) > len(best):
             best = events
     return best
+
+
+def _named(headers, grid, i_name):
+    """Écarte une colonne « Race » qui ne contient que des numéros (« 4 », « R3 ») au profit d'une vraie colonne de noms."""
+    def codes(i):
+        cells = [r[i][0].strip() for r in grid if i < len(r) and r[i][0].strip()]
+        return bool(cells) and sum(1 for c in cells if re.fullmatch(r"(?i)(r|race)?\s*\d+", c)) / len(cells) > 0.6
+    if i_name is None or not codes(i_name):
+        return i_name
+    for i, h in enumerate(headers):
+        if i != i_name and re.search(r"(?i)event|grand prix|rally|name|e-prix", h) and not re.search(r"(?i)date|no\.", h) and not codes(i):
+            return i
+    return None
 
 
 def _date_columns(grid, year) -> list[int]:
@@ -250,8 +264,10 @@ def parse_standings(soup: BeautifulSoup, max_tables=6, top=15) -> list[dict]:
     return tables
 
 
-def season_titles(pattern: str, year: int) -> list[str]:
+def season_titles(pattern: str | list, year: int) -> list[str]:
     """Titres de page possibles pour la saison qui contient l'année `year`."""
+    if isinstance(pattern, list):  # la page a changé de nom d'une année à l'autre
+        return [t for p in pattern for t in season_titles(p, year)]
     if "{y0}" in pattern:
         return [pattern.format(y0=year - 1, y2=str(year)[2:]), pattern.format(y0=year, y2=str(year + 1)[2:])]
     return [pattern.format(y=year)]

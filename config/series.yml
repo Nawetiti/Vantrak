@@ -376,7 +376,7 @@ series:
     keywords: ["NASCAR Cup", "Daytona 500"]
     color: "#ffd659"
   - id: nascar-oreilly
-    short: "NASCAR O'Reilly"
+    short: "O'Reilly"
     name: NASCAR O'Reilly Series
     category: Stock-car
     zone: Amérique du Nord
@@ -427,7 +427,7 @@ series:
     name: Rallye-raid (W2RC)
     category: Rallye
     zone: Monde
-    wiki: "{y} World Rally-Raid Championship"
+    wiki: ["{y} Rally-Raid World Championship", "{y} World Rally-Raid Championship"]
     keywords: ["Dakar", "W2RC", "rallye-raid", "Rally-Raid"]
     color: "#bc6c25"
   - id: world-rx

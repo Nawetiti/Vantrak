@@ -1,6 +1,8 @@
 """NASCAR : flux public cf.nascar.com (séances, horaires et résultats de chaque séance)."""
 from __future__ import annotations
 
+import re
+
 from .common import COUNTRIES, http_get, log
 
 BASE = "https://cf.nascar.com/cacher"
@@ -71,7 +73,7 @@ def load(year: int, series_num: int, cache: dict, now: str) -> list[dict]:
         sessions.sort(key=lambda s: s["start"])
         first = min([x["start"][:10] for x in sessions if x["start"][:4].isdigit()] + [start])
         events.append({
-            "name": r.get("race_name", "").strip(), "circuit": r.get("track_name", ""), "location": "",
+            "name": re.sub(r"^NASCAR .*?Series Race at\s+", "", r.get("race_name", "").strip()), "circuit": r.get("track_name", ""), "location": "",
             "country": us[0], "zone": us[1], "start": first, "end": start,
             "sessions": sessions, "source": "NASCAR",
             "exhibition": r.get("race_type_id") != 1,

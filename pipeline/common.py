@@ -138,6 +138,9 @@ def country_zone(text: str | None) -> tuple[str, str] | None:  # noqa: C901
         return COUNTRIES[t]
     if t in FR_ZONE:
         return t, FR_ZONE[t]
+    # les États australiens d'abord : « New South Wales » n'est pas le pays de Galles
+    if re.search(r"New South Wales|Queensland|Tasmania|South Australia|Western Australia|Northern Territory|\bVictoria\b", t):
+        return COUNTRIES["Australia"]
     # on cherche le nom le plus long contenu dans le texte
     for name in sorted(COUNTRIES, key=len, reverse=True):
         if len(name) > 3 and re.search(rf"\b{re.escape(name)}\b", t):
