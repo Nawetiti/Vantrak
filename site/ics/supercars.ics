@@ -8,311 +8,311 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:supercars-2026-02-20-e6a921@vantrak
-DTSTAMP:20261230T235532Z
+UID:supercars-2026-02-20-446f6c@vantrak
+DTSTAMP:20261231T000747Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260223
-SUMMARY:Supercars (Australie) · 1
-LOCATION:Sydney Motorsport Park\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-02-20-e6a92
- 1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-03-05-6e0c35@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260309
-SUMMARY:Supercars (Australie) · 4
-LOCATION:Albert Park Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-03-05-6e0c3
- 5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-04-10-44f3ea@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260410
-DTEND;VALUE=DATE:20260412
-SUMMARY:Supercars (Australie) · 8
-LOCATION:Taupō International Motorsport Park\, Nouvelle-Zélande
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-04-10-44f3e
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-04-17-02c9da@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260417
-DTEND;VALUE=DATE:20260420
-SUMMARY:Supercars (Australie) · 10
-LOCATION:Euromarque Motorsport Park\, Nouvelle-Zélande
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-04-17-02c9d
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-05-22-d38575@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260522
-DTEND;VALUE=DATE:20260525
-SUMMARY:Supercars (Australie) · 14
-LOCATION:Symmons Plains Raceway
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-05-22-d3857
- 5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-06-19-0c4c72@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260622
-SUMMARY:Supercars (Australie) · 17
-LOCATION:Hidden Valley Raceway
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-06-19-0c4c7
- 2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-07-10-6269c3@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260710
-DTEND;VALUE=DATE:20260713
-SUMMARY:Supercars (Australie) · 20
-LOCATION:Reid Park Street Circuit
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-07-10-6269c
- 3
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-07-31-1ad2ce@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260731
-DTEND;VALUE=DATE:20260803
-SUMMARY:Supercars (Australie) · 23
-LOCATION:Wanneroo Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-07-31-1ad2c
- e
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-08-21-0f927a@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260821
-DTEND;VALUE=DATE:20260824
-SUMMARY:Supercars (Australie) · 26
-LOCATION:Queensland Raceway
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-08-21-0f927
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-09-11-1d8487@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260914
-SUMMARY:Supercars (Australie) · 29
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-09-11-1d848
- 7
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-10-08-fce5c9@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261012
-SUMMARY:Supercars (Australie) · 30
-LOCATION:Mount Panorama Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-10-08-fce5c
- 9
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-10-23-b6acef@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261026
-SUMMARY:Supercars (Australie) · 31
-LOCATION:Surfers Paradise Street Circuit
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-10-23-b6ace
- f
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-11-06-ddf610@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261109
-SUMMARY:Supercars (Australie) · 33
-LOCATION:Sandown Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-06-ddf61
- 0
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2026-11-26-ce1ced@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261130
-SUMMARY:Supercars (Australie) · 35
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-26-ce1ce
- d
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-02-26-42ccd2@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270301
-SUMMARY:Supercars (Australie) · 1
-LOCATION:Sydney Motorsport Park\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-02-26-42ccd
- 2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-03-12-0f6cbe@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270315
-SUMMARY:Supercars (Australie) · 4
-LOCATION:Symmons Plains Raceway
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-03-12-0f6cb
- e
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-04-01-e4e4b5@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270405
-SUMMARY:Supercars (Australie) · 7
-LOCATION:Albert Park Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-04-01-e4e4b
- 5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-05-07-5bf64b@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270510
-SUMMARY:Supercars (Australie) · 11
-LOCATION:Euromarque Motorsport Park\, Nouvelle-Zélande
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-07-5bf64
- b
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-05-14-ea3e90@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270517
-SUMMARY:Supercars (Australie) · 14
-LOCATION:Taupō International Motorsport Park\, Nouvelle-Zélande
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-14-ea3e9
- 0
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-06-18-45d2f6@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270621
-SUMMARY:Supercars (Australie) · 17
-LOCATION:Hidden Valley Raceway
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-06-18-45d2f
- 6
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:supercars-2027-07-09-6d19ac@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270712
-SUMMARY:Supercars (Australie) · 20
-LOCATION:Reid Park Street Circuit
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-07-09-6d19a
+SUMMARY:Supercars (Australie) · Sydney 500
+LOCATION:Sydney Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-02-20-446f6
  c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-08-06-5b5451@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270806
-DTEND;VALUE=DATE:20270809
-SUMMARY:Supercars (Australie) · 23
-LOCATION:Wanneroo Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-06-5b545
- 1
+UID:supercars-2026-03-05-259272@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260309
+SUMMARY:Supercars (Australie) · Melbourne SuperSprint
+LOCATION:Albert Park Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-03-05-25927
+ 2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-08-27-190017@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270830
-SUMMARY:Supercars (Australie) · 26
-LOCATION:Sandown Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-27-19001
- 7
+UID:supercars-2026-04-10-ed6098@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260412
+SUMMARY:Supercars (Australie) · Taupō Super 440
+LOCATION:Taupō International Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-04-10-ed609
+ 8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-09-17-90301e@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270920
-SUMMARY:Supercars (Australie) · 27
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-09-17-90301
+UID:supercars-2026-04-17-b99dce@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260420
+SUMMARY:Supercars (Australie) · Christchurch Super 440
+LOCATION:Euromarque Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-04-17-b99dc
  e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-10-07-d1db01@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20271007
-DTEND;VALUE=DATE:20271011
-SUMMARY:Supercars (Australie) · 28
-LOCATION:Mount Panorama Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-07-d1db0
+UID:supercars-2026-05-22-1b7eb1@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260525
+SUMMARY:Supercars (Australie) · Tasmania Super 440
+LOCATION:Symmons Plains Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-05-22-1b7eb
  1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-10-22-db0d96@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20271022
-DTEND;VALUE=DATE:20271025
-SUMMARY:Supercars (Australie) · 29
-LOCATION:Surfers Paradise Street Circuit
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-22-db0d9
- 6
+UID:supercars-2026-06-19-e40c78@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+SUMMARY:Supercars (Australie) · Darwin Triple Crown
+LOCATION:Hidden Valley Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-06-19-e40c7
+ 8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-11-05-b92d2f@vantrak
-DTSTAMP:20261230T235532Z
-DTSTART;VALUE=DATE:20271105
-DTEND;VALUE=DATE:20271108
-SUMMARY:Supercars (Australie) · 31
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-05-b92d2
+UID:supercars-2026-07-10-f13b4d@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+SUMMARY:Supercars (Australie) · Townsville 500
+LOCATION:Reid Park Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-07-10-f13b4
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-07-31-f819cf@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260803
+SUMMARY:Supercars (Australie) · Perth Super 440
+LOCATION:Wanneroo Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-07-31-f819c
  f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:supercars-2027-11-25-97292a@vantrak
-DTSTAMP:20261230T235532Z
+UID:supercars-2026-08-21-9f7827@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260824
+SUMMARY:Supercars (Australie) · Ipswich Super 440
+LOCATION:Queensland Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-08-21-9f782
+ 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-09-11-bff0b4@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+SUMMARY:Supercars (Australie) · The Bend 500
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-09-11-bff0b
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-10-08-792ef9@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261012
+SUMMARY:Supercars (Australie) · Bathurst 1000
+LOCATION:Mount Panorama Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-10-08-792ef
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-10-23-39a81a@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261026
+SUMMARY:Supercars (Australie) · Gold Coast 500
+LOCATION:Surfers Paradise Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-10-23-39a81
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-11-06-b0c013@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:Supercars (Australie) · Sandown 500
+LOCATION:Sandown Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-06-b0c01
+ 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2026-11-26-142108@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:Supercars (Australie) · Adelaide Grand Final
+LOCATION:Adelaide Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2026-11-26-14210
+ 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-02-26-5c5cad@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Supercars (Australie) · Sydney Super 440
+LOCATION:Sydney Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-02-26-5c5ca
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-03-12-11522f@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Supercars (Australie) · Tasmania Super 440
+LOCATION:Symmons Plains Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-03-12-11522
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-04-01-d2eacd@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Supercars (Australie) · Melbourne SuperSprint
+LOCATION:Albert Park Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-04-01-d2eac
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-05-07-5505ea@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Supercars (Australie) · Christchurch Super 440
+LOCATION:Euromarque Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-07-5505e
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-05-14-b9f4a9@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Supercars (Australie) · Taupō Super 440
+LOCATION:Taupō International Motorsport Park\, Nouvelle-Zélande
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-05-14-b9f4a
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-06-18-be1c49@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Supercars (Australie) · Darwin Triple Crown
+LOCATION:Hidden Valley Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-06-18-be1c4
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-07-09-021d4f@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Supercars (Australie) · Townsville 500
+LOCATION:Reid Park Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-07-09-021d4
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-08-06-f7e599@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:Supercars (Australie) · Perth Super 440
+LOCATION:Wanneroo Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-06-f7e59
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-08-27-e7ed04@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Supercars (Australie) · Sandown 500
+LOCATION:Sandown Raceway\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-08-27-e7ed0
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-09-17-c52890@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Supercars (Australie) · The Bend 500
+LOCATION:The Bend Motorsport Park\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-09-17-c5289
+ 0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-10-07-d0df5f@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Supercars (Australie) · Bathurst 1000
+LOCATION:Mount Panorama Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-07-d0df5
+ f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-10-22-290f97@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Supercars (Australie) · Gold Coast 500
+LOCATION:Surfers Paradise Street Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-10-22-290f9
+ 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-11-05-1469f7@vantrak
+DTSTAMP:20261231T000747Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Supercars (Australie) · Phillip Island 500
+LOCATION:Phillip Island Grand Prix Circuit\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-05-1469f
+ 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-11-25-38cff9@vantrak
+DTSTAMP:20261231T000747Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271129
-SUMMARY:Supercars (Australie) · 33
+SUMMARY:Supercars (Australie) · Adelaide Grand Final
 LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-25-97292
- a
+URL:https://nawetiti.github.io/Vantrak/#/course/supercars-2027-11-25-38cff
+ 9
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
