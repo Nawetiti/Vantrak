@@ -72,6 +72,9 @@ def attach(events: list[dict], theirs: list[dict], today: str) -> tuple[list[dic
             out.append(ev)
             continue
         near = [(i, t) for i, t in enumerate(theirs) if t["start"] <= ev["end"] and t["end"] >= ev["start"]]
+        if not near:  # course de nuit (déjà le lendemain en temps universel) ou date décalée d'un jour chez l'un des deux
+            a, b = (dt.date.fromisoformat(ev[k]) + dt.timedelta(days=n) for k, n in (("start", -1), ("end", 1)))
+            near = [(i, t) for i, t in enumerate(theirs) if i not in owner and t["start"] <= b.isoformat() and t["end"] >= a.isoformat()]
         used.update(i for i, _ in near)
         near = [(i, t) for i, t in near if t["sessions"]]
         # deux manches le même week-end : celle dont la course tombe pendant l'épreuve
