@@ -8,14 +8,14 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T061500Z
 DTEND:20260424T063500Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -23,14 +23,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T070000Z
 DTEND:20260424T080000Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -38,14 +38,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T075500Z
 DTEND:20260424T085500Z
-SUMMARY:ADAC GT Masters · Essais libres · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Essais libres · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres
@@ -53,14 +53,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T130000Z
 DTEND:20260424T140000Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -68,14 +68,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T131000Z
 DTEND:20260424T141000Z
-SUMMARY:ADAC GT Masters · Course 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -83,14 +83,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260425T061500Z
 DTEND:20260425T063500Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -98,14 +98,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-04-25-1b51c6-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-04-24-c1984b-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260426T131500Z
 DTEND:20260426T141500Z
-SUMMARY:ADAC GT Masters · Course 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-25
- -1b51c6
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Red Bull Ring
+LOCATION:Red Bull Ring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-04-24
+ -c1984b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -113,14 +113,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260522T071000Z
 DTEND:20260522T081000Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -128,14 +128,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260522T081000Z
 DTEND:20260522T091000Z
-SUMMARY:ADAC GT Masters · Essais libres · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Essais libres · GT Masters Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres
@@ -143,14 +143,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260522T131500Z
 DTEND:20260522T141500Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -158,14 +158,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260523T062000Z
 DTEND:20260523T064000Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Circuit Zandvoor
+ t
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -173,14 +174,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260523T131000Z
 DTEND:20260523T141000Z
-SUMMARY:ADAC GT Masters · Course 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -188,14 +189,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260524T061500Z
 DTEND:20260524T063500Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Circuit Zandvoor
+ t
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -203,14 +205,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-05-23-a32c79-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-05-22-3329c4-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260524T131000Z
 DTEND:20260524T141000Z
-SUMMARY:ADAC GT Masters · Course 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-23
- -a32c79
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-05-22
+ -3329c4
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -218,14 +220,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260619T060000Z
 DTEND:20260619T070000Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Dekra Lausitzring
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -233,14 +235,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260619T070500Z
 DTEND:20260619T080500Z
-SUMMARY:ADAC GT Masters · Essais libres · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Essais libres · GT Masters Dekra Lausitzring
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres
@@ -248,14 +250,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260619T113000Z
 DTEND:20260619T123000Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Dekra Lausitzring
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -263,14 +265,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260620T062500Z
 DTEND:20260620T064500Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Dekra Lausitzrin
+ g
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -278,14 +281,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260620T131000Z
 DTEND:20260620T141000Z
-SUMMARY:ADAC GT Masters · Course 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Dekra Lausitzring
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -293,14 +296,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260621T062500Z
 DTEND:20260621T064500Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Dekra Lausitzrin
+ g
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -308,14 +312,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-06-20-dbb920-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-06-19-d75984-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260621T131000Z
 DTEND:20260621T141000Z
-SUMMARY:ADAC GT Masters · Course 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-20
- -dbb920
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Dekra Lausitzring
+LOCATION:Dekra Lausitzring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-06-19
+ -d75984
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -323,14 +327,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260710T080500Z
 DTEND:20260710T090500Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -338,14 +342,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260710T115500Z
 DTEND:20260710T125500Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -353,14 +357,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260710T134500Z
 DTEND:20260710T144500Z
-SUMMARY:ADAC GT Masters · Essais libres · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Essais libres · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres
@@ -368,14 +372,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T072000Z
 DTEND:20260711T074000Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -383,14 +387,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T114500Z
 DTEND:20260711T124500Z
-SUMMARY:ADAC GT Masters · Course 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -398,14 +402,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260712T063000Z
 DTEND:20260712T065000Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -413,14 +417,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-07-11-9fce4d-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-07-10-6269a0-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260712T122500Z
 DTEND:20260712T132500Z
-SUMMARY:ADAC GT Masters · Course 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-11
- -9fce4d
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Nürburgring
+LOCATION:Nürburgring\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-07-10
+ -6269a0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -428,14 +432,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260904T073000Z
 DTEND:20260904T083000Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -443,14 +447,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260904T083500Z
 DTEND:20260904T093500Z
-SUMMARY:ADAC GT Masters · Essais libres · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Essais libres · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres
@@ -458,14 +462,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260904T131000Z
 DTEND:20260904T141000Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -473,14 +477,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T073000Z
 DTEND:20260905T075000Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -488,14 +492,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T120500Z
 DTEND:20260905T130500Z
-SUMMARY:ADAC GT Masters · Course 1 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -503,14 +507,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260906T071500Z
 DTEND:20260906T073500Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -518,14 +522,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-09-05-4813cc-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-09-04-798d81-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260906T120500Z
 DTEND:20260906T130500Z
-SUMMARY:ADAC GT Masters · Course 2 · Salzburgring
-LOCATION:Salzburgring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-05
- -4813cc
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Salzburgring
+LOCATION:Salzburgring\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-09-04
+ -798d81
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -533,14 +537,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T080500Z
 DTEND:20261009T090500Z
-SUMMARY:ADAC GT Masters · Essais libres 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Essais libres 1 · GT Masters Hockenheimring Ba
+ den-Württemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -548,14 +553,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T123500Z
 DTEND:20261009T133500Z
-SUMMARY:ADAC GT Masters · Essais libres 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Essais libres 2 · GT Masters Hockenheimring Ba
+ den-Württemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -563,14 +569,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261010T070000Z
 DTEND:20261010T072000Z
-SUMMARY:ADAC GT Masters · Qualifications 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Qualifications 1 · GT Masters Hockenheimring B
+ aden-Württemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -578,14 +585,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261010T131000Z
 DTEND:20261010T141000Z
-SUMMARY:ADAC GT Masters · Course 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Course 1 · GT Masters Hockenheimring Baden-Wü
+ rttemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -593,14 +601,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261011T070000Z
 DTEND:20261011T072000Z
-SUMMARY:ADAC GT Masters · Qualifications 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Qualifications 2 · GT Masters Hockenheimring B
+ aden-Württemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -608,14 +617,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:adac-gt-masters-2026-10-10-f8843f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:adac-gt-masters-2026-10-09-e9c234-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261011T131000Z
 DTEND:20261011T141000Z
-SUMMARY:ADAC GT Masters · Course 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-10
- -f8843f
+SUMMARY:ADAC GT Masters · Course 2 · GT Masters Hockenheimring Baden-Wü
+ rttemberg
+LOCATION:Hockenheimring Baden-Württemberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2026-10-09
+ -e9c234
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -624,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-04-24-e0a819@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:ADAC GT Masters · Red Bull Ring
@@ -635,7 +645,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-06-19-14ef7d@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270621
 SUMMARY:ADAC GT Masters · Lausitzring
@@ -646,7 +656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-07-10-c6866c@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270712
 SUMMARY:ADAC GT Masters · Nürburgring
@@ -657,7 +667,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-08-07-e84b04@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:ADAC GT Masters · Circuit Zandvoort
@@ -668,7 +678,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-09-25-9a21bd@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
 SUMMARY:ADAC GT Masters · Sachsenring
@@ -679,7 +689,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adac-gt-masters-2027-10-09-b8a942@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
 SUMMARY:ADAC GT Masters · Hockenheimring

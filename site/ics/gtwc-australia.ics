@@ -8,15 +8,15 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260327T101000Z
 DTEND:20260327T111000Z
-SUMMARY:GT World Challenge Australia · Essais libres 1 · Phillip Island 
- Grand Prix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Essais libres 1 · GT Festival Phi
+ llip Island
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -24,15 +24,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260327T135000Z
 DTEND:20260327T145000Z
-SUMMARY:GT World Challenge Australia · Essais libres 2 · Phillip Island 
- Grand Prix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Essais libres 2 · GT Festival Phi
+ llip Island
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -40,15 +40,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260328T111500Z
 DTEND:20260328T113000Z
-SUMMARY:GT World Challenge Australia · Qualifications 1 · Phillip Island
-  Grand Prix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Qualifications 1 · GT Festival Ph
+ illip Island
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -56,15 +56,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260328T113500Z
 DTEND:20260328T115000Z
-SUMMARY:GT World Challenge Australia · Qualifications 2 · Phillip Island
-  Grand Prix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Qualifications 2 · GT Festival Ph
+ illip Island
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -72,15 +72,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260328T155500Z
 DTEND:20260328T165500Z
-SUMMARY:GT World Challenge Australia · Course 1 · Phillip Island Grand P
- rix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Course 1 · GT Festival Phillip Is
+ land
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -88,15 +88,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-03-27-ff769f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-03-27-60d6e7-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260329T124000Z
 DTEND:20260329T134000Z
-SUMMARY:GT World Challenge Australia · Course 2 · Phillip Island Grand P
- rix Circuit
-LOCATION:Phillip Island Grand Prix Circuit\, Australie
+SUMMARY:GT World Challenge Australia · Course 2 · GT Festival Phillip Is
+ land
+LOCATION:Australia\, Australie
 URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-03-27-
- ff769f
+ 60d6e7
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -104,15 +104,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260507T235000Z
 DTEND:20260508T005000Z
-SUMMARY:GT World Challenge Australia · Essais libres 1 · The Bend Motors
- port Park
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Essais libres 1 · GT Festival The
+  Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -120,15 +120,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T033000Z
 DTEND:20260508T043000Z
 SUMMARY:GT World Challenge Australia · Essais libres 2 (pilotes Bronze) 
- · The Bend Motorsport Park
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+ · GT Festival The Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2 (pilotes Bronze)
@@ -136,15 +136,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T070000Z
 DTEND:20260508T080000Z
-SUMMARY:GT World Challenge Australia · Essais libres 2 · The Bend Motors
- port Park
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Essais libres 2 · GT Festival The
+  Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -152,15 +152,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260509T004500Z
 DTEND:20260509T010000Z
-SUMMARY:GT World Challenge Australia · Qualifications 1 · The Bend Motor
- sport Park
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Qualifications 1 · GT Festival Th
+ e Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -168,15 +168,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260509T011000Z
 DTEND:20260509T012500Z
-SUMMARY:GT World Challenge Australia · Qualifications 2 · The Bend Motor
- sport Park
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Qualifications 2 · GT Festival Th
+ e Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -184,15 +184,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260509T065000Z
 DTEND:20260509T075000Z
-SUMMARY:GT World Challenge Australia · Course 1 · The Bend Motorsport Pa
- rk
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Course 1 · GT Festival The Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -200,15 +199,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-05-08-44aca9-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-05-07-bd4064-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260510T044000Z
 DTEND:20260510T054000Z
-SUMMARY:GT World Challenge Australia · Course 2 · The Bend Motorsport Pa
- rk
-LOCATION:The Bend Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-08-
- 44aca9
+SUMMARY:GT World Challenge Australia · Course 2 · GT Festival The Bend
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-05-07-
+ bd4064
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -216,15 +214,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T233000Z
 DTEND:20260612T003000Z
-SUMMARY:GT World Challenge Australia · Essais libres 1 · Queensland Race
- way
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Essais libres 1 · GT Festival Que
+ ensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -232,15 +230,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260612T021000Z
 DTEND:20260612T031000Z
 SUMMARY:GT World Challenge Australia · Essais libres 2 (pilotes Bronze) 
- · Queensland Raceway
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+ · GT Festival Queensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2 (pilotes Bronze)
@@ -248,15 +246,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260612T050000Z
 DTEND:20260612T060000Z
-SUMMARY:GT World Challenge Australia · Essais libres 2 · Queensland Race
- way
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Essais libres 2 · GT Festival Que
+ ensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -264,15 +262,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260612T230000Z
 DTEND:20260612T231500Z
-SUMMARY:GT World Challenge Australia · Qualifications 1 · Queensland Rac
- eway
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Qualifications 1 · GT Festival Qu
+ eensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -280,15 +278,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260612T232500Z
 DTEND:20260612T234000Z
-SUMMARY:GT World Challenge Australia · Qualifications 2 · Queensland Rac
- eway
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Qualifications 2 · GT Festival Qu
+ eensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -296,14 +294,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260613T031500Z
 DTEND:20260613T041500Z
-SUMMARY:GT World Challenge Australia · Course 1 · Queensland Raceway
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Course 1 · GT Festival Queensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -311,14 +309,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-06-12-ac063f-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-06-11-5e652c-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260614T002500Z
 DTEND:20260614T012500Z
-SUMMARY:GT World Challenge Australia · Course 2 · Queensland Raceway
-LOCATION:Queensland Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-12-
- ac063f
+SUMMARY:GT World Challenge Australia · Course 2 · GT Festival Queensland
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-06-11-
+ 5e652c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -326,26 +324,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-07-24-1a6458@vantrak
-DTSTAMP:20261231T195139Z
-DTSTART;VALUE=DATE:20260724
-DTEND;VALUE=DATE:20260727
-SUMMARY:GT World Challenge Australia · Hidden Valley Raceway
-LOCATION:Hidden Valley Raceway\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-07-24-
- 1a6458
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260917T232500Z
 DTEND:20260918T002500Z
-SUMMARY:GT World Challenge Australia · Essais libres 1 · Sydney Motorspo
- rt Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Essais libres 1 · GT Festival Syd
+ ney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -353,15 +340,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260918T033000Z
 DTEND:20260918T043000Z
 SUMMARY:GT World Challenge Australia · Essais libres 2 (pilotes Bronze) 
- · Sydney Motorsport Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+ · GT Festival Sydney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2 (pilotes Bronze)
@@ -369,15 +356,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260918T071500Z
 DTEND:20260918T081500Z
-SUMMARY:GT World Challenge Australia · Essais libres 2 · Sydney Motorspo
- rt Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Essais libres 2 · GT Festival Syd
+ ney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -385,15 +372,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260919T043500Z
 DTEND:20260919T045000Z
-SUMMARY:GT World Challenge Australia · Qualifications 1 · Sydney Motorsp
- ort Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Qualifications 1 · GT Festival Sy
+ dney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -401,15 +388,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260919T050000Z
 DTEND:20260919T051500Z
-SUMMARY:GT World Challenge Australia · Qualifications 2 · Sydney Motorsp
- ort Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Qualifications 2 · GT Festival Sy
+ dney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -417,14 +404,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260919T095000Z
 DTEND:20260919T105000Z
-SUMMARY:GT World Challenge Australia · Course 1 · Sydney Motorsport Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Course 1 · GT Festival Sydney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -432,14 +419,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-09-18-9f766d-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-09-17-012e90-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260920T040500Z
 DTEND:20260920T050500Z
-SUMMARY:GT World Challenge Australia · Course 2 · Sydney Motorsport Park
-LOCATION:Sydney Motorsport Park\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-18-
- 9f766d
+SUMMARY:GT World Challenge Australia · Course 2 · GT Festival Sydney
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-09-17-
+ 012e90
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -447,15 +434,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261125T215000Z
 DTEND:20261125T225000Z
-SUMMARY:GT World Challenge Australia · Essais libres 1 · Adelaide Street
-  Circuit
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Essais libres 1 · Adelaide Grand 
+ Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -463,15 +450,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261126T015500Z
 DTEND:20261126T025500Z
-SUMMARY:GT World Challenge Australia · Essais libres 2 · Adelaide Street
-  Circuit
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Essais libres 2 · Adelaide Grand 
+ Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -479,15 +466,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261127T004500Z
 DTEND:20261127T010000Z
-SUMMARY:GT World Challenge Australia · Qualifications 1 · Adelaide Stree
- t Circuit
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Qualifications 1 · Adelaide Grand
+  Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -495,15 +482,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261127T010500Z
 DTEND:20261127T012000Z
-SUMMARY:GT World Challenge Australia · Qualifications 2 · Adelaide Stree
- t Circuit
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Qualifications 2 · Adelaide Grand
+  Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -511,15 +498,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261127T224000Z
 DTEND:20261127T234000Z
-SUMMARY:GT World Challenge Australia · Course 1 · Adelaide Street Circui
- t
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Course 1 · Adelaide Grand Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -527,15 +513,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gtwc-australia-2026-11-26-76537f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:gtwc-australia-2026-11-25-7941de-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261128T224000Z
 DTEND:20261128T234000Z
-SUMMARY:GT World Challenge Australia · Course 2 · Adelaide Street Circui
- t
-LOCATION:Adelaide Street Circuit\, Australie
-URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-26-
- 76537f
+SUMMARY:GT World Challenge Australia · Course 2 · Adelaide Grand Final
+LOCATION:Australia\, Australie
+URL:https://nawetiti.github.io/Vantrak/#/course/gtwc-australia-2026-11-25-
+ 7941de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -544,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-04-16-87fc39@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:GT World Challenge Australia · Phillip Island Grand Prix Circuit
@@ -555,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-05-28-38b32c@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:GT World Challenge Australia · The Bend Motorsport Park
@@ -566,7 +551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-07-23-845789@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:GT World Challenge Australia · Sydney Motorsport Park
@@ -577,7 +562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-09-24-d46bbd@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
 SUMMARY:GT World Challenge Australia · Queensland Raceway
@@ -588,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-10-29-7ad9ec@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271101
 SUMMARY:GT World Challenge Australia · Mount Panorama Circuit
@@ -599,7 +584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-australia-2027-11-25-c0b390@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271129
 SUMMARY:GT World Challenge Australia · Adelaide Street Circuit

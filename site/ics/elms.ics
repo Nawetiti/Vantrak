@@ -8,13 +8,13 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260406T070000Z
 DTEND:20260406T083000Z
-SUMMARY:ELMS · Matin · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · Matin · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Matin
@@ -22,13 +22,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260406T120000Z
 DTEND:20260406T133000Z
-SUMMARY:ELMS · Après-midi · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · Après-midi · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Après-midi
@@ -36,13 +36,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260406T161000Z
 DTEND:20260406T174000Z
-SUMMARY:ELMS · LMGT3 & LMP3 séance · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · LMGT3 & LMP3 séance · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:LMGT3 & LMP3 séance
@@ -50,13 +50,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260406T165000Z
 DTEND:20260406T182000Z
-SUMMARY:ELMS · LMP2 & LMP2 PRO/AM séance · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · LMP2 & LMP2 PRO/AM séance · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:LMP2 & LMP2 PRO/AM séance
@@ -64,13 +64,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260407T070000Z
 DTEND:20260407T083000Z
-SUMMARY:ELMS · Matin · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · Matin · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Matin
@@ -78,13 +78,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-07-8ae411-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-06-31826f-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260407T120000Z
 DTEND:20260407T133000Z
-SUMMARY:ELMS · Après-midi · Prologue
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-07-8ae411
+SUMMARY:ELMS · Après-midi · Official Tests - Barcelona
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-06-31826f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Après-midi
@@ -92,13 +92,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260410T095000Z
 DTEND:20260410T112000Z
 SUMMARY:ELMS · Essais libres 1 · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -106,13 +106,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260410T141000Z
 DTEND:20260410T171000Z
 SUMMARY:ELMS · Bronze pilote Collective Test · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze pilote Collective Test
@@ -120,13 +120,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260411T081000Z
 DTEND:20260411T094000Z
 SUMMARY:ELMS · Essais libres 2 · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -134,13 +134,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260411T130500Z
 DTEND:20260411T132500Z
 SUMMARY:ELMS · Qualifications LMGT3 · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications LMGT3
@@ -148,13 +148,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260411T133000Z
 DTEND:20260411T135000Z
 SUMMARY:ELMS · Qualifications LMP3 · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications LMP3
@@ -162,13 +162,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260411T135500Z
 DTEND:20260411T141500Z
 SUMMARY:ELMS · Qualifications LMP2 PRO-AM · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications LMP2 PRO-AM
@@ -176,13 +176,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260411T142000Z
 DTEND:20260411T144000Z
 SUMMARY:ELMS · Qualifications LMP2 · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications LMP2
@@ -190,13 +190,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-04-12-3bf74f-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-04-10-b29b1f-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260412T100000Z
 DTEND:20260412T140000Z
 SUMMARY:ELMS · Course · 4 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-12-3bf74f
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-04-10-b29b1f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -204,13 +204,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260501T095000Z
 DTEND:20260501T112000Z
 SUMMARY:ELMS · Essais libres 1 · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -218,13 +218,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260501T142000Z
 DTEND:20260501T172000Z
 SUMMARY:ELMS · Bronze Collective Tests · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze Collective Tests
@@ -232,13 +232,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260502T081000Z
 DTEND:20260502T094000Z
 SUMMARY:ELMS · Essais libres 2 · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -246,13 +246,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260502T131000Z
 DTEND:20260502T133000Z
 SUMMARY:ELMS · Qualifications (LMGT3) · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -260,13 +260,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260502T133200Z
 DTEND:20260502T135200Z
 SUMMARY:ELMS · Qualifications (LMP3) · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP3)
@@ -274,13 +274,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260502T135400Z
 DTEND:20260502T141400Z
 SUMMARY:ELMS · Qualifications (LMP2 PRO/AM) · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 PRO/AM)
@@ -288,13 +288,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260502T141600Z
 DTEND:20260502T143600Z
 SUMMARY:ELMS · Qualifications (LMP2) · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2)
@@ -302,13 +302,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-05-03-a860ab-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-05-01-b38dd3-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260503T100000Z
 DTEND:20260503T140000Z
 SUMMARY:ELMS · Course · 4 Hours of Le Castellet
-LOCATION:Circuit Paul Ricard\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-03-a860ab
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-05-01-b38dd3
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -316,13 +316,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260703T085000Z
 DTEND:20260703T102000Z
 SUMMARY:ELMS · Essais libres 1 · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -330,13 +330,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260703T125500Z
 DTEND:20260703T155500Z
 SUMMARY:ELMS · Bronze pilote Collective Test · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze pilote Collective Test
@@ -344,13 +344,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T085000Z
 DTEND:20260704T102000Z
 SUMMARY:ELMS · Essais libres 2 · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -358,13 +358,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T125500Z
 DTEND:20260704T131500Z
 SUMMARY:ELMS · Qualifications (LMGT3) · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -372,13 +372,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T132000Z
 DTEND:20260704T134000Z
 SUMMARY:ELMS · Qualifications (LMP3) · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP3)
@@ -386,13 +386,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T134500Z
 DTEND:20260704T140500Z
 SUMMARY:ELMS · Qualifications (LMP2 PRO/AM) · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 PRO/AM)
@@ -400,13 +400,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T141000Z
 DTEND:20260704T143000Z
 SUMMARY:ELMS · Qualifications (LMP2) · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2)
@@ -414,13 +414,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-07-05-eeb8bf-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-07-03-4feae5-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260705T110000Z
 DTEND:20260705T150000Z
 SUMMARY:ELMS · Course · 4 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-05-eeb8bf
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-07-03-4feae5
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -428,13 +428,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260821T090000Z
 DTEND:20260821T103000Z
 SUMMARY:ELMS · Essais libres 1 · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -442,14 +442,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260821T121000Z
 DTEND:20260821T151000Z
 SUMMARY:ELMS · Bronze pilote Collective Test · 4 Hours of Spa-Francorcha
  mps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze pilote Collective Test
@@ -457,13 +457,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260822T070000Z
 DTEND:20260822T083000Z
 SUMMARY:ELMS · Essais libres 2 · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -471,13 +471,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260822T103000Z
 DTEND:20260822T105000Z
 SUMMARY:ELMS · Qualifications (LMGT3) · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -485,13 +485,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260822T105200Z
 DTEND:20260822T111200Z
 SUMMARY:ELMS · Qualifications (LMP3) · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP3)
@@ -499,14 +499,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260822T111400Z
 DTEND:20260822T113400Z
 SUMMARY:ELMS · Qualifications (LMP2 PRO/AM) · 4 Hours of Spa-Francorcham
  ps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 PRO/AM)
@@ -514,13 +514,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260822T113600Z
 DTEND:20260822T115600Z
 SUMMARY:ELMS · Qualifications (LMP2) · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2)
@@ -528,13 +528,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-08-23-198704-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-08-21-13fe2f-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260823T110000Z
 DTEND:20260823T150000Z
 SUMMARY:ELMS · Course · 4 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-23-198704
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-08-21-13fe2f
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -542,13 +542,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260911T105500Z
 DTEND:20260911T122500Z
 SUMMARY:ELMS · Essais libres 1 · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -556,14 +556,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260911T151500Z
 DTEND:20260911T181500Z
 SUMMARY:ELMS · Bronze pilote Collective Test · Goodyear 4 Hours of Silve
  rstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze pilote Collective Test
@@ -571,13 +571,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T085500Z
 DTEND:20260912T102500Z
 SUMMARY:ELMS · Essais libres 2 · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -585,13 +585,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T135500Z
 DTEND:20260912T141500Z
 SUMMARY:ELMS · Qualifications (LMGT3) · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -599,13 +599,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T142000Z
 DTEND:20260912T144000Z
 SUMMARY:ELMS · Qualifications (LMP3) · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP3)
@@ -613,14 +613,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T144500Z
 DTEND:20260912T150500Z
 SUMMARY:ELMS · Qualifications (LMP2 PRO/AM) · Goodyear 4 Hours of Silver
  stone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 PRO/AM)
@@ -628,13 +628,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T151000Z
 DTEND:20260912T153000Z
 SUMMARY:ELMS · Qualifications (LMP2) · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2)
@@ -642,13 +642,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-09-13-8407ae-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-09-11-3a010a-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260913T110000Z
 DTEND:20260913T150000Z
 SUMMARY:ELMS · Course · Goodyear 4 Hours of Silverstone
-LOCATION:Silverstone Circuit\, Royaume-Uni
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-13-8407ae
+LOCATION:Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-09-11-3a010a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -656,13 +656,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261008T100000Z
 DTEND:20261008T113000Z
 SUMMARY:ELMS · Essais libres 1 · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -670,13 +670,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261008T134000Z
 DTEND:20261008T164000Z
 SUMMARY:ELMS · Bronze pilote Collective Test · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bronze pilote Collective Test
@@ -684,13 +684,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T091500Z
 DTEND:20261009T104500Z
 SUMMARY:ELMS · Essais libres 2 · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -698,13 +698,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T141500Z
 DTEND:20261009T143500Z
 SUMMARY:ELMS · Qualifications (LMGT3) · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -712,13 +712,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T144000Z
 DTEND:20261009T150000Z
 SUMMARY:ELMS · Qualifications (LMP3) · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP3)
@@ -726,13 +726,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T150500Z
 DTEND:20261009T152500Z
 SUMMARY:ELMS · Qualifications (LMP2 PRO/AM) · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 PRO/AM)
@@ -740,13 +740,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T153000Z
 DTEND:20261009T155000Z
 SUMMARY:ELMS · Qualifications (LMP2) · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2)
@@ -754,13 +754,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:elms-2026-10-10-083843-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:elms-2026-10-08-efde67-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261010T133000Z
 DTEND:20261010T173000Z
 SUMMARY:ELMS · Course · 4 Hours of Portimão
-LOCATION:Algarve International Circuit\, Portugal
-URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-10-083843
+LOCATION:Portugal
+URL:https://nawetiti.github.io/Vantrak/#/course/elms-2026-10-08-efde67
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -769,7 +769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-03-09-a1660e@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:ELMS · Prologue
@@ -779,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-03-14-e68175-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270313T110000Z
 DTEND:20270313T150000Z
 SUMMARY:ELMS · Course · 4 Hours of Barcelona
@@ -793,7 +793,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-05-01-349064-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270501T150000Z
 DTEND:20270501T190000Z
 SUMMARY:ELMS · Course · 4 Hours of Le Castellet
@@ -807,7 +807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-07-04-02c326-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270704T120000Z
 DTEND:20270704T160000Z
 SUMMARY:ELMS · Course · 4 Hours of Imola
@@ -821,7 +821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-08-22-a753f0-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270822T110000Z
 DTEND:20270822T150000Z
 SUMMARY:ELMS · Course · 4 Hours of Spa-Francorchamps
@@ -835,7 +835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-09-05-4fb417-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270905T120000Z
 DTEND:20270905T160000Z
 SUMMARY:ELMS · Course · Goodyear 4 Hours of Silverstone
@@ -849,7 +849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-10-16-731f23-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20271016T133000Z
 DTEND:20271016T173000Z
 SUMMARY:ELMS · Course · 4 Hours of Portimão

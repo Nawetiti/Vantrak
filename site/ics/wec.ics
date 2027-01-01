@@ -8,13 +8,13 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:wec-2026-04-14-bac42e-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-14-9dd01e-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260414T070000Z
 DTEND:20260414T083000Z
-SUMMARY:WEC · Matin · Prologue
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-14-bac42e
+SUMMARY:WEC · Matin · Official Prologue - IMOLA
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-14-9dd01e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Matin
@@ -22,13 +22,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-14-bac42e-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-14-9dd01e-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260414T120000Z
 DTEND:20260414T133000Z
-SUMMARY:WEC · Après-midi · Prologue
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-14-bac42e
+SUMMARY:WEC · Après-midi · Official Prologue - IMOLA
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-14-9dd01e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Après-midi
@@ -36,13 +36,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260417T081500Z
 DTEND:20260417T094500Z
 SUMMARY:WEC · Essais libres 1 · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -50,13 +50,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260417T131500Z
 DTEND:20260417T144500Z
 SUMMARY:WEC · Essais libres 2 · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -64,13 +64,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260418T083000Z
 DTEND:20260418T100000Z
 SUMMARY:WEC · Essais libres 3 · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -78,13 +78,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260418T123000Z
 DTEND:20260418T125000Z
 SUMMARY:WEC · Qualifications (LMGT3) · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -92,13 +92,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260418T125000Z
 DTEND:20260418T130500Z
 SUMMARY:WEC · Hyperpole (LMGT3) · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -106,13 +106,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260418T131000Z
 DTEND:20260418T133000Z
 SUMMARY:WEC · Qualifications (HYPERCAR) · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -120,13 +120,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260418T133000Z
 DTEND:20260418T134500Z
 SUMMARY:WEC · Hyperpole (HYPERCAR) · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -134,13 +134,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-04-19-a7b2ac-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-04-17-c6698c-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260419T110000Z
 DTEND:20260419T170000Z
 SUMMARY:WEC · Course · 6 Hours of Imola
-LOCATION:Imola Circuit\, Italie
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-19-a7b2ac
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-04-17-c6698c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -148,13 +148,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260507T090000Z
 DTEND:20260507T103000Z
-SUMMARY:WEC · Essais libres 1 · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Essais libres 1 · TotalEnergies 6 Hours of Spa-Francorcham
+ ps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -162,13 +163,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260507T134000Z
 DTEND:20260507T151000Z
-SUMMARY:WEC · Essais libres 2 · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Essais libres 2 · TotalEnergies 6 Hours of Spa-Francorcham
+ ps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -176,13 +178,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T081000Z
 DTEND:20260508T094000Z
-SUMMARY:WEC · Essais libres 3 · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Essais libres 3 · TotalEnergies 6 Hours of Spa-Francorcham
+ ps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -190,13 +193,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T123000Z
 DTEND:20260508T125000Z
-SUMMARY:WEC · Qualifications (LMGT3) · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Qualifications (LMGT3) · TotalEnergies 6 Hours of Spa-Fran
+ corchamps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -204,13 +208,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T125500Z
 DTEND:20260508T131000Z
-SUMMARY:WEC · Hyperpole (LMGT3) · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Hyperpole (LMGT3) · TotalEnergies 6 Hours of Spa-Francorch
+ amps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -218,13 +223,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T132000Z
 DTEND:20260508T134000Z
-SUMMARY:WEC · Qualifications (HYPERCAR) · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Qualifications (HYPERCAR) · TotalEnergies 6 Hours of Spa-F
+ rancorchamps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -232,13 +238,14 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260508T134500Z
 DTEND:20260508T140000Z
-SUMMARY:WEC · Hyperpole (HYPERCAR) · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Hyperpole (HYPERCAR) · TotalEnergies 6 Hours of Spa-Franco
+ rchamps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -246,13 +253,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-05-09-c40816-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-05-07-550bd2-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260509T120000Z
 DTEND:20260509T180000Z
-SUMMARY:WEC · Course · 6 Hours of Spa-Francorchamps
-LOCATION:Circuit de Spa-Francorchamps\, Belgique
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-09-c40816
+SUMMARY:WEC · Course · TotalEnergies 6 Hours of Spa-Francorchamps
+LOCATION:Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-05-07-550bd2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -260,13 +267,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260610T120000Z
 DTEND:20260610T133000Z
 SUMMARY:WEC · Essais libres 1 · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -274,13 +281,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260610T164500Z
 DTEND:20260610T170500Z
 SUMMARY:WEC · Qualifications (LMP2 & LMGT3) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMP2 & LMGT3)
@@ -288,13 +295,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260610T173000Z
 DTEND:20260610T175000Z
 SUMMARY:WEC · Qualifications (HYPERCAR) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -302,13 +309,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260610T200000Z
 DTEND:20260610T213000Z
 SUMMARY:WEC · Essais libres 2 · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -316,13 +323,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T124500Z
 DTEND:20260611T141500Z
 SUMMARY:WEC · Essais libres 3 · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -330,13 +337,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T180000Z
 DTEND:20260611T181500Z
 SUMMARY:WEC · Hyperpole 1 (LMP2 & LMGT3) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole 1 (LMP2 & LMGT3)
@@ -344,13 +351,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T183500Z
 DTEND:20260611T185000Z
 SUMMARY:WEC · Hyperpole 2 (LMP2 & LMGT3) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole 2 (LMP2 & LMGT3)
@@ -358,13 +365,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T190500Z
 DTEND:20260611T192000Z
 SUMMARY:WEC · Hyperpole 1 (HYPERCAR) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole 1 (HYPERCAR)
@@ -372,13 +379,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-8@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-8@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T194000Z
 DTEND:20260611T195500Z
 SUMMARY:WEC · Hyperpole 2 (HYPERCAR) · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole 2 (HYPERCAR)
@@ -386,13 +393,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-9@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-9@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260611T210000Z
 DTEND:20260611T223000Z
 SUMMARY:WEC · Essais libres 4 · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 4
@@ -400,13 +407,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-10@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-10@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260613T100000Z
 DTEND:20260613T113000Z
 SUMMARY:WEC · Warm-up · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Warm-up
@@ -414,13 +421,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-06-13-5393de-11@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-06-10-b555e2-11@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260613T140000Z
 DTEND:20260614T140000Z
 SUMMARY:WEC · Course · 24 Hours of Le Mans
-LOCATION:Circuit de la Sarthe\, France
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-13-5393de
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-06-10-b555e2
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -428,13 +435,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260710T140000Z
 DTEND:20260710T153000Z
-SUMMARY:WEC · Essais libres 1 · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Essais libres 1 · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -442,13 +449,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260710T185000Z
 DTEND:20260710T202000Z
-SUMMARY:WEC · Essais libres 2 · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Essais libres 2 · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -456,13 +463,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T131000Z
 DTEND:20260711T144000Z
-SUMMARY:WEC · Essais libres 3 · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Essais libres 3 · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -470,13 +477,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T173000Z
 DTEND:20260711T175000Z
-SUMMARY:WEC · Qualifications (LMGT3) · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Qualifications (LMGT3) · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -484,13 +491,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T175000Z
 DTEND:20260711T180500Z
-SUMMARY:WEC · Hyperpole (LMGT3) · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Hyperpole (LMGT3) · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -498,13 +505,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T181000Z
 DTEND:20260711T183000Z
-SUMMARY:WEC · Qualifications (HYPERCAR) · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Qualifications (HYPERCAR) · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -512,13 +519,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260711T183000Z
 DTEND:20260711T184500Z
-SUMMARY:WEC · Hyperpole (HYPERCAR) · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Hyperpole (HYPERCAR) · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -526,13 +533,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-07-12-454d41-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-07-10-fb6107-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260712T143000Z
 DTEND:20260712T203000Z
-SUMMARY:WEC · Course · 6 Hours of São Paulo
-LOCATION:Interlagos Circuit\, Brésil
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-12-454d41
+SUMMARY:WEC · Course · ROLEX 6 Hours of São Paulo
+LOCATION:Brésil
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-07-10-fb6107
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -540,13 +547,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260904T163000Z
 DTEND:20260904T180000Z
 SUMMARY:WEC · Essais libres 1 · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -554,13 +561,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260904T210000Z
 DTEND:20260904T223000Z
 SUMMARY:WEC · Essais libres 2 · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -568,13 +575,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T160000Z
 DTEND:20260905T173000Z
 SUMMARY:WEC · Essais libres 3 · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -582,13 +589,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T200000Z
 DTEND:20260905T202000Z
 SUMMARY:WEC · Qualifications (LMGT3) · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -596,13 +603,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T202000Z
 DTEND:20260905T203500Z
 SUMMARY:WEC · Hyperpole (LMGT3) · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -610,13 +617,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T204000Z
 DTEND:20260905T210000Z
 SUMMARY:WEC · Qualifications (HYPERCAR) · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -624,13 +631,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260905T210000Z
 DTEND:20260905T211500Z
 SUMMARY:WEC · Hyperpole (HYPERCAR) · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -638,13 +645,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-06-7b2957-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-04-e43497-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260906T180000Z
 DTEND:20260907T000000Z
 SUMMARY:WEC · Course · Lone Star Le Mans
-LOCATION:Circuit of the Americas\, États-Unis
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-06-7b2957
+LOCATION:France
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-04-e43497
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -652,13 +659,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-27-c5015d-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-25-eb5556-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260925T011500Z
 DTEND:20260925T024500Z
 SUMMARY:WEC · Essais libres 1 · 6 Hours of Fuji
-LOCATION:Fuji Speedway\, Japon
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-27-c5015d
+LOCATION:Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-25-eb5556
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -666,13 +673,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-27-c5015d-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-25-eb5556-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260925T053000Z
 DTEND:20260925T070000Z
 SUMMARY:WEC · Essais libres 2 · 6 Hours of Fuji
-LOCATION:Fuji Speedway\, Japon
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-27-c5015d
+LOCATION:Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-25-eb5556
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -680,13 +687,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-27-c5015d-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-25-eb5556-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260926T003000Z
 DTEND:20260926T020000Z
 SUMMARY:WEC · Essais libres 3 · 6 Hours of Fuji
-LOCATION:Fuji Speedway\, Japon
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-27-c5015d
+LOCATION:Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-25-eb5556
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -694,13 +701,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-09-27-c5015d-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-09-25-eb5556-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260927T020000Z
 DTEND:20260927T080000Z
 SUMMARY:WEC · Course · 6 Hours of Fuji
-LOCATION:Fuji Speedway\, Japon
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-27-c5015d
+LOCATION:Japon
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-09-25-eb5556
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -708,13 +715,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261016T093000Z
 DTEND:20261016T110000Z
 SUMMARY:WEC · Essais libres 1 · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -722,13 +729,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261016T143000Z
 DTEND:20261016T160000Z
 SUMMARY:WEC · Essais libres 2 · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -736,13 +743,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T065000Z
 DTEND:20261017T082000Z
 SUMMARY:WEC · Essais libres 3 (LMGT3) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3 (LMGT3)
@@ -750,13 +757,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T095000Z
 DTEND:20261017T101000Z
 SUMMARY:WEC · Qualifications (LMGT3) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -764,13 +771,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T101000Z
 DTEND:20261017T102500Z
 SUMMARY:WEC · Hyperpole (LMGT3) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -778,13 +785,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T104000Z
 DTEND:20261017T121000Z
 SUMMARY:WEC · Essais libres 3 (Hypercar) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3 (Hypercar)
@@ -792,13 +799,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T134000Z
 DTEND:20261017T140000Z
 SUMMARY:WEC · Qualifications (HYPERCAR) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -806,13 +813,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261017T140000Z
 DTEND:20261017T141500Z
 SUMMARY:WEC · Hyperpole (HYPERCAR) · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -820,13 +827,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-18-07d62e-8@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-10-16-48ce93-8@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261018T100000Z
 DTEND:20261018T160000Z
 SUMMARY:WEC · Course · 6 Hours of Barcelona
-LOCATION:Circuit de Barcelona-Catalunya\, Espagne
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-18-07d62e
+LOCATION:Espagne
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-16-48ce93
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -834,23 +841,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-10-24-413ce5@vantrak
-DTSTAMP:20261231T195139Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:WEC · Qatar 1812 km
-LOCATION:Lusail International Circuit\, Qatar
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-10-24-413ce5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261106T093000Z
 DTEND:20261106T110000Z
-SUMMARY:WEC · Essais libres 1 · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Essais libres 1 · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -858,13 +855,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261106T133000Z
 DTEND:20261106T150000Z
-SUMMARY:WEC · Essais libres 2 · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Essais libres 2 · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -872,13 +869,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261107T093000Z
 DTEND:20261107T110000Z
-SUMMARY:WEC · Essais libres 3 · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Essais libres 3 · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -886,13 +883,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261107T132000Z
 DTEND:20261107T134000Z
-SUMMARY:WEC · Qualifications (LMGT3) · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Qualifications (LMGT3) · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (LMGT3)
@@ -900,13 +897,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261107T134000Z
 DTEND:20261107T135500Z
-SUMMARY:WEC · Hyperpole (LMGT3) · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Hyperpole (LMGT3) · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (LMGT3)
@@ -914,13 +911,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261107T140000Z
 DTEND:20261107T142000Z
-SUMMARY:WEC · Qualifications (HYPERCAR) · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Qualifications (HYPERCAR) · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications (HYPERCAR)
@@ -928,13 +925,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261107T142000Z
 DTEND:20261107T143500Z
-SUMMARY:WEC · Hyperpole (HYPERCAR) · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Hyperpole (HYPERCAR) · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hyperpole (HYPERCAR)
@@ -942,13 +939,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wec-2026-11-07-d4d28f-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:wec-2026-11-06-cae1da-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261108T100000Z
 DTEND:20261108T160000Z
-SUMMARY:WEC · Course · 8 Hours of Bahrain
-LOCATION:Bahrain International Circuit\, Bahreïn
-URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-07-d4d28f
+SUMMARY:WEC · Course · 6 Hours of Monza
+LOCATION:Italie
+URL:https://nawetiti.github.io/Vantrak/#/course/wec-2026-11-06-cae1da
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course
@@ -957,7 +954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-03-21-74b8fc@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270323
 SUMMARY:WEC · Prologue
@@ -967,7 +964,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-03-27-6e973d-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270327T100000Z
 DTEND:20270327T200000Z
 SUMMARY:WEC · Course · Qatar 1812 km
@@ -981,7 +978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-04-11-40e2cf-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270411T110000Z
 DTEND:20270411T170000Z
 SUMMARY:WEC · Course · 6 Hours of Imola
@@ -995,7 +992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-04-25-ec2d77-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270425T113000Z
 DTEND:20270425T173000Z
 SUMMARY:WEC · Course · 6 Hours of Silverstone
@@ -1009,7 +1006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-05-15-c7f8c5-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270515T120000Z
 DTEND:20270515T180000Z
 SUMMARY:WEC · Course · 6 Hours of Spa-Francorchamps
@@ -1023,7 +1020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-06-12-0457a6-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270612T140000Z
 DTEND:20270613T140000Z
 SUMMARY:WEC · Course · 24 Hours of Le Mans
@@ -1037,7 +1034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-07-11-34b8c9-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270711T143000Z
 DTEND:20270711T203000Z
 SUMMARY:WEC · Course · 6 Hours of São Paulo
@@ -1051,7 +1048,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-09-12-dccb2a-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270912T180000Z
 DTEND:20270913T000000Z
 SUMMARY:WEC · Course · Lone Star Le Mans
@@ -1065,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-09-26-8ad6e8-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20270926T020000Z
 DTEND:20270926T080000Z
 SUMMARY:WEC · Course · 6 Hours of Fuji
@@ -1079,7 +1076,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-11-06-986449-0@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART:20271106T110000Z
 DTEND:20271106T190000Z
 SUMMARY:WEC · Course · 8 Hours of Bahrain

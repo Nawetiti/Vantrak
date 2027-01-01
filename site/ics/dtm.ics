@@ -8,13 +8,13 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T082500Z
 DTEND:20260424T090000Z
-SUMMARY:DTM · Essais libres 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Essais libres 1 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -22,13 +22,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T101500Z
 DTEND:20260424T103500Z
-SUMMARY:DTM · Essais libres 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Essais libres 2 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -36,13 +36,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260424T140000Z
 DTEND:20260424T144500Z
-SUMMARY:DTM · Essais libres 3 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Essais libres 3 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 3
@@ -50,13 +50,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260425T074000Z
 DTEND:20260425T080000Z
-SUMMARY:DTM · Qualifications 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Qualifications 1 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -64,13 +64,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260425T113000Z
 DTEND:20260425T123000Z
-SUMMARY:DTM · Course 1 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Course 1 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -78,13 +78,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260426T073000Z
 DTEND:20260426T075000Z
-SUMMARY:DTM · Qualifications 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Qualifications 2 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -92,13 +92,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-04-25-0c5ee5-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-04-24-290514-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260426T113000Z
 DTEND:20260426T123000Z
-SUMMARY:DTM · Course 2 · Red Bull Ring
-LOCATION:Red Bull Ring\, Autriche
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-25-0c5ee5
+SUMMARY:DTM · Course 2 · Red Bull Ring by VKB-Bank
+LOCATION:Spielberg\, Austria\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-04-24-290514
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -106,13 +106,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260522T100000Z
 DTEND:20260522T105500Z
 SUMMARY:DTM · Essais libres 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -120,13 +120,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260522T142000Z
 DTEND:20260522T150500Z
 SUMMARY:DTM · Essais libres 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -134,13 +134,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260523T074500Z
 DTEND:20260523T080500Z
 SUMMARY:DTM · Qualifications 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -148,13 +148,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260523T113500Z
 DTEND:20260523T123500Z
 SUMMARY:DTM · Course 1 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -162,13 +162,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260524T074000Z
 DTEND:20260524T080000Z
 SUMMARY:DTM · Qualifications 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -176,13 +176,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-05-23-852fea-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-05-22-240b5a-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260524T113000Z
 DTEND:20260524T123000Z
 SUMMARY:DTM · Course 2 · Circuit Zandvoort
-LOCATION:Circuit Zandvoort\, Pays-Bas
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-23-852fea
+LOCATION:Zandvoort\, Netherlands\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-05-22-240b5a
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -190,13 +190,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260619T094000Z
 DTEND:20260619T103500Z
-SUMMARY:DTM · Essais libres 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Essais libres 1 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -204,13 +204,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260619T141000Z
 DTEND:20260619T145500Z
-SUMMARY:DTM · Essais libres 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Essais libres 2 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -218,13 +218,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260620T070000Z
 DTEND:20260620T072000Z
-SUMMARY:DTM · Qualifications 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Qualifications 1 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -232,13 +232,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260620T113000Z
 DTEND:20260620T123000Z
-SUMMARY:DTM · Course 1 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Course 1 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -246,13 +246,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260621T070500Z
 DTEND:20260621T072500Z
-SUMMARY:DTM · Qualifications 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Qualifications 2 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -260,13 +260,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-06-20-70462b-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-06-19-9f7d0e-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260621T113000Z
 DTEND:20260621T123000Z
-SUMMARY:DTM · Course 2 · Lausitzring
-LOCATION:Lausitzring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-20-70462b
+SUMMARY:DTM · Course 2 · Dekra Lausitzring
+LOCATION:Schipkau\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-06-19-9f7d0e
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -274,13 +274,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260703T093000Z
 DTEND:20260703T102500Z
 SUMMARY:DTM · Essais libres 1 · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -288,13 +288,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260703T140000Z
 DTEND:20260703T144500Z
 SUMMARY:DTM · Essais libres 2 · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -302,13 +302,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T073500Z
 DTEND:20260704T075500Z
 SUMMARY:DTM · Qualifications 1 groupe A · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1 groupe A
@@ -316,13 +316,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T080000Z
 DTEND:20260704T082000Z
 SUMMARY:DTM · Qualifications 1 groupe B · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1 groupe B
@@ -330,13 +330,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260704T113000Z
 DTEND:20260704T123000Z
 SUMMARY:DTM · Course 1 · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -344,13 +344,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260705T071000Z
 DTEND:20260705T073000Z
 SUMMARY:DTM · Qualifications 2 groupe B · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2 groupe B
@@ -358,13 +358,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-6@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-6@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260705T073500Z
 DTEND:20260705T075500Z
 SUMMARY:DTM · Qualifications 2 groupe A · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2 groupe A
@@ -372,13 +372,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-04-57015a-7@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-03-85f785-7@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260705T114500Z
 DTEND:20260705T124500Z
 SUMMARY:DTM · Course 2 · Norisring
-LOCATION:Norisring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-04-57015a
+LOCATION:Nuremberg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-03-85f785
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -386,13 +386,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260724T090000Z
 DTEND:20260724T095500Z
 SUMMARY:DTM · Essais libres 1 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -400,13 +400,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260724T133500Z
 DTEND:20260724T142000Z
 SUMMARY:DTM · Essais libres 2 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -414,13 +414,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260725T074500Z
 DTEND:20260725T080500Z
 SUMMARY:DTM · Qualifications 1 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -428,13 +428,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260725T113000Z
 DTEND:20260725T123000Z
 SUMMARY:DTM · Course 1 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -442,13 +442,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260726T072500Z
 DTEND:20260725T074500Z
 SUMMARY:DTM · Qualifications 2 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -456,13 +456,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-07-25-565865-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-07-24-8fd687-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260726T113000Z
 DTEND:20260725T123000Z
 SUMMARY:DTM · Course 2 · Motorsport Arena Oschersleben
-LOCATION:Motorsport Arena Oschersleben\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-25-565865
+LOCATION:Oschersleben\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-07-24-8fd687
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -470,13 +470,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260814T093000Z
 DTEND:20260814T102500Z
 SUMMARY:DTM · Essais libres 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -484,13 +484,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260814T140000Z
 DTEND:20260814T144500Z
 SUMMARY:DTM · Essais libres 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -498,13 +498,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260815T075500Z
 DTEND:20260815T081500Z
 SUMMARY:DTM · Qualifications 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -512,13 +512,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260815T113000Z
 DTEND:20260815T123000Z
 SUMMARY:DTM · Course 1 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -526,13 +526,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260816T071000Z
 DTEND:20260816T073000Z
 SUMMARY:DTM · Qualifications 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -540,13 +540,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-08-15-ea9c79-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-08-14-4f0c72-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260816T113000Z
 DTEND:20260816T123000Z
 SUMMARY:DTM · Course 2 · Nürburgring
-LOCATION:Nürburgring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-15-ea9c79
+LOCATION:Nürburg\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-08-14-4f0c72
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -554,13 +554,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260911T093000Z
 DTEND:20260911T102500Z
 SUMMARY:DTM · Essais libres 1 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -568,13 +568,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260911T135000Z
 DTEND:20260911T143500Z
 SUMMARY:DTM · Essais libres 2 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -582,13 +582,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T075500Z
 DTEND:20260912T081500Z
 SUMMARY:DTM · Qualifications 1 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -596,13 +596,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260912T113000Z
 DTEND:20260912T123000Z
 SUMMARY:DTM · Course 1 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -610,13 +610,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260913T070000Z
 DTEND:20260913T072000Z
 SUMMARY:DTM · Qualiyfing 2 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualiyfing 2
@@ -624,13 +624,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-09-12-8f1438-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-09-11-3a1e2c-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20260913T113000Z
 DTEND:20260913T123000Z
 SUMMARY:DTM · Course 2 · Sachsenring
-LOCATION:Sachsenring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-12-8f1438
+LOCATION:Oberlungwitz\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-09-11-3a1e2c
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -638,13 +638,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-0@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-0@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T100500Z
 DTEND:20261009T110000Z
 SUMMARY:DTM · Essais libres 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 1
@@ -652,13 +652,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-1@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-1@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261009T133000Z
 DTEND:20261009T141500Z
 SUMMARY:DTM · Essais libres 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essais libres 2
@@ -666,13 +666,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-2@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-2@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261010T073500Z
 DTEND:20261010T075500Z
 SUMMARY:DTM · Qualifications 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 1
@@ -680,13 +680,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-3@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-3@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261010T113000Z
 DTEND:20261010T123000Z
 SUMMARY:DTM · Course 1 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 1
@@ -694,13 +694,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-4@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-4@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261011T073000Z
 DTEND:20261011T075000Z
 SUMMARY:DTM · Qualifications 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Qualifications 2
@@ -708,13 +708,13 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dtm-2026-10-10-65a167-5@vantrak
-DTSTAMP:20261231T195139Z
+UID:dtm-2026-10-09-1b185b-5@vantrak
+DTSTAMP:20270101T015729Z
 DTSTART:20261011T143000Z
 DTEND:20261011T153000Z
 SUMMARY:DTM · Course 2 · Hockenheimring
-LOCATION:Hockenheimring\, Allemagne
-URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-10-65a167
+LOCATION:Hockenheim\, Germany\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/dtm-2026-10-09-1b185b
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Course 2
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-04-24-9c2be9@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:DTM · Red Bull Ring
@@ -733,7 +733,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-05-08-bd7140@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:DTM · Motorsport Arena Oschersleben
@@ -743,7 +743,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-06-19-6168d6@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270621
 SUMMARY:DTM · Lausitzring
@@ -753,7 +753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-07-03-922b1b@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270705
 SUMMARY:DTM · Norisring
@@ -763,7 +763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-08-07-90687a@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270809
 SUMMARY:DTM · Circuit Zandvoort
@@ -773,7 +773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-08-21-68e1e5@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270823
 SUMMARY:DTM · Nürburgring
@@ -783,7 +783,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-09-25-856d93@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
 SUMMARY:DTM · Sachsenring
@@ -793,7 +793,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-10-09-f2f698@vantrak
-DTSTAMP:20261231T195139Z
+DTSTAMP:20270101T015729Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
 SUMMARY:DTM · Hockenheimring
