@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · NASCAR O'Reilly Series
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-02-20-69d612@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NASCAR O'Reilly Series · United Rentals 300
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-02-20-
+ 69d612
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-02-27-96e2b0@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR O'Reilly Series · Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-02-27-
+ 96e2b0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-06-8d2ddb@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR O'Reilly Series · COTA
+LOCATION:Circuit of The Americas\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-06-
+ 8d2ddb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-13-5252a7@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:NASCAR O'Reilly Series · Phoenix
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-13-
+ 5252a7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-03-20-d17d06@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:NASCAR O'Reilly Series · Las Vegas
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-03-20-
+ d17d06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-03-c20134@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NASCAR O'Reilly Series · Darlington
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-03-
+ c20134
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-10-550063@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:NASCAR O'Reilly Series · Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-10-
+ 550063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-17-d3840c@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NASCAR O'Reilly Series · Martinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-17-
+ d3840c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-04-24-4230a1@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:NASCAR O'Reilly Series · Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-04-24-
+ 4230a1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-01-4a233c@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NASCAR O'Reilly Series · Texas
+LOCATION:Texas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-01-
+ 4a233c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-15-e8bea1@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:NASCAR O'Reilly Series · Dover
+LOCATION:Dover Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-15-
+ e8bea1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-22-53a51b@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:NASCAR O'Reilly Series · North Wilkesboro
+LOCATION:North Wilkesboro Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-22-
+ 53a51b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-05-29-0fc8e0@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:NASCAR O'Reilly Series · Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-05-29-
+ 0fc8e0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-05-cef19c@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:NASCAR O'Reilly Series · Nashville
+LOCATION:Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-05-
+ cef19c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-12-92062d@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:NASCAR O'Reilly Series · Pocono
+LOCATION:Pocono Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-12-
+ 92062d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-06-26-e1a24d@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:NASCAR O'Reilly Series · Chicago
+LOCATION:Chicagoland Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-06-26-
+ e1a24d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-03-0d10f5@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:NASCAR O'Reilly Series · Iowa
+LOCATION:Iowa Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-03-
+ 0d10f5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-10-2f5f12@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR O'Reilly Series · Sonoma
+LOCATION:Sonoma Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-10-
+ 2f5f12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-24-571ded@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:NASCAR O'Reilly Series · Indianapolis
+LOCATION:Indianapolis Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-24-
+ 571ded
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-07-31-282754@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:NASCAR O'Reilly Series · San Diego
+LOCATION:San Diego Street Course\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-07-31-
+ 282754
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-13-afc6f2@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:NASCAR O'Reilly Series · Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-13-
+ afc6f2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-21-18fcfb@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:NASCAR O'Reilly Series · WWTR
+LOCATION:World Wide Technology Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-21-
+ 18fcfb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-08-27-aa12cd@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:NASCAR O'Reilly Series · Daytona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-08-27-
+ aa12cd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-04-2d83f4@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:NASCAR O'Reilly Series · Darlington
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-04-
+ 2d83f4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-10-32fa24@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:NASCAR O'Reilly Series · Richmond
+LOCATION:Richmond Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-10-
+ 32fa24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-09-18-333aae@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:NASCAR O'Reilly Series · Watkins Glen
+LOCATION:Watkins Glen International\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-09-18-
+ 333aae
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-02-13e240@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:NASCAR O'Reilly Series · Kansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-02-
+ 13e240
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-09-a15e49@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:NASCAR O'Reilly Series · Las Vegas
+LOCATION:Las Vegas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-09-
+ a15e49
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-16-498df1@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:NASCAR O'Reilly Series · Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-16-
+ 498df1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-23-274311@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:NASCAR O'Reilly Series · NFPA 200
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-23-
+ 274311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-10-30-6ff8d4@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:NASCAR O'Reilly Series · Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-10-30-
+ 6ff8d4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-11-06-860827@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:NASCAR O'Reilly Series · Martinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-11-06-
+ 860827
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-oreilly-2027-11-13-200c47@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:NASCAR O'Reilly Series · NASCAR O'Reilly Series Championship Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-oreilly-2027-11-13-
+ 200c47
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

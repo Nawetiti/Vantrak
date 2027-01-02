@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · NASCAR Truck Series
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:nascar-truck-2027-02-19-5e5059@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:NASCAR Truck Series · Daytona
+LOCATION:Daytona International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-02-19-5e
+ 5059
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-02-27-2fe31a@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR Truck Series · Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-02-27-2f
+ e31a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-03-06-fd0c2d@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR Truck Series · St. Petersburg
+LOCATION:Grand Prix of St. Petersburg\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-03-06-fd
+ 0c2d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-02-53cf9b@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:NASCAR Truck Series · Darlington
+LOCATION:Darlington Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-02-53
+ cf9b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-09-55fe76@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:NASCAR Truck Series · Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-09-55
+ fe76
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-04-30-971458@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NASCAR Truck Series · Texas
+LOCATION:Texas Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-04-30-97
+ 1458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-08-e0418f@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:NASCAR Truck Series · Kansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-08-e0
+ 418f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-21-506893@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:NASCAR Truck Series · North Wilkesboro
+LOCATION:North Wilkesboro Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-21-50
+ 6893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-05-28-80c156@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:NASCAR Truck Series · Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-05-28-80
+ c156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-04-749f89@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:NASCAR Truck Series · Nashville
+LOCATION:Nashville Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-04-74
+ 9f89
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-11-26d5a9@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:NASCAR Truck Series · Pocono
+LOCATION:Pocono Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-11-26
+ d5a9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-06-19-4265ce@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:NASCAR Truck Series · Michigan
+LOCATION:Michigan International Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-06-19-42
+ 65ce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-10-d9e10b@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR Truck Series · Lime Rock
+LOCATION:Lime Rock Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-10-d9
+ e10b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-17-1a8200@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:NASCAR Truck Series · Atlanta
+LOCATION:Atlanta Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-17-1a
+ 8200
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-07-23-c26bf7@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:NASCAR Truck Series · LOIRP
+LOCATION:Lucas Oil Indianapolis Raceway Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-07-23-c2
+ 6bf7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-08-12-d07bb7@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:NASCAR Truck Series · Bristol
+LOCATION:Bristol Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-08-12-d0
+ 7bb7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-08-20-373015@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:NASCAR Truck Series · Bowman Gray
+LOCATION:Bowman Gray Stadium\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-08-20-37
+ 3015
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-09-05-e86d1a@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NASCAR Truck Series · CTMP
+LOCATION:Canadian Tire Motorsport Park\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-09-05-e8
+ 6d1a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-09-25-218a34@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:NASCAR Truck Series · New Hampshire
+LOCATION:New Hampshire Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-09-25-21
+ 8a34
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-01-fa4170@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:NASCAR Truck Series · Kansas
+LOCATION:Kansas Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-01-fa
+ 4170
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-15-18e5b3@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:NASCAR Truck Series · Charlotte
+LOCATION:Charlotte Motor Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-15-18
+ e5b3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-22-1a34ef@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:NASCAR Truck Series · Phoenix
+LOCATION:Phoenix Raceway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-22-1a
+ 34ef
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-10-29-c683e8@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:NASCAR Truck Series · Talladega
+LOCATION:Talladega Superspeedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-10-29-c6
+ 83e8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-11-05-f7af91@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:NASCAR Truck Series · Martinsville
+LOCATION:Martinsville Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-11-05-f7
+ af91
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-truck-2027-11-12-568cbe@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:NASCAR Truck Series · NASCAR FedEx Freight Truck Series Champions
+ hip Race
+LOCATION:Homestead-Miami Speedway\, États-Unis
+URL:https://nawetiti.github.io/Vantrak/#/course/nascar-truck-2027-11-12-56
+ 8cbe
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

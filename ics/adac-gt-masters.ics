@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · ADAC GT Masters
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-04-24-e0a819@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:ADAC GT Masters · Red Bull Ring
+LOCATION:Red Bull Ring\, Autriche
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-04-24
+ -e0a819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-06-19-14ef7d@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:ADAC GT Masters · Lausitzring
+LOCATION:Lausitzring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-06-19
+ -14ef7d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-07-10-c6866c@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:ADAC GT Masters · Nürburgring
+LOCATION:Nürburgring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-07-10
+ -c6866c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-08-07-e84b04@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:ADAC GT Masters · Circuit Zandvoort
+LOCATION:Circuit Zandvoort\, Pays-Bas
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-08-07
+ -e84b04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-09-25-9a21bd@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:ADAC GT Masters · Sachsenring
+LOCATION:Sachsenring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-09-25
+ -9a21bd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-gt-masters-2027-10-09-b8a942@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:ADAC GT Masters · Hockenheimring
+LOCATION:Hockenheimring\, Allemagne
+URL:https://nawetiti.github.io/Vantrak/#/course/adac-gt-masters-2027-10-09
+ -b8a942
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

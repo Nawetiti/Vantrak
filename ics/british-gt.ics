@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vantrak//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vantrak · British GT
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:british-gt-2027-04-10-540333@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:British GT · 60 mins
+LOCATION:Snetterton Circuit \, Norfolk\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-04-10-5403
+ 33
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-05-29-853d2e@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:British GT · 60 mins
+LOCATION:Oulton Park \, Cheshire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-05-29-853d
+ 2e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-06-19-235cf3@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:British GT · 120 mins
+LOCATION:Circuit de Spa-Francorchamps \, Stavelot \, Belgium\, Belgique
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-06-19-235c
+ f3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-08-07-81774f@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:British GT · 180 mins
+LOCATION:Silverstone Circuit \, Northamptonshire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-08-07-8177
+ 4f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-09-11-f877a8@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:British GT · 120 mins
+LOCATION:Brands Hatch \, Kent\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-09-11-f877
+ a8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:british-gt-2027-10-16-df227f@vantrak
+DTSTAMP:20270102T101816Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:British GT · 120 mins
+LOCATION:Donington Park \, Leicestershire\, Royaume-Uni
+URL:https://nawetiti.github.io/Vantrak/#/course/british-gt-2027-10-16-df22
+ 7f
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
